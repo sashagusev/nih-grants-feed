@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T15:43:11.476305+00:00",
-  "count": 261,
+  "updated_at": "2026-12-05T16:08:09.141541+00:00",
+  "count": 260,
   "data": [
     {
       "opportunity_id": "364339",
@@ -604,7 +604,19 @@
       "post_date": "2026-09-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-029"
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-029",
+      "award_ceiling": null,
+      "num_awards": "7",
+      "contact_name": "RISP-T1D",
+      "contact_email": "NIAID_DAIT_T1D@mail.nih.gov",
+      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance the National Institutes of Health (NIH) mission by utilizing Special Statutory Funding Program for Type 1 Diabetes Research funds to support studies focused on the involvement of the innate immune system in the initiation of Type 1 diabetes (T1D). This initiative directly aligns with the first goal of the congressionally mandated Special Diabetes Program, which is to identify the genetic and environmental causes of T1D. By engaging multidisciplinary teams with expertise in innate immunity and beta-cell biology, the program aims to elucidate how innate immune components interact with pancreatic tissues and beta cells. The program will leverage the use of new approach methodologies (NAMs) to precisely define the timing and impact of environmental perturbations that activate innate immune pathways. Ultimately, these studies may enable earlier identification of individuals at elevated risk for T1D (beyond genetic susceptibility) and lay the groundwork for future prevention and therapeutic strategies. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363948",
@@ -616,7 +628,19 @@
       "post_date": "2026-09-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-015"
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-015",
+      "award_ceiling": null,
+      "num_awards": "10",
+      "contact_name": "Division of AIDS Epidemiology Branch, Basic Sciences Program",
+      "contact_email": "EB@niaid.nih.gov",
+      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the LeverAging StraTegies to Maximize ImpLementation and Effectiveness for HIV (LAST MILE) program. This program will encourage collaborations to perform effectiveness trials that incorporate implementation in real-world settings. Examples include combined efficacy-effectiveness trials, pragmatic trials, and hybrid effectiveness-implementation studies. The intent is to bridge findings from traditional clinical trials to real-world implementation. The work will focus on populations across various points of care for prevention or treatment of HIV and its associated coinfections and comorbidities occurring in any age group. The goal of this program is to advance cross-cutting areas of HIV research, including clinical, behavioral and social sciences, epidemiology, and implementation science. This program aligns with the NIH mission to implement advances in HIV/AIDS research. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363926",
@@ -811,30 +835,6 @@
       ]
     },
     {
-      "opportunity_id": "363861",
-      "number": "RFA-ES-27-009",
-      "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NIEHS",
-      "post_date": "2026-09-14",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-ES-27-009",
-      "award_ceiling": null,
-      "num_awards": "20",
-      "contact_name": "NOFO.information@niehs.nih.gov",
-      "contact_email": "NOFO.information@niehs.nih.gov",
-      "abstract": "The purpose of this funding opportunity is to support mechanistic research to understand how exposure to metals and metal-containing compounds alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms through which metals may alter immune homeostasis, cross the placental barrier, or gain access to and affect the central nervous system. Studies may employ experimental models, new approach methodologies, computational approaches, or leverage human biospecimens where these approaches are used to address defined mechanistic hypotheses.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.113",
-          "title": "Environmental Health"
-        }
-      ]
-    },
-    {
       "opportunity_id": "363863",
       "number": "PAR-28-050",
       "title": "Limited Competition: Tribal Undergraduate and Graduate Research Training and Leadership Experiences (TURTLE) Program",
@@ -864,11 +864,23 @@
       "title": "Limited Competition: Tribal Institutional Review Board Establishment and Enhancement (TIRBEE)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIGMS",
       "post_date": "2026-09-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-038"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-038",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIGMS TIRBEE Program",
+      "contact_email": "NIGMS_TIRBEE_Program@nigms.nih.gov",
+      "abstract": "The Tribal Institutional Review Board Establishment and Enhancement (TIRBEE) Notice of Funding Opportunity will enable federally-recognized Tribes or Tribal Entities to establish or enhance Institutional Review Boards. TIRBEE builds the capacity and infrastructure for biomedical research involving human participants in federally-recognized Tribal communities by expanding their Institutional Review Board review and oversight capabilities. This is a Forecast for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Please see Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.859",
+          "title": "Biomedical Research and Research Training"
+        }
+      ]
     },
     {
       "opportunity_id": "363857",
@@ -880,7 +892,19 @@
       "post_date": "2026-09-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-014"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-014",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "SMaHT Program",
+      "contact_email": "smaht@od.nih.gov",
+      "abstract": "The purpose of the Somatic Mosaicism across Human Tissues (SMaHT) Network is to advance the discovery of biological processes and disease mechanisms mediated by somatic mutations in human tissues. Since 2023, the program has generated multi-omic somatic mutation datasets from a standardized set of human tissues spanning all three germ layers. Building on the Stage 1 foundation, the NIH intends to issue a Notice of Funding Opportunity (NOFO) seeking support for the SMaHT Tissue Procurement Center (TPC) initiative. The TPC will enable functional analyses of these healthy and clinically relevant tissue samples, providing critical resources to support characterization of somatic mosaicism and its role in human biology and disease. The Tissue Procurement Center will support the Network by collecting, processing, storing, and rapidly distributing high-quality, well-characterized human tissue specimens. Building on the 150 healthy donors enrolled during Stage 1, the TPC will procure tissues from at least 50 additional healthy donors, bringing the total to 200. The TPC will also collect up to 10 special tissue cohorts. The special tissue cohorts may include: tissues that can be grown in culture, tissues that are of high interest for somatic mosaicism studies, clinically relevant samples, organs that require special handling procedures, and other relevant samples. Awardee will collaborate with other SMaHT Stage 2 initiatives to ensure that the samples are sufficient and useful for running production level assays within the program.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363859",
@@ -892,7 +916,19 @@
       "post_date": "2026-09-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-016"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-016",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "SMaHT Program",
+      "contact_email": "smaht@od.nih.gov",
+      "abstract": "The purpose of the Somatic Mosaicism across Human Tissues (SMaHT) Network is to advance the discovery of biological processes and disease mechanisms mediated by somatic mutations in human tissues. Since 2023, the program has generated multi-omic somatic mutation datasets from a standardized set of human tissues spanning all three germ layers. Building on the Stage 1 foundation, the NIH intends to issue a Notice of Funding Opportunity (NOFO) seeking support for Stage 2 through the National Somatic Mosaicism Commons Data Analysis & Organizational Center. The National Somatic Mosaicism Commons Data Analysis & Organizational Center combines data management and analysis with network governance, coordination, outreach, and training. The Center will develop tools and platforms that allow SMaHT Network members and the wider clinical and research communities to investigate and use these complex datasets. The center will be responsible for managing network data and providing access to data analysis tools developed in the program. This will include building the SMaHT data portal, Variant Catalog, variant browser, visualization tools, and analysis-ready releases. The center will also conduct outreach to clinical and research communities and provide training in SMaHT resources.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363858",
@@ -1024,7 +1060,19 @@
       "post_date": "2026-09-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-007"
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-007",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Institute of Neurological Disorders & Stroke (NINDS)",
+      "contact_email": "NEXT1@ninds.nih.gov",
+      "abstract": "The National Institute of Neurological Disorders and Stroke (NINDS), at the National Institutes of Health (NIH) seek to continue support for the Infrastructure for the Network for Excellence in Neuroscience Clinical Trials (NeuroNEXT). NeuroNEXT conducts clinical trials and biomarker validation studies for neurological disorders in adult and pediatric populations. By offering infrastructure, expertise, and collaborative opportunities, NeuroNEXT accelerates innovation and impact, advancing the development of safe, effective neurotherapeutics for patients through high-quality evidence pathways. The program will encourage applications for network clinical research sites to support NeuroNEXT. Applications are not being solicited at this time. This notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive applications for clinical research sites.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "363836",
@@ -1356,7 +1404,23 @@
       "post_date": "2026-08-25",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-MD-27-004"
+      "url": "https://simpler.grants.gov/search?query=RFA-MD-27-004",
+      "award_ceiling": null,
+      "num_awards": "10",
+      "contact_name": "NIMHD Division of Integrative Biological & Behavioral Sciences",
+      "contact_email": "NIMHDDIBBSScientificTeam@mail.nih.gov",
+      "abstract": "The National Institute on Minority Health and Health Disparities (NIMHD), intends to publish a Notice of Funding Opportunity (NOFO) for planning grants to support preparatory, feasibility, and pilot activities that advance intervention development or solutions-oriented etiologic studies aimed at improving health and reducing health disparities outcomes among Native Hawaiian and Pacific Islander (NHPI) populations. Projects must be co-developed with community partners. Areas of interest include, but are not limited to: Formative studies to identify novel or understudied contributors to poor health outcomes and/or chronic diseases such as cancer and diabetes Planning, adapting, and pilot-testing interventions for prevention, early detection, or control of maternal morbidity, infant health problems, or high-prevalence diseases Feasibility and acceptability testing of strategies to reduce behavioral risk factors (e.g., physical inactivity, poor nutrition, or smoking) and promote sustained behavior change and measurable health outcomes",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.307",
+          "title": "Minority Health and Health Disparities Research"
+        },
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363695",
@@ -1412,11 +1476,23 @@
       "title": "Translational Research in Maternal and Pediatric Pharmacology and Therapeutics",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NICHD",
       "post_date": "2026-08-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-059"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-059",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Obstetric and Pediatric Pharmacology and Therapeutics Branch (OPPTB)",
+      "contact_email": "Email: nichd_opptb_nofos@mail.nih.gov",
+      "abstract": "The Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD), as part of its stewardship of Congressionally-mandated activities under the Best Pharmaceuticals for Children Act (BPCA) and implementation of recommendations of the Task Force on Research Specific to Pregnant Women and Lactating Women (PRGLAC), intends to renew and publish a Notice of Funding Opportunity (NOFO) to solicit applications to promote translational and clinical research in pregnant women, lactating women, infants, children, and adolescents to: (1) advance precision medicine through the development, testing, and implementation of novel tools, models, and other technologies; (2) discover and develop novel therapeutics or enhance the usage of existing drugs for safer and more effective medications; (3) enhance patient-provider communications about drug effectiveness and safety risks; and, (4) optimize the dissemination, implementation, sustainment, and scale-up of evidence-based interventions to these patient populations. The overall goal is to improve safe and effective precision therapeutics during pregnancy, lactation, and across childhood. Applications are not being solicited at this time.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.865",
+          "title": "Child Health and Human Development Extramural Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363681",
@@ -1452,7 +1528,19 @@
       "post_date": "2026-08-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DK-28-116"
+      "url": "https://simpler.grants.gov/search?query=RFA-DK-28-116",
+      "award_ceiling": null,
+      "num_awards": "1",
+      "contact_name": "Division of Diabetes, Endocrinology and Metabolic Diseases",
+      "contact_email": "NIDDK_DEM@nih.gov",
+      "abstract": "Type 1 diabetes (T1D) is a complex disease involving interactions among many different cell types, tissues, organs and biological processes. Genetics, the environment, and lifestyle all play a role in disease development and progression. Over the past two decades, the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) has supported major T1D research consortia covering basic, translational, and clinical research. Each consortium has focused on different aspects of T1D, such as specific organs, stages of disease or clinical outcomes. Together, these consortia have collected large longitudinal and multimodal datasets using standardized protocols and coordinated studies. While individual consortia have improved our understanding of specific areas, combining their work offers a rare opportunity to see how different biological processes interact to drive T1D development and progression. This integrated view can answer fundamental questions about T1D biology that cannot be answered using individual datasets or studies alone. Recent advances in artificial intelligence (AI) now make it possible to integrate these complementary datasets and study T1D across various tissues, disease stages, and biological levels. Building on these resources, NIDDK will support a coordinated, milestone-driven research project to answer fundamental questions about T1D biology and accelerate the development of personalized medicine. The project will combine multimodal human pancreas and clinical datasets to better understand how biological processes interact as T1D develops and progresses. The research will generate new insights into T1D biology, help us understand the different forms and stages of T1D, identify biomarkers, and inform new approaches for disease prevention, intervention, and treatment. To support the research, the project will develop and test advanced multimodal AI models. It will also develop AI-enabled research workflows, new methods to integrate data, and privacy-preserving synthetic datasets.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.847",
+          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363557",
@@ -1680,7 +1768,19 @@
       "post_date": "2026-08-05",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-007"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-007",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "Common Fund RNomics Program",
+      "contact_email": "cfrnomics@od.nih.gov",
+      "abstract": "The NIH Common Fund, in partnership with other NIH Institutes and Centers, plans to issue Notices of Funding Opportunity (NOFOs) for the RNomics program, which seeks to develop tools for studying the full set of RNA molecules (the RNome) in cells and tissues. The program will support technologies and resources that enable integrated analysis of RNA sequences, modifications, structures, locations, interactions, and functions to advance understanding of health and disease. RNomics includes four initiatives: technology enhancement centers, transformative technologies, molecular standards, and a coordinating center. Applications are not being solicited at this time. This notice is being provided to give potential applicants time to develop meaningful collaborations and strong projects. This NOFO will support the molecular standards initiative. Awards will support development, testing, refinement, and distribution of RNA molecular reference standards for use across the RNomics program and the broader research community. The work will include initial and expanded releases of standards for modified nucleosides and modified oligonucleotides, guidance on best practices for selecting and using standards, and planning for long-term availability beyond the funding period. These standards will support benchmarking, reproducibility, and comparison of RNA technologies across laboratories and platforms.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363476",
@@ -1936,7 +2036,19 @@
       "post_date": "2026-07-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-005"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-005",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of Clinical Innovation, NCATS",
+      "contact_email": "CTSATrainingNOFOsQuestions@mail.nih.gov",
+      "abstract": "The purpose of the Congressionally mandated Clinical and Translational Science Award (CTSA) Program is to accelerate the translation of scientific discoveries into treatments, diagnostics, and health interventions that improve patient and public health by funding and coordinating a national network of academic medical centers that provide the infrastructure, expertise, training, and collaboration needed to move discoveries from the laboratory into clinical practice and community health. The purpose of the reissuance of the Research Education Program for the CTSA Program Notice of Funding Opportunity (NOFO) is to support educational activities that complement and/or enhance the training of a workforce to meet the nation’s biomedical, behavioral and clinical research needs. Awards are made under the authorization of Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200. This is a Forecast for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Please see Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.350",
+          "title": "National Center for Advancing Translational Sciences"
+        }
+      ]
     },
     {
       "opportunity_id": "363250",
@@ -2376,11 +2488,39 @@
       "title": "Multi-Site Investigator-Initiated Clinical Trials (Collaborative UG3/UH3 Clinical Trial Required)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NHLBI",
       "post_date": "2026-07-01",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-125"
+      "url": "https://simpler.grants.gov/search?query=PAR-27-125",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "contact_email": "NHLBIDCVSClinical@mail.nih.gov",
+      "abstract": "The NIH intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to develop and implement investigator-initiated multi-site clinical trials, including efficacy, effectiveness, pragmatic, and/or implementation research clinical trials. Applications that propose a large and/or complex clinical trial conducted at either a single site or at multiple locations but without physical clinical sites (e.g., decentralized or virtual trials) may also be eligible. Proposed trials must be relevant to the research mission of the participating ICs and meet the NIH definition of a clinical trial (see NOT-OD-15-015 and NOT-OD-26-032). The objective of the application is to present 1) the scientific rationale as well as a comprehensive scientific and operational plan for the trial, and 2) a comprehensive plan to provide overall project coordination, administration, data management, and biostatistical support for the clinical trial. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize a bi-phasic (UG3/UH3), milestone-driven mechanism consisting of a start-up phase up to 2 years (UG3) and a full enrollment and clinical trial implementation phase up to 5 years (UH3), for a total award duration of up to 7 years. A UG3 project that meets its milestones will be administratively considered for transition to the UH3 award. Investigators with expertise and insights into this area are encouraged to begin to consider applying for this NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.233",
+          "title": "National Center on Sleep Disorders Research"
+        },
+        {
+          "number": "93.837",
+          "title": "Cardiovascular Diseases Research"
+        },
+        {
+          "number": "93.838",
+          "title": "Lung Diseases Research"
+        },
+        {
+          "number": "93.839",
+          "title": "Blood Diseases and Resources Research"
+        },
+        {
+          "number": "93.840",
+          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "363037",
@@ -2512,7 +2652,19 @@
       "post_date": "2026-06-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-006"
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-006",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "Division of Allergy, Immunology, and Transplantation",
+      "contact_email": "CDSSCC_UM1@mail.nih.gov",
+      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the support of the Clinical Data, Safety and Statistical Centers program. The overall objective of this program is to provide coordination and oversight for multiple activities in service to clinical research and mechanistic studies supported by NIAID, including all Division of Allergy, Immunology, and Transplantation’s Clinical Network activities. This program will provide a broad range of support critical for the design, development, implementation, and analysis of clinical research carried out by multiple division-supported programs in three disease areas: asthma and allergy, autoimmune diseases and transplantation. Support will include statistical design and analysis, protocol development, study initiation and management, data management, safety monitoring, sample tracking, final analysis of study findings, and manuscript development. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362948",
@@ -2644,7 +2796,19 @@
       "post_date": "2026-06-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-008"
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-008",
+      "award_ceiling": null,
+      "num_awards": "4",
+      "contact_name": "DAIT Transplantation Branch Clinical Trial Leadership",
+      "contact_email": "CTOT_CA_U01@mail.nih.gov",
+      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Clinical Trials in Organ Transplantation in Children and Adults (CTOT-CA) program. The goal of the CTOT-CA is to improve the outcome of organ transplantation through clinical trials with mechanistic studies. The CTOT-CA will support multicenter clinical trials, with associated studies of immune mechanisms, in heart, lung, kidney, liver, and intestinal transplantation. The program will also support clinical trials of non-hematopoietic cellular transplantation as replacement therapies; vascularized composite tissue transplantation; and transplantation of bone marrow or mesenchymal stem cells, or of immunologically active cells, as adjuncts to organ transplantation. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362958",
@@ -2776,7 +2940,19 @@
       "post_date": "2026-06-09",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-119"
+      "url": "https://simpler.grants.gov/search?query=PAR-27-119",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "CIDR Team",
+      "contact_email": "nhgri-research-funding@nih.gov",
+      "abstract": "The Center for Inherited Disease Research (CIDR) carries out high-throughput genotyping and sequencing and supports statistical genetics services designed to 1) aid identification of genes or genetic modifications that contribute to human health and disease or 2) enhance the classification and characterization of well-phenotyped specimens by the addition of genotype or next-generation sequence data. The laboratory specializes in genomic services that cannot be efficiently carried out in individual investigator laboratories. CIDR provides the most up-to-date platforms, services, and statistical genetic support. This is an NIH-wide initiative that is administered by NHGRI. Information about current services offered can be accessed via: https://cidr.jhmi.edu .",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.172",
+          "title": "Human Genome Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362666",
@@ -3104,7 +3280,19 @@
       "post_date": "2026-05-07",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DA-27-012"
+      "url": "https://simpler.grants.gov/search?query=RFA-DA-27-012",
+      "award_ceiling": null,
+      "num_awards": "4",
+      "contact_name": "NIDA GED Program Staff",
+      "contact_email": "NIDA_GED_Program@nida.nih.gov",
+      "abstract": "The NIH Blueprint (a consortium of NIH Institutes that support neuroscience research) seeks to advance its mission by supporting the development, optimization, validation, and application of germline and somatic transgenic and gene-editing approaches in experimental systems modeling key features of human brain anatomy, circuitry, cognition, behavior, and lifespan. This initiative will build on the previously supported marmoset gene-editing infrastructure, by integrating New Approach Methodologies (NAMs) with other models, to advance understanding of human brain function and disease, including human-derived NAMs for cross-species comparisons across development. Many mechanisms of complex conditions, such as autism spectrum disorders, schizophrenia, and other behavioral/developmental disorders, cannot yet be captured in NAMs and are therefore high priorities for research investment to accelerate development and validation of human-derived NAMs. Appropriate models should be used and clearly justified as necessary for questions involving neuroanatomy, circuit function, cognition, behavior, or lifespan phenotyping related to human brain disease and function. Grant authorities are as follows: 42 U.S.C 241 and 284.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.279",
+          "title": "Drug Use and Addiction Research Programs"
+        }
+      ]
     },
     {
       "opportunity_id": "362314",
@@ -3216,7 +3404,19 @@
       "post_date": "2026-04-28",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-001"
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-001",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Institute on Aging",
+      "contact_email": "NIA-NOFO-Scientific@nih.gov",
+      "abstract": "The National Institute on Aging intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the Claude D. Pepper Older Americans Independence Centers (OAICs) award. The goal of the OAIC program is to establish centers of excellence in geriatrics research and research education to increase scientific knowledge leading to better ways to maintain or restore independence in older persons. OAIC awards are designed to develop or strengthen programs that focus on, and sustain progress in, a key area of aging research related to the mission of the OAIC program. Applicants should identify an area of focus in which progress could contribute to greater independence for substantial populations of older persons and offer opportunities for education in aging research. This area of focus should be a common theme around which all proposed OAIC activities are organized. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the P30 activity code. Investigators with expertise and insights into this area of aging research are encouraged to begin to consider applying for this new NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362025",
@@ -3300,7 +3500,27 @@
       "post_date": "2026-03-18",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-26-010"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-26-010",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NCI K9CIN",
+      "contact_email": "K9CIN_Grants@mail.nih.gov",
+      "abstract": "The goal of this RFA is to continue to support canine cancer immunotherapy clinical trials as indicators of safe and effective cancer treatments in humans. Pet dog patients develop cancer spontaneously and the courses of disease and treatment responses are similar to those in humans. Canine clinical trial results are translatable to humans. The assessment of responses to immunotherapy in immune-intact animals with existing cancers, such as pet dog patients, is the only way to preclinically take into account all facets of the immune response to cancer and to therapies. Ethically, pet dogs can benefit from the clinical trials by receiving cutting-edge therapies supported by the NIH, while providing important data informative to human disease. The network supported by this U01 RFA will consist of five U01 awards. One U01 will serve as a multifunctional Network Coordinating Center that will not only facilitate coordination across the Canine Cancer Immunotherapy Network (K9CIN) but will also perform limited research to support the network. Four U01 recipients will conduct canine clinical trials using immunotherapeutic agents alone or in combination with other treatment modalities. Through this reissue Notice of Funding Opportunity, the National Cancer Institute intends to continue to support canine immunotherapeutic development as the field continues to grow, in part because of NIH funding. In the last five years, canine immunotherapeutics such as immune checkpoint inhibitors have become available as have canine analytics, development of which were partially supported by NCI. The goal is to maintain the momentum for further development of canine analytics and therapeutics and the ability to evaluate novel and repurposed drugs, treatment combinations, and treatment dosing and sequencing in pet dogs in a timely fashion. This NOFO consolidates the prior U01 (RFA-CA-21-050) and U24 (RFA-CA-21-051) funding opportunities to streamline the application process for continued support to K9CIN. Applicants have the option of submitting either for the Network Coordinating Center with limited research focus or for conducting canine cancer immunotherapy clinical trials and correlative studies. These important canine cancer-related activities will provide a valuable opportunity for NIH support to benefit humans and dogs, at both ends of the leash.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.393",
+          "title": "Cancer Cause and Prevention Research"
+        },
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        },
+        {
+          "number": "93.395",
+          "title": "Cancer Treatment Research"
+        }
+      ]
     },
     {
       "opportunity_id": "361534",
@@ -3748,7 +3968,19 @@
       "post_date": "2026-02-11",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-LM-26-002"
+      "url": "https://simpler.grants.gov/search?query=RFA-LM-26-002",
+      "award_ceiling": null,
+      "num_awards": "1",
+      "contact_name": "NLM Extramural Programs",
+      "contact_email": "NLMProgram@nih.gov",
+      "abstract": "The National Library of Medicine (NLM) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for a Training Center of the Network of the National Library of Medicine (NNLM). Established in 1965 and organized geographically across the United States and its territories, the NNLM promotes and supports the initiatives, products, and services of the NLM and the National Institutes of Health (NIH). Over the years, the network has expanded its impact through strategic partnerships with a broad array of member organizations, including health sciences, hospital, academic, and public libraries; health professionals; data organizations; and community-based groups. The NNLM’s core mission is to enable the effective use of—and contribution to—health information and data made available by the NLM and NIH. The network achieves this by providing professional development for librarians and information specialists, and by supporting access to health information and outreach through libraries and community organizations. A central emphasis of the NNLM is increasing awareness of and engagement with NIH programs and resources. While the NNLM has traditionally focused on promoting NLM-specific products, it is now poised to expand its reach across the broader NIH community. The network will play a vital role in disseminating research findings, fostering community engagement and partnerships, and supporting participation in local clinical research. In doing so, the NNLM will enhance public understanding of NIH’s contributions and increase the use of NIH-supported information and data resources. The NNLM consists of three major components: 1) the Network Coordinating Center (NCC), 2) Regional Medical Libraries (RMLs), and 3) the Network Training Center (NTC). This announcement specifically pertains to the NTC, with companion NOFOs forthcoming for the NCC and RMLs. The NTC will focus on supporting training across the NNLM, including developing curricula, materials, and executing synchronous and asynchronous training sessions. The NTC will work with the RMLs and NCC to continually identify training needs for a variety of audiences and design innovative and engaging learning methods. The NTC will work closely with the NCC to develop and deliver evaluation measures to ensure learner satisfaction and that learning objectives are being met. The NTC should have strong competencies in instructional design and technology management, as well as subject-matter expertise in biomedical information and data. Grant authority that allows NLM to forecast this opportunity is as follows: Medical Library Assistance Act of 1965 (MLAA, P.L. 89-291).",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.879",
+          "title": "Medical Library Assistance"
+        }
+      ]
     },
     {
       "opportunity_id": "361284",
@@ -4144,7 +4376,19 @@
       "post_date": "2025-12-02",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-ES-26-004"
+      "url": "https://simpler.grants.gov/search?query=RFA-ES-26-004",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "Liam O'Fallon",
+      "contact_email": "ofallon@niehs.nih.gov",
+      "abstract": "The goal of the Pediatric and Reproductive Environmental Health Scholars (PREHS) program is to create a strong network of healthcare professionals who possess the skills and knowledge to address the complexities of pediatric and reproductive environmental health. The PREHS program will introduce new pediatric healthcare providers, obstetricians and gynecologists, and other healthcare professionals with state of the art environmental health training that blends academic research and practice-based applications in real-world settings. Furthermore, it provides scholars with experience in translating environmental health research for health professionals and community members. This Notice of Funding Opportunity (NOFO) does not allow appointed Scholars to lead an independent clinical trial but does allow them to obtain research experience in a clinical trial led by a mentor or co-mentor.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.113",
+          "title": "Environmental Health"
+        }
+      ]
     },
     {
       "opportunity_id": "360911",
@@ -6060,7 +6304,19 @@
       "post_date": "2025-05-22",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=NOT-AA-25-013"
+      "url": "https://simpler.grants.gov/search?query=NOT-AA-25-013",
+      "award_ceiling": null,
+      "num_awards": "1",
+      "contact_name": "Shailesh Kumar",
+      "contact_email": "shailesh.kumar2@nih.gov",
+      "abstract": "The National Institute on Alcohol Abuse and Alcoholism (NIAAA) launched the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) in 2012 to determine how adolescent alcohol-related disruption of normal brain growth patterns of structure, related brain function, and psychiatric health affects brain functioning in emerging adulthood. The consortium uses an accelerated longitudinal design and has acquired data on over 800 individuals between the ages of 12 to 32 years. This wide age range covers the period before onset of drinking, the transition from adolescence to young adulthood, the critical period for binge drinking, and the time of maturing out. This unique dataset provides novel information on the enduring and transient consequences of adolescent drinking on adult brain function and behavior. Current studies on adults drinking do not have this type of data. Renewal of this limited competition NOFO will enable NCANDA to continue to follow these participants up to 37 years of age and acquire data critical to understanding how early versus late onset drinking during adolescence differentially impacts drinking behavior in adulthood. This limited competition renewal will provide valuable information for developing evidence-based alcohol prevention strategies and early intervention approaches to prevent the progression to more severe drinking and AUD thereby preventing the development of chronic disease, improving health outcomes, and increasing quality of life and longevity. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the U24 activity code. Investigators with expertise and insights into this area of developmental neuroscience are encouraged to begin to consider applying for this new NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.273",
+          "title": "Alcohol Research Programs"
+        }
+      ]
     },
     {
       "opportunity_id": "358912",
