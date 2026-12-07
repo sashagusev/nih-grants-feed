@@ -1,7 +1,484 @@
 {
-  "updated_at": "2026-12-06T16:11:36.624432+00:00",
-  "count": 365,
+  "updated_at": "2026-12-07T20:33:07.016443+00:00",
+  "count": 378,
   "data": [
+    {
+      "opportunity_id": "361205",
+      "number": "RFA-DA-28-014",
+      "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization – Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIDA",
+      "post_date": "2026-12-07",
+      "close_date": "2028-10-13",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-DA-28-014",
+      "award_ceiling": null,
+      "num_awards": "10",
+      "contact_name": "The Brain Research Through Advancing Innovative Neurotechnologies® (BRAIN) Initiative",
+      "contact_email": "BRAINBBQS@od.nih.gov",
+      "abstract": "The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new approaches for synchronized, real-time collection of high-resolution behavioral, physiological (including brain activity), and environmental data from subjects behaving freely in naturalistic settings; and (2) new computational and theoretical models revealing how cognitive, physiological (including neural), and biomechanical processes interact as a system to produce behavior that is responsive to the organism's environment. This opportunity is intended to fund basic research involving human participants and/or non-human animals. Research including participants with psychiatric, neurological, or other diagnoses, or using disease-relevant animal models, will be supported when the goal is to understand fundamental behavioral processes across a range of biological contexts.",
+      "opening_date": "2027-01-09",
+      "cfda_list": [
+        {
+          "number": "93.00S",
+          "title": "Office of Behavioral and Social Sciences Research"
+        },
+        {
+          "number": "93.24R",
+          "title": "Mental Health Research - Research Projects"
+        },
+        {
+          "number": "93.473",
+          "title": "Complementary and Integrative Health - Research Projects"
+        },
+        {
+          "number": "93.543",
+          "title": "Vision Research - Research Projects"
+        },
+        {
+          "number": "93.AGR",
+          "title": "National Institute on Aging Research Projects"
+        },
+        {
+          "number": "93.BZ1",
+          "title": "Brain Research through Advancing Innovative Neurotechnologies (BRAIN) Initiative"
+        },
+        {
+          "number": "93.DA1",
+          "title": "Drug Use and Addiction Research Programs - Research Projects"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "362313",
+      "number": "RFA-DA-28-015",
+      "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIDA",
+      "post_date": "2026-12-07",
+      "close_date": "2027-02-09",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-DA-28-015",
+      "award_ceiling": null,
+      "num_awards": "4",
+      "contact_name": "NIDA GED Program Staff",
+      "contact_email": "NIDA_GED_Program@nida.nih.gov",
+      "abstract": "The NIH Blueprint (a consortium of NIH Institutes that support neuroscience research) seeks to advance its mission by supporting the development, optimization, validation, and application of germline and somatic transgenic and gene-editing approaches in experimental systems modeling key features of human brain anatomy, circuitry, cognition, behavior, and lifespan. Previously, Blueprint supported foundational development of marmoset gene-editing infrastructure to advance modeling capabilities of complex conditions such as autism spectrum disorders, schizophrenia and other behavioral/neurodevelopmental disorders in a tractable primate system. This funding opportunity reissue is expanding those fundamental developments by integrating New Approach Methodologies (NAMs) to advance our ability to bidirectionally examine disease mechanisms in organismal and human-derived systems for cross-species comparisons across development. Appropriate model systems should be proposed that clearly articulate and justify their utility in addressing aspects of neuroanatomy, circuit functions, cognition, behavior, and/or lifespan phenotyping related to disorders of the human brain.",
+      "opening_date": "2027-01-09",
+      "cfda_list": [
+        {
+          "number": "93.24R",
+          "title": "Mental Health Research - Research Projects"
+        },
+        {
+          "number": "93.543",
+          "title": "Vision Research - Research Projects"
+        },
+        {
+          "number": "93.AGR",
+          "title": "National Institute on Aging Research Projects"
+        },
+        {
+          "number": "93.BZ1",
+          "title": "Brain Research through Advancing Innovative Neurotechnologies (BRAIN) Initiative"
+        },
+        {
+          "number": "93.DA1",
+          "title": "Drug Use and Addiction Research Programs - Research Projects"
+        },
+        {
+          "number": "93.DE1",
+          "title": "Oral Diseases and Disorders Research -Research Projects"
+        },
+        {
+          "number": "93.ESR",
+          "title": "Environmental Health Sciences - Research Projects"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "359073",
+      "number": "PAR-28-102",
+      "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "",
+      "post_date": "2026-12-07",
+      "close_date": "2029-10-15",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=PAR-28-102",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "contact_email": "AncillaryStudies@nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) solicits applications that propose to conduct time-sensitive ancillary studies in conjunction with privately or publicly funded, active, ongoing clinical projects (parent projects). The parent project can be an interventional clinical trial, or a clinical study such as an observational study, or a disease-specific repository that will be actively collecting patient samples or clinical data. The parent project(s) should provide a cohort of well-characterized patients, infrastructure, data, and biological samples for the ancillary study. In an effort to streamline the application process and sustain momentum in this critical research area, this NOFO supports both exploratory/developmental and standard research projects through a grant award instrument. Successful ancillary studies will enhance the scientific content and value of the parent projects, improve the research community's understanding of a disease or organ system and thus may identify novel targets for diagnosis, treatment, and prevention of disease.",
+      "opening_date": "2027-01-11",
+      "cfda_list": [
+        {
+          "number": "93.00S",
+          "title": "Office of Behavioral and Social Sciences Research"
+        },
+        {
+          "number": "93.8RP",
+          "title": "National Institute of Allergy and Infectious Diseases- Research Projects"
+        },
+        {
+          "number": "93.ADR",
+          "title": "NIH Office for Research on Women's Health - Office of Autoimmune Research"
+        },
+        {
+          "number": "93.AGR",
+          "title": "National Institute on Aging Research Projects"
+        },
+        {
+          "number": "93.AR1",
+          "title": "Arthritis, Musculoskeletal and Skin Diseases Research - Research Projects"
+        },
+        {
+          "number": "93.DC1",
+          "title": "Research Related to Deafness and Communication Disorders - Research Project Grants (RPGs)"
+        },
+        {
+          "number": "93.ESR",
+          "title": "Environmental Health Sciences - Research Projects"
+        },
+        {
+          "number": "93.HG1",
+          "title": "Human Genome Research - Research Projects"
+        },
+        {
+          "number": "93.HL2",
+          "title": "National Heart, Lung, and Blood Institute - Research Projects"
+        },
+        {
+          "number": "93.NR1",
+          "title": "Nursing Research - Research Projects"
+        }
+      ],
+      "participating_icos": [
+        "NIAMS",
+        "NHLBI",
+        "NHGRI",
+        "NIA",
+        "NIAID",
+        "NIDCD",
+        "NIEHS",
+        "NINR"
+      ]
+    },
+    {
+      "opportunity_id": "362276",
+      "number": "PAR-28-069",
+      "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NCI",
+      "post_date": "2026-12-07",
+      "close_date": "2029-02-15",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=PAR-28-069",
+      "award_ceiling": null,
+      "num_awards": "18",
+      "contact_name": "R50 Mailbox",
+      "contact_email": "NCIR50@mail.nih.gov",
+      "abstract": "This notice of funding opportunity (NOFO) invites grant applications for the Research Specialist Award (R50), which provides salary support for outstanding, non-tenure track scientists working in research laboratories and core facilities who make essential contributions to cancer research. The Research Specialist Award is designed to encourage the development of stable research career opportunities for exceptional scientists who want to continue to pursue research within the context of an existing NCI-funded basic, translational, clinical, or population science cancer research program, but not serve as independent investigators. These highly trained, highly productive non-tenure track scientists are vital to sustaining the biomedical research enterprise. Working within laboratories, core facilities, and shared resources, they provide critical expertise, technical leadership, and continuity that strengthen the research infrastructure and enhance the productivity of cancer research programs. It is anticipated that only exceptional scientists who are committed to a research career within the context of an existing NCI-funded cancer research program, but do not want to serve as independent investigators, will be competitive for this award.",
+      "opening_date": "2027-01-18",
+      "cfda_list": [
+        {
+          "number": "93.CA5",
+          "title": "National Cancer Institute Research - Other Research"
+        }
+      ],
+      "participating_icos": [
+        "NCI"
+      ]
+    },
+    {
+      "opportunity_id": "360622",
+      "number": "RFA-DK-28-215",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIDDK",
+      "post_date": "2026-12-07",
+      "close_date": "2027-02-10",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-DK-28-215",
+      "award_ceiling": 1000000,
+      "num_awards": "1",
+      "contact_name": "Ludmila Pawlikowska Ph.D.",
+      "contact_email": "Ludmila.pawlikowska@nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) requests applications for the Data Coordinating Center (DCC) for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progression and develop new diagnostic biomarkers and outcome predictors to advance precision medicine for all IBD patients. The DCC will coordinate all IBDGC activities, including common protocol development for participant enrollment, data collection and dissemination and collaborations with the IBD research community.",
+      "opening_date": "2027-01-10",
+      "cfda_list": [
+        {
+          "number": "93.KRC",
+          "title": "Diabetes, Digestive, Kidney Extramural Research - Research Centers"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "360621",
+      "number": "RFA-DK-28-212",
+      "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIDDK",
+      "post_date": "2026-12-07",
+      "close_date": "2027-03-05",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-DK-28-212",
+      "award_ceiling": 500000,
+      "num_awards": "9",
+      "contact_name": "Ludmila Pawlikowska Ph.D.",
+      "contact_email": "Ludmila.pawlikowska@nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) requests applications for Genomic Research Centers (GRCs) and a Data Science Core for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progression and develop new diagnostic biomarkers and outcome predictors to advance precision medicine for all IBD patients. The GRCs will enroll participants, collect biospecimens and clinical data, and conduct scientific projects. One GRC will serve as the IBDGC Data Science Core and will lead computational and bioinformatic analyses across the Consortium.",
+      "opening_date": "2027-01-05",
+      "cfda_list": [
+        {
+          "number": "93.KRC",
+          "title": "Diabetes, Digestive, Kidney Extramural Research - Research Centers"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "361452",
+      "number": "RFA-NS-28-015",
+      "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NINDS",
+      "post_date": "2026-12-07",
+      "close_date": "2027-02-19",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-015",
+      "award_ceiling": 1350000,
+      "num_awards": "5",
+      "contact_name": "NINDS ADRD Administration and Program Staff",
+      "contact_email": "NINDSDONADRD@mail.nih.gov",
+      "abstract": "This notice of funding opportunity (NOFO) is intended to support collaborative research teams of three to six Principal Investigators (PIs) to elucidate neurodegenerative mechanisms of Alzheimer’s disease-related dementias (ADRD) and better understand their co-pathologies, mixed etiologies, and disease heterogeneity. Interdisciplinary teams are expected to integrate state-of-the-art technologies, complex disease models, New Approach Methodologies (NAMs), and human specimens to identify new therapeutic targets, biomarkers, or other factors influencing ADRD susceptibility, resilience, and pathology. Awardee teams will be organized into a “Center without Walls” consortium that transcends ADRD disease silos and facilitates rapid data sharing and cross-discipline communication.",
+      "opening_date": "2027-01-19",
+      "cfda_list": [
+        {
+          "number": "93.AGR",
+          "title": "National Institute on Aging Research Projects"
+        },
+        {
+          "number": "93.NS1",
+          "title": "Neurosciences and Neurological Disorders – Research Projects (RP)"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "361451",
+      "number": "RFA-NS-28-018",
+      "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NINDS",
+      "post_date": "2026-12-07",
+      "close_date": "2027-10-21",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-018",
+      "award_ceiling": null,
+      "num_awards": "7",
+      "contact_name": "NINDS Office of Neural Exposome and Toxicology and NINDS Office of Global Health and Health Disparities",
+      "contact_email": "NINDSONETOX@ninds.nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) invites applications to study how exposome factors experienced across the lifespan contribute to the onset and progression of Alzheimer's Disease Related Dementias (ADRD). Allowable research proposals will include mechanistic, translational, and/or human subject studies that aim to identify exposome factors that drive ADRD and to determine their underlying mechanisms. This initiative is expected to identify how exposome factors contribute to ADRD pathogenesis. This initiative is further expected to identify potential interventions for ADRD that prevent disease, promote resilience, and/or slow disease progression.",
+      "opening_date": "2027-01-19",
+      "cfda_list": [
+        {
+          "number": "93.AGR",
+          "title": "National Institute on Aging Research Projects"
+        },
+        {
+          "number": "93.NS1",
+          "title": "Neurosciences and Neurological Disorders – Research Projects (RP)"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "358821",
+      "number": "RFA-AA-28-005",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIAAA",
+      "post_date": "2026-12-07",
+      "close_date": "2027-02-10",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-AA-28-005",
+      "award_ceiling": null,
+      "num_awards": "2",
+      "contact_name": "Mark Egli",
+      "contact_email": "Mark.Egli@nih.gov",
+      "abstract": "This NOFO is for the Administrative Resource component for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. Using advanced tools, the consortia will identify mechanisms and markers for prevention and intervention, standardize neurofunctional measures, and replicate findings. Each consortium's Administrative Resource component will serve as its lead application, describe the scientific rationale for its projects, and oversee activities. It will coordinate resources, communications, and data collection; manage advisory and steering committees; and support appropriate data access, integration, and interpretation.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.AA5",
+          "title": "Alcohol Research Programs – Other Research"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "358827",
+      "number": "RFA-AA-28-007",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIAAA",
+      "post_date": "2026-12-07",
+      "close_date": "2027-02-10",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-AA-28-007",
+      "award_ceiling": null,
+      "num_awards": "16",
+      "contact_name": "Mark Egli",
+      "contact_email": "mark.egli@nih.gov",
+      "abstract": "This NOFO is for the Research Projects for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. One will focus on stress and negative effect; the other on neuroimmune and neuroinflammatory mechanisms. Each consortium will include coordinated, hypothesis-driven Research Projects, an Administrative Resource Core, and an optional Research Resource Core. Research projects will use advanced tools across biological levels, standardize protocols and measures, and share harmonized data and resources to strengthen reproducibility and identify mechanisms relevant to prevention and intervention.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.AA1",
+          "title": "Alcohol Research Programs – Research Projects"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "358826",
+      "number": "RFA-AA-28-006",
+      "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIAAA",
+      "post_date": "2026-12-07",
+      "close_date": "2027-02-10",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-AA-28-006",
+      "award_ceiling": null,
+      "num_awards": "2",
+      "contact_name": "Mark Egli",
+      "contact_email": "mark.egli@nih.gov",
+      "abstract": "This NOFO is for the Research Resource Cores for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. The goal is to identify mechanisms and markers for prevention and intervention. Within each consortium, Research Resource Cores will provide centralized technologies, services, and expertise to research projects and coordinate with Administrative Resource Cores. They will integrate multimodal data, harmonize protocols, support analysis and secure data sharing, and strengthen data quality, reproducibility, and collaboration across projects.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.AA5",
+          "title": "Alcohol Research Programs – Other Research"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "360385",
+      "number": "RFA-NS-28-017",
+      "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NINDS",
+      "post_date": "2026-12-07",
+      "close_date": "2028-09-28",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-017",
+      "award_ceiling": 550000,
+      "num_awards": "",
+      "contact_name": "Yolanda F. Vallejo, PhD",
+      "contact_email": "Yolanda.Vallejo.nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) solicits cooperative agreement applications for multi-site clinical trials testing the comparative effectiveness of existing medications, nonpharmacologic, and/or multimodal therapies for pain prevention or management. Trials must align with the NIH HEAL Initiative's mission and research interests and may evaluate preventive or treatment strategies for specific or co-occurring pain conditions. High-priority areas include research testing existing medications, devices, and repurposed therapeutics. This NOFO may NOT be used for trials proposing interventions to establish initial efficacy of drugs, devices, or biologics for approval by the Food and Drug Administration (FDA).",
+      "opening_date": "2027-01-26",
+      "cfda_list": [
+        {
+          "number": "93.473",
+          "title": "Complementary and Integrative Health - Research Projects"
+        },
+        {
+          "number": "93.AA1",
+          "title": "Alcohol Research Programs – Research Projects"
+        },
+        {
+          "number": "93.AGR",
+          "title": "National Institute on Aging Research Projects"
+        },
+        {
+          "number": "93.AR1",
+          "title": "Arthritis, Musculoskeletal and Skin Diseases Research - Research Projects"
+        },
+        {
+          "number": "93.CA1",
+          "title": "National Cancer Institute Research - Research Projects"
+        },
+        {
+          "number": "93.DE1",
+          "title": "Oral Diseases and Disorders Research -Research Projects"
+        },
+        {
+          "number": "93.HDR",
+          "title": "Child Health and Human Development Extramural Research Projects"
+        },
+        {
+          "number": "93.HEA",
+          "title": "The National Institute of Neurological Disorders and Stroke (NINDS) Helping to End Addiction Long-term® (HEAL) Initiative"
+        },
+        {
+          "number": "93.HL2",
+          "title": "National Heart, Lung, and Blood Institute - Research Projects"
+        },
+        {
+          "number": "93.KRP",
+          "title": "Diabetes, Digestive, Kidney Extramural Research - Research Projects"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "363052",
+      "number": "RFA-DK-28-112",
+      "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIDDK",
+      "post_date": "2026-12-07",
+      "close_date": "2030-05-30",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-DK-28-112",
+      "award_ceiling": null,
+      "num_awards": "30",
+      "contact_name": "NIDDKP30s@NIH.gov",
+      "contact_email": "NIDDKP30s@NIH.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, reproducibility, replication and research cost efficiencies at institutions that already have a large established research base in one of the above focused areas within NIDDK's mission. They should also provide a rich mentoring environment for trainees and early-stage investigators. The P30 Centers accomplish their purpose by providing a Pilot and Feasibility Grant Program, a Scientific Catalyst Program, and importantly shared access to the services of Cores. Within a given P30 Center, the Scientific Catalyst Program, which works within the Administrative Core, supports activities that strengthen the Center's scientific community and advance its research mission. Activities may include research team building, investigator mentoring, seminars, workshops, visiting scientists, and scientific research series. The program is intended to foster multidisciplinary collaboration, attract new investigators, and engage investigators with expertise relevant to the Center's chronic disease research focus. The Core Services reflect the research needs of the Center and may include research consultation along with services involving cell or other models, planning, analysis, hands-on services, access to expensive specialized equipment, other technical resources or training shared by the Center members and operated or overseen by recognized experts.",
+      "opening_date": "2027-05-01",
+      "cfda_list": [
+        {
+          "number": "93.KRC",
+          "title": "Diabetes, Digestive, Kidney Extramural Research - Research Centers"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "362957",
+      "number": "RFA-AI-28-006",
+      "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIAID",
+      "post_date": "2026-12-07",
+      "close_date": "2027-06-17",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-006",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "Division of Allergy, Immunology, and Transplantation",
+      "contact_email": "CDSSCC_UM1@mail.nih.gov",
+      "abstract": "The purpose of this notice of funding opportunity (NOFO) is to solicit applications for the National Institute of Allergy and Infectious Diseases (NIAID) Division of Allergy, Immunology and Transplantation (DAIT) Clinical Data, Safety, and Statistical Centers (CDSSC). The CDSSC will provide operational and scientific support for the design, development, execution, and analysis of NIAID-funded clinical research in the following disease areas: allergic diseases and asthma, autoimmune diseases, and transplantation.",
+      "opening_date": "2027-05-17",
+      "cfda_list": [
+        {
+          "number": "93.8RP",
+          "title": "National Institute of Allergy and Infectious Diseases- Research Projects"
+        }
+      ]
+    },
     {
       "opportunity_id": "361522",
       "number": "PAR-28-087",
@@ -331,30 +808,15 @@
       "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "ORIP",
+      "institute": "",
       "post_date": "2026-12-03",
       "close_date": "2028-01-25",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-28-018",
-      "award_ceiling": 300000,
-      "num_awards": "1",
-      "contact_name": "Office of Research Infrastructure Programs (ORIP)",
-      "contact_email": "ORIPDCM@mail.nih.gov",
-      "abstract": "This Notice of Funding Opportunity (NOFO) invites applications for continued support of the National Swine Resource and Research Center (NSRRC), a centralized national resource that creates, breeds, cryopreserves, and distributes genetically modified models for biomedical research. By providing consistent, high-quality, specific pathogen-free models, the NSRRC supports rigorous, reproducible research and reduces duplication and the costs of maintaining separate facilities and breeding programs. The Center provides genotyping, phenotyping, infectious disease monitoring, and research protocols, as well as information and training on model care, use, and suitability for studying human health and disease. The NSRRC also leads the development of alternative and complementary approaches, including new approach methodologies (NAMs), alongside in vivo models.",
-      "opening_date": "2026-12-25",
-      "cfda_list": [
-        {
-          "number": "93.3RC",
-          "title": "Research Infrastructure Programs - Research Centers"
-        },
-        {
-          "number": "93.8RC",
-          "title": "National Institute of Allergy and Infectious Diseases- Research Centers"
-        },
-        {
-          "number": "93.HL6",
-          "title": "National Heart, Lung, and Blood Institute - Research Centers"
-        }
+      "participating_icos": [
+        "ORIP",
+        "NHLBI",
+        "NIAID"
       ]
     },
     {
@@ -367,19 +829,7 @@
       "post_date": "2026-12-03",
       "close_date": "2027-01-26",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-016",
-      "award_ceiling": 1500000,
-      "num_awards": "5",
-      "contact_name": "Beth Anne Sieber, PhD",
-      "contact_email": "Beth-Anne.Sieber@nih.gov",
-      "abstract": "The purpose of the NINDS Morris K. Udall Discovery Center Without Walls (DCWoW) initiative is to advance innovative discovery research in Parkinson's disease (PD) through interdisciplinary team science. The initiative brings together researchers to address a critical challenge through a single integrated project, with the immediate objective of understanding disease etiology and the broader goal of informing improved therapeutic strategies for PD.",
-      "opening_date": "2026-12-26",
-      "cfda_list": [
-        {
-          "number": "93.NS1",
-          "title": "Neurosciences and Neurological Disorders – Research Projects (RP)"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-016"
     },
     {
       "opportunity_id": "361394",
@@ -702,74 +1152,6 @@
       "close_date": "2030-03-05",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PA-28-023",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Sarah Scharf",
-      "contact_email": "sarah.scharf@nih.gov",
-      "abstract": "This Notice of Funding Opportunity (NOFO) encourages the submission of collaborative research grant applications between investigators in the U.S. and Finland in areas of biomedical and behavioral research that are of mutual interest to the Research Council of Finland (RCF) and NIH under a bilateral partnership program. Proposed projects must be related to the programmatic interests of one or more of the participating NIH Institutes and Centers (ICs) based on their scientific missions and must also align with an area of interest identified by one of the RCF Finnish Research Flagships . Note while the Fogarty International Center (FIC) manages this program on behalf of NIH, FIC does not accept applications for this funding opportunity. The Research Project Grant (R01) mechanism supports discrete, specified, circumscribed projects based in scientific areas that represent the investigator's specific interests and competencies.",
-      "opening_date": "2027-01-05",
-      "cfda_list": [
-        {
-          "number": "93.242",
-          "title": "Mental Health Research Grants"
-        },
-        {
-          "number": "93.286",
-          "title": "Discovery and Applied Research for Technological Innovations to Improve Human Health"
-        },
-        {
-          "number": "93.393",
-          "title": "Cancer Cause and Prevention Research"
-        },
-        {
-          "number": "93.394",
-          "title": "Cancer Detection and Diagnosis Research"
-        },
-        {
-          "number": "93.395",
-          "title": "Cancer Treatment Research"
-        },
-        {
-          "number": "93.396",
-          "title": "Cancer Biology Research"
-        },
-        {
-          "number": "93.399",
-          "title": "Cancer Control"
-        },
-        {
-          "number": "93.846",
-          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
-        },
-        {
-          "number": "93.8RP",
-          "title": "National Institute of Allergy and Infectious Diseases- Research Projects"
-        },
-        {
-          "number": "93.989",
-          "title": "International Research and Research Training"
-        },
-        {
-          "number": "93.AGR",
-          "title": "National Institute on Aging Research Projects"
-        },
-        {
-          "number": "93.DE1",
-          "title": "Oral Diseases and Disorders Research -Research Projects"
-        },
-        {
-          "number": "93.KRP",
-          "title": "Diabetes, Digestive, Kidney Extramural Research - Research Projects"
-        },
-        {
-          "number": "93.TR3",
-          "title": "National Center for Advancing Translational Sciences - Cures Acceleration Network"
-        },
-        {
-          "number": "93.TR4",
-          "title": "National Center for Advancing Translational Sciences - Research Projects"
-        }
-      ],
       "participating_icos": [
         "FIC",
         "NIA",
@@ -818,218 +1200,6 @@
       "close_date": "2029-09-05",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-27-039",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIH SEED (Small business Education and Entrepreneurial Development)",
-      "contact_email": "SEEDinfo@nih.gov",
-      "abstract": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI.",
-      "opening_date": "2026-12-05",
-      "cfda_list": [
-        {
-          "number": "93.083",
-          "title": "Prevention of Disease, Disability, and Death through Immunization and Control of Respiratory and Related Diseases"
-        },
-        {
-          "number": "93.084",
-          "title": "Prevention of Disease, Disability, and Death by Infectious Diseases  "
-        },
-        {
-          "number": "93.113",
-          "title": "Environmental Health"
-        },
-        {
-          "number": "93.121",
-          "title": "Oral Diseases and Disorders Research"
-        },
-        {
-          "number": "93.136",
-          "title": "Injury Prevention and Control Research and State and Community Based Programs"
-        },
-        {
-          "number": "93.143",
-          "title": "NIEHS Superfund Hazardous Substances_Basic Research and Education"
-        },
-        {
-          "number": "93.172",
-          "title": "Human Genome Research"
-        },
-        {
-          "number": "93.173",
-          "title": "Research Related to Deafness and Communication Disorders"
-        },
-        {
-          "number": "93.1SB",
-          "title": "NIMHD Research – SBIR/STTR (SB)"
-        },
-        {
-          "number": "93.213",
-          "title": "Research and Training in Complementary and Integrative Health"
-        },
-        {
-          "number": "93.233",
-          "title": "National Center on Sleep Disorders Research"
-        },
-        {
-          "number": "93.273",
-          "title": "Alcohol Research Programs"
-        },
-        {
-          "number": "93.279",
-          "title": "Drug Use and Addiction Research Programs"
-        },
-        {
-          "number": "93.286",
-          "title": "Discovery and Applied Research for Technological Innovations to Improve Human Health"
-        },
-        {
-          "number": "93.313",
-          "title": "NIH Office of Research on Women's Health"
-        },
-        {
-          "number": "93.326",
-          "title": "Strengthening Public Health through Surveillance, Epidemiologic Research, Disease Detection and Prevention"
-        },
-        {
-          "number": "93.350",
-          "title": "National Center for Advancing Translational Sciences"
-        },
-        {
-          "number": "93.351",
-          "title": "Research Infrastructure Programs"
-        },
-        {
-          "number": "93.361",
-          "title": "Nursing Research"
-        },
-        {
-          "number": "93.393",
-          "title": "Cancer Cause and Prevention Research"
-        },
-        {
-          "number": "93.394",
-          "title": "Cancer Detection and Diagnosis Research"
-        },
-        {
-          "number": "93.395",
-          "title": "Cancer Treatment Research"
-        },
-        {
-          "number": "93.396",
-          "title": "Cancer Biology Research"
-        },
-        {
-          "number": "93.480",
-          "title": "Complementary and Integrative Health - SBIR/STTR"
-        },
-        {
-          "number": "93.625",
-          "title": "Vision Research - SBIR/STTR"
-        },
-        {
-          "number": "93.837",
-          "title": "Cardiovascular Diseases Research"
-        },
-        {
-          "number": "93.838",
-          "title": "Lung Diseases Research"
-        },
-        {
-          "number": "93.839",
-          "title": "Blood Diseases and Resources Research"
-        },
-        {
-          "number": "93.840",
-          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
-        },
-        {
-          "number": "93.846",
-          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
-        },
-        {
-          "number": "93.847",
-          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
-        },
-        {
-          "number": "93.853",
-          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
-        },
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        },
-        {
-          "number": "93.865",
-          "title": "Child Health and Human Development Extramural Research"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        },
-        {
-          "number": "93.879",
-          "title": "Medical Library Assistance"
-        },
-        {
-          "number": "93.AG7",
-          "title": "National Institute on Aging Small Business Projects"
-        },
-        {
-          "number": "93.DA2",
-          "title": "Drug Use and Addiction Research Programs - SBIR-STTR"
-        },
-        {
-          "number": "93.DC2",
-          "title": "Research Related to Deafness and Communication Disorders - Small Business Innovation Research (SBIR) & Small Business Technology Transfer (STTR)"
-        },
-        {
-          "number": "93.DE6",
-          "title": "Oral Diseases and Disorders Research - SBIR/STTR"
-        },
-        {
-          "number": "93.ESS",
-          "title": "Environmental Health Sciences - SBIR-STTR"
-        },
-        {
-          "number": "93.GM2",
-          "title": "Biomedical Research - SBIR-STTR (SB)"
-        },
-        {
-          "number": "93.HDS",
-          "title": "Child Health and Human Development Small Business Innovation Research & Small Business Technology Transfer Research"
-        },
-        {
-          "number": "93.HG6",
-          "title": "Human Genome Research - Small Business"
-        },
-        {
-          "number": "93.HL3",
-          "title": "National Heart, Lung, and Blood Institute - Small Business"
-        },
-        {
-          "number": "93.KSB",
-          "title": "Diabetes, Digestive, Kidney Extramural Research - SBIR-STTR"
-        },
-        {
-          "number": "93.LM5",
-          "title": "National Library of Medicine - Small Business"
-        },
-        {
-          "number": "93.NR4",
-          "title": "Nursing Research - SBIR-STTR"
-        },
-        {
-          "number": "93.SRS",
-          "title": "Hazardous Substances Research and Training Program – SBIR"
-        },
-        {
-          "number": "93.TR5",
-          "title": "National Center for Advancing Translational Sciences - Small Business"
-        }
-      ],
       "participating_icos": [
         "NEI",
         "NHLBI",
@@ -1630,7 +1800,19 @@
       "post_date": "2026-11-03",
       "close_date": "2027-02-01",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DK-28-314"
+      "url": "https://simpler.grants.gov/search?query=RFA-DK-28-314",
+      "award_ceiling": 750000,
+      "num_awards": "5",
+      "contact_name": "Deepak Nihalani",
+      "contact_email": "deepak.nihalani@nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) seeks support for continuation of the NIDDK George M. O'Brien Urology Cooperative Research Centers (U54). The Urology Cooperative Research Centers foster impactful, multi-disciplinary research through collaborations within and outside the Centers and serve as a national resource for the urology research community.",
+      "opening_date": "2027-01-01",
+      "cfda_list": [
+        {
+          "number": "93.KRC",
+          "title": "Diabetes, Digestive, Kidney Extramural Research - Research Centers"
+        }
+      ]
     },
     {
       "opportunity_id": "360946",
@@ -1973,19 +2155,7 @@
       "post_date": "2026-10-20",
       "close_date": "2027-11-01",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DC-28-001",
-      "award_ceiling": 450000,
-      "num_awards": "5",
-      "contact_name": "Division of Scientific Programs",
-      "contact_email": "NIDCDNetworkU24@mail.nih.gov",
-      "abstract": "The objective of this Notice of Funding Opportunity (NOFO) is to continue to support laboratories that constitute a collaborative network, the NIDCD National Human Ear Resource Network, to serve as a national technological resource for auditory and vestibular researchers to use human inner and middle ear tissues for a range of basic and clinical studies to advance knowledge and treatment of auditory and vestibular disorders.",
-      "opening_date": "2027-02-05",
-      "cfda_list": [
-        {
-          "number": "93.173",
-          "title": "Research Related to Deafness and Communication Disorders"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-DC-28-001"
     },
     {
       "opportunity_id": "361208",
@@ -2336,6 +2506,22 @@
       "close_date": "2029-09-25",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-28-022",
+      "award_ceiling": null,
+      "num_awards": "12",
+      "contact_name": "Bradley T. Scroggins",
+      "contact_email": "bradley.scroggins@nih.gov",
+      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) invites applications for P50 Research Center Grants for Specialized Programs of Research Excellence (SPOREs). Based on the proposed research, applications may be jointly funded with the National Institute of Dental and Craniofacial Research (NIDCR). This is a re-issuance of PAR-23-284 . The program will fund P50 SPORE grants to support state-of-the-art investigator-initiated translational research that will contribute to improved prevention, early detection, diagnosis, and treatment of an organ-specific cancer or a highly related group of cancers. The research supported through this program must be translational and be based on human biology research using cellular, molecular, structural, biochemical, and/or genetic experimental approaches. SPORE projects must reach a translational human endpoint within the project period of the grant.",
+      "opening_date": "2026-12-25",
+      "cfda_list": [
+        {
+          "number": "93.121",
+          "title": "Oral Diseases and Disorders Research"
+        },
+        {
+          "number": "93.395",
+          "title": "Cancer Treatment Research"
+        }
+      ],
       "participating_icos": [
         "NCI",
         "NIDCR"
@@ -2772,27 +2958,7 @@
       "post_date": "2026-10-09",
       "close_date": "2027-02-09",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-013",
-      "award_ceiling": 700000,
-      "num_awards": "1",
-      "contact_name": "Tram Kim Lam, PhD, MPH",
-      "contact_email": "lamt@mail.nih.gov",
-      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute invites applications to the Carcinogen Hazard Assessment Monographs Program (CHAMP) Initiative . NCI seeks meritorious proposals to critically and systematically evaluate the scientific evidence on carcinogenic hazards to humans. Identifying potential carcinogens is essential for guiding and advancing cancer research, as well as informing cancer control and prevention efforts.",
-      "opening_date": "2027-01-09",
-      "cfda_list": [
-        {
-          "number": "93.393",
-          "title": "Cancer Cause and Prevention Research"
-        },
-        {
-          "number": "93.396",
-          "title": "Cancer Biology Research"
-        },
-        {
-          "number": "93.399",
-          "title": "Cancer Control"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-013"
     },
     {
       "opportunity_id": "359152",
@@ -2804,23 +2970,7 @@
       "post_date": "2026-10-09",
       "close_date": "2029-03-01",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AR-28-001",
-      "award_ceiling": 500000,
-      "num_awards": "30",
-      "contact_name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)",
-      "contact_email": "NIAMSCentersProgram@mail.nih.gov",
-      "abstract": "The overall goal of this program is to accelerate scientific discovery, improve research efficiency, and enhance the translation of research findings into improved health outcomes. Centers funded under this program will also foster multidisciplinary collaboration, support workforce development across career stages, and promote training in emerging areas such as data science, artificial intelligence, and implementation research. The National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS) requests applications for the NIAMS P30 Centers Program to support integrated research Centers within its mission areas of skin biology and diseases; bone, muscle, and orthopaedic research; and rheumatic diseases. The NIAMS P30 Centers Program supports Centers that provide coordinated research infrastructure, shared resources, and methodological expertise to advance basic, translational, and clinical research. These Centers are expected to integrate state-of-the-art research resources with capabilities that support clinical and translational research, including the development, testing, and dissemination of novel analytical methods, study designs, outcome measures, and data-driven approaches.",
-      "opening_date": "2027-01-01",
-      "cfda_list": [
-        {
-          "number": "93.313",
-          "title": "NIH Office of Research on Women's Health"
-        },
-        {
-          "number": "93.846",
-          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-AR-28-001"
     },
     {
       "opportunity_id": "361431",
@@ -3072,59 +3222,7 @@
       "post_date": "2026-09-30",
       "close_date": "2029-02-08",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-010",
-      "award_ceiling": null,
-      "num_awards": "5",
-      "contact_name": "Hermon R. Gebrehiwet, Dr.P.H., CCRP",
-      "contact_email": "BRAINResOppHu@ninds.nih.gov",
-      "abstract": "This funding opportunity supports transformative, mechanistic research aimed at understanding how the human brain functions. Applications should seek to reveal how the dynamic activity of individual neurons and ensembles of neurons within spatially organized brain networks gives rise to internal experiences, such as sensations, perceptions, emotions, thoughts, and memories, as well as to observable motor and social behaviors. To achieve fundamental mechanistic insights into human brain function, proposed studies are expected to leverage opportunities made possible by invasive surgical procedures in humans, such as intracranial recording or stimulation. These investigations may be enhanced by incorporating complementary experimental models or systems that provide access to knowledge, techniques, or resources not otherwise available in human neuroscience research. Such integration is encouraged to strengthen the mechanistic understanding of human brain function and to connect discoveries across species and biological scales. This program builds on cutting-edge advances enabled by the BRAIN Initiative and the broader neuroscience community. Projects supported through this opportunity are expected to produce transformative outcomes by the end of the funding period. Approaches should be rigorous, mechanistic, and innovative by (1) maximizing opportunities to conduct innovative in vivo human neuroscience research made available by direct access to the human brain from invasive surgical procedures, (2) employing approaches guided by specified theoretical constructs and/or quantitative, mechanistic models. Funded investigators will join a consortium working group, coordinated by the NIH, to identify consensus standards of practice, including neuroethical considerations, to collect and provide data for ancillary studies, and to aggregate and standardize data for dissemination among the wider scientific community.",
-      "opening_date": "2027-01-08",
-      "cfda_list": [
-        {
-          "number": "93.173",
-          "title": "Research Related to Deafness and Communication Disorders"
-        },
-        {
-          "number": "93.213",
-          "title": "Research and Training in Complementary and Integrative Health"
-        },
-        {
-          "number": "93.242",
-          "title": "Mental Health Research Grants"
-        },
-        {
-          "number": "93.273",
-          "title": "Alcohol Research Programs"
-        },
-        {
-          "number": "93.279",
-          "title": "Drug Use and Addiction Research Programs"
-        },
-        {
-          "number": "93.286",
-          "title": "Discovery and Applied Research for Technological Innovations to Improve Human Health"
-        },
-        {
-          "number": "93.372",
-          "title": "21st Century Cures Act -\tBrain Research through Advancing Innovative Neurotechnologies"
-        },
-        {
-          "number": "93.853",
-          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
-        },
-        {
-          "number": "93.865",
-          "title": "Child Health and Human Development Extramural Research"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-010"
     },
     {
       "opportunity_id": "359657",
@@ -3196,18 +3294,6 @@
       "close_date": "2027-05-25",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-28-057",
-      "award_ceiling": 500000,
-      "num_awards": "1",
-      "contact_name": "DCP CBB",
-      "contact_email": "ncipcdc@nih.gov",
-      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) is soliciting applications for the establishment of the Management and Data Coordination Unit (MDCU), one of the two scientific components of the Pancreatic Cancer Detection Consortium (PCDC). The PCDC will continue to address one of the four research priorities identified in the National Cancer Institute's 2014 Scientific Framework for Pancreatic Ductal Adenocarcinoma and conduct research on early detection of pancreatic ductal adenocarcinoma (PDAC) and characterization of its precursor lesions to identify those patients who are at high risk of progression to cancer. The PCDC-MDCU will provide support towards collaborative efforts such as study design, protocol development, statistical analysis, coordination and data management. Other PCDC-MDCU activities include: coordination and support towards biorepository building; and organizational and logistics support for PCDC activities.",
-      "opening_date": "2026-12-25",
-      "cfda_list": [
-        {
-          "number": "93.393",
-          "title": "Cancer Cause and Prevention Research"
-        }
-      ],
       "participating_icos": [
         "NCI"
       ]
@@ -3397,6 +3483,38 @@
       "close_date": "2029-04-17",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-27-051",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Heather L. Kimmel",
+      "contact_email": "heather.kimmel@nih.gov",
+      "abstract": "The National Institutes of Health seek to advance their mission by providing the scientific community with the opportunity to request access to biospecimens from the Adolescent Brain Cognitive Development SM (ABCD) Study, the HEALthy Brain and Child Development (HBCD) Study, and the Population Assessment of Tobacco and Health (PATH) Study to conduct research consistent with the respective study objectives that will maximize the scientific utility of these limited samples. Applications should expand the knowledge gained from these studies and advance our understanding of the multiple genetic and environmental factors, such as exposure to substances, that affect health and disease over the course of a lifetime.",
+      "opening_date": "2026-09-01",
+      "cfda_list": [
+        {
+          "number": "93.121",
+          "title": "Oral Diseases and Disorders Research"
+        },
+        {
+          "number": "93.242",
+          "title": "Mental Health Research Grants"
+        },
+        {
+          "number": "93.273",
+          "title": "Alcohol Research Programs"
+        },
+        {
+          "number": "93.279",
+          "title": "Drug Use and Addiction Research Programs"
+        },
+        {
+          "number": "93.399",
+          "title": "Cancer Control"
+        },
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ],
       "participating_icos": [
         "NIDA",
         "NIAAA",
@@ -3535,18 +3653,6 @@
       "close_date": "2028-10-02",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-27-068",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "MSR P30",
-      "contact_email": "MSRP30Mailbox@nih.gov",
-      "abstract": "This Notice of Funding Opportunity (NOFO) supports \"mature\" resources at synchrotron facilities that provide user access to X-ray beamlines for static and dynamic imaging of biological systems ranging from molecules to organs. \"Mature\" refers to the techniques made available at the resource beamlines, which must be well established and provide utility to the communities they serve without requiring significant novel technology development. Applications may only request support for existing synchrotron resources that are currently supported by NIGMS funding. The facility is expected to be maintained or upgraded to current best practices, make its capabilities and availability known to the biomedical research community through outreach activities, and provide user training and support.This is a Notice of Funding Opportunity (NOFO) for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Please see Section III. Eligibility for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding.",
-      "opening_date": "2026-09-02",
-      "cfda_list": [
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        }
-      ],
       "participating_icos": [
         "NIGMS"
       ]
@@ -3588,23 +3694,7 @@
       "post_date": "2026-08-31",
       "close_date": "2027-01-11",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-27-005",
-      "award_ceiling": 700000,
-      "num_awards": "4",
-      "contact_name": "Suzanne Forry, Ph.D.",
-      "contact_email": "forryscs@mail.nih.gov",
-      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) solicits applications for research on novel therapies for adult glioblastoma (GBM). The goal is to improve the treatment of adult GBM by developing novel effective agents that can cross the blood brain barrier (BBB) and testing them clinically. Successful early-stage trials of new drugs from this NOFO would transition seamlessly to later stage trials using well-established NCI clinical trial mechanisms. To implement this concept, a highly collaborative GBM Therapeutics Network (GTN) of cross-cutting teams will be established, each team capable of driving therapeutic agent(s) from pre-clinical development, through investigational new drugs (IND) studies, into pilot clinical studies in humans. Appropriate therapeutic agents include: (1) novel agents or (2) agents or combinations approved for other indications and repurposed for treatment of GBM following appropriate preclinical studies. The scope of the NOFO, from late pre-clinical through early (Phase 0/1) clinical studies, uniquely spans a gap in the GBM drug development process.",
-      "opening_date": "2026-09-01",
-      "cfda_list": [
-        {
-          "number": "93.394",
-          "title": "Cancer Detection and Diagnosis Research"
-        },
-        {
-          "number": "93.395",
-          "title": "Cancer Treatment Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-27-005"
     },
     {
       "opportunity_id": "361187",
@@ -3767,6 +3857,18 @@
       "close_date": "2029-05-26",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-27-054",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Federico Bernal, Ph.D.",
+      "contact_email": "federico.bernal@nih.gov",
+      "abstract": "The Institutional Development Awards (IDeA) program supports biomedical research capacity building in states that have historically received low levels of NIH funding. The Centers of Biomedical Research Excellence: Development Phase (COBRE-D) program supports institutions in IDeA states to increase their biomedical research capacity in a broad scientific area of strategic importance to them but for which they have limited existing infrastructure or expertise.COBRE-D supports a long-term institutional vision focused on the recruitment and mentoring of early-career investigators with supplemental start-up packages for new hires, the establishment of research facilities, and enhancement of research administration support services. This program serves as an on-ramp for less-resourced institutions to the Centers of Biomedical Research Excellence: Expansion/Sustainability Phases (COBRE-E/S) program. This is a Notice of Funding Opportunity (NOFO) for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Please see Section III. Eligibility for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered.",
+      "opening_date": "2026-08-25",
+      "cfda_list": [
+        {
+          "number": "93.859",
+          "title": "Biomedical Research and Research Training"
+        }
+      ],
       "participating_icos": [
         "NIGMS"
       ]
@@ -3823,38 +3925,6 @@
       "close_date": "2028-07-01",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-27-022",
-      "award_ceiling": 5000000,
-      "num_awards": "102",
-      "contact_name": "Xiang-Ning Li, MD, PhD",
-      "contact_email": "xiang-ning.li@nih.gov",
-      "abstract": "This Notice of Funding Opportunity (NOFO) announces the restructured Shared Instrumentation Grant (SIG) Program that consolidates three existing shared-use instrumentation programs, i.e., the Shared Instrumentation Grant program, the High-End Instrumentation Grant program, and the Basic Instrumentation Grant program. The NOFO invites applications from groups of NIH-supported investigators to purchase or upgrade a single state-of-the-art commercially available instrument or an integrated instrumentation system. The instruments purchased through the SIG Program are required to be optimally shared among the users to ensure efficient and cost-effective research operations, enable rigorous and reproducible measurements, and encourage collaborative research and benefit broad research communities at large. The minimum award is $300,000. There is no cap on the total cost of the instrument; however, the maximum award is $5,000,000. Cost sharing is required for premium instruments or special use instruments.",
-      "opening_date": "2026-07-27",
-      "cfda_list": [
-        {
-          "number": "93.310",
-          "title": "Trans-NIH Research Support"
-        },
-        {
-          "number": "93.351",
-          "title": "Research Infrastructure Programs"
-        },
-        {
-          "number": "93.855",
-          "title": "Allergy and Infectious Diseases Research"
-        },
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        }
-      ],
       "participating_icos": [
         "ORIP",
         "NEI",
@@ -4079,71 +4149,7 @@
       "post_date": "2026-06-16",
       "close_date": "2029-02-20",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-27-007",
-      "award_ceiling": null,
-      "num_awards": "3",
-      "contact_name": "Mohamed Hachicha, PhD",
-      "contact_email": "mohamed.hachicha@nih.gov",
-      "abstract": "The purpose of this Notice of Funding Opportunity (NOFO) is to support the preclinical optimization and development of safe, effective, and non-addictive small molecule and biologic therapeutics for the treatment of pain. The goal of the program is to accelerate the advancement of promising early-stage therapeutic candidates and facilitate their readiness for Phase II clinical trials. Applicants must have a promising small molecule or biologic lead candidate for optimization, a strong biological rationale for the proposed approach, and established assays to guide the optimization process. The scope of the program includes lead optimization, early-stage development activities, IND-enabling studies, development of pharmacodynamic and/or target engagement biomarkers, preparation and submission of an Investigational New Drug (IND) application, and Phase I clinical testing. This is a milestone-driven, phased cooperative agreement program that involves active participation by NIH program staff in project planning and ongoing monitoring of research progress.",
-      "opening_date": "2026-09-21",
-      "cfda_list": [
-        {
-          "number": "93.213",
-          "title": "Research and Training in Complementary and Integrative Health"
-        },
-        {
-          "number": "93.233",
-          "title": "National Center on Sleep Disorders Research"
-        },
-        {
-          "number": "93.273",
-          "title": "Alcohol Research Programs"
-        },
-        {
-          "number": "93.279",
-          "title": "Drug Use and Addiction Research Programs"
-        },
-        {
-          "number": "93.395",
-          "title": "Cancer Treatment Research"
-        },
-        {
-          "number": "93.837",
-          "title": "Cardiovascular Diseases Research"
-        },
-        {
-          "number": "93.838",
-          "title": "Lung Diseases Research"
-        },
-        {
-          "number": "93.839",
-          "title": "Blood Diseases and Resources Research"
-        },
-        {
-          "number": "93.840",
-          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
-        },
-        {
-          "number": "93.846",
-          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
-        },
-        {
-          "number": "93.853",
-          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
-        },
-        {
-          "number": "93.865",
-          "title": "Child Health and Human Development Extramural Research"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-27-007"
     },
     {
       "opportunity_id": "359702",
@@ -4619,118 +4625,6 @@
       "close_date": "2029-05-05",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PA-27-036",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Division of Biomedical Research Workforce (DBRW)",
-      "contact_email": "NIHTrain@mail.nih.gov",
-      "abstract": "The National Institutes of Health (NIH) Research Education Program supports research education activities in the mission areas of the NIH. The overarching goal of the Research Education program is to: Support educational activities that complement and/or enhance training of a workforce to meet the nation's biomedical, behavioral and clinical research needs; Help recruit individuals with specific specialty or disciplinary backgrounds to research careers in biomedical, behavioral and clinical sciences; and Foster a better understanding of biomedical, behavioral and clinical research and its implications.",
-      "opening_date": "2026-08-25",
-      "cfda_list": [
-        {
-          "number": "93.113",
-          "title": "Environmental Health"
-        },
-        {
-          "number": "93.121",
-          "title": "Oral Diseases and Disorders Research"
-        },
-        {
-          "number": "93.172",
-          "title": "Human Genome Research"
-        },
-        {
-          "number": "93.173",
-          "title": "Research Related to Deafness and Communication Disorders"
-        },
-        {
-          "number": "93.233",
-          "title": "National Center on Sleep Disorders Research"
-        },
-        {
-          "number": "93.242",
-          "title": "Mental Health Research Grants"
-        },
-        {
-          "number": "93.273",
-          "title": "Alcohol Research Programs"
-        },
-        {
-          "number": "93.279",
-          "title": "Drug Use and Addiction Research Programs"
-        },
-        {
-          "number": "93.310",
-          "title": "Trans-NIH Research Support"
-        },
-        {
-          "number": "93.313",
-          "title": "NIH Office of Research on Women's Health"
-        },
-        {
-          "number": "93.361",
-          "title": "Nursing Research"
-        },
-        {
-          "number": "93.398",
-          "title": "Cancer Research Manpower"
-        },
-        {
-          "number": "93.837",
-          "title": "Cardiovascular Diseases Research"
-        },
-        {
-          "number": "93.838",
-          "title": "Lung Diseases Research"
-        },
-        {
-          "number": "93.839",
-          "title": "Blood Diseases and Resources Research"
-        },
-        {
-          "number": "93.840",
-          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
-        },
-        {
-          "number": "93.847",
-          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
-        },
-        {
-          "number": "93.853",
-          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
-        },
-        {
-          "number": "93.855",
-          "title": "Allergy and Infectious Diseases Research"
-        },
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        },
-        {
-          "number": "93.865",
-          "title": "Child Health and Human Development Extramural Research"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        },
-        {
-          "number": "93.879",
-          "title": "Medical Library Assistance"
-        },
-        {
-          "number": "93.T21",
-          "title": "INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE"
-        },
-        {
-          "number": "93.THR",
-          "title": "NIH Tribal Health Research Office (THRO)"
-        }
-      ],
       "participating_icos": [
         "OD",
         "NEI",
@@ -6093,7 +5987,91 @@
       "post_date": "2026-05-12",
       "close_date": "2028-06-15",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-OD-27-004"
+      "url": "https://simpler.grants.gov/search?query=RFA-OD-27-004",
+      "award_ceiling": 500000,
+      "num_awards": "4",
+      "contact_name": "Charlene Schramm, Ph.D.",
+      "contact_email": "schrammc@nih.gov",
+      "abstract": "The NIH INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE (INCLUDE) Project seeks to improve health and quality-of-life for individuals with Down syndrome. The purpose of this Notice of Funding Opportunity (NOFO) is to solicit Transformative Research Award applications to support individual scientists or groups of scientists proposing groundbreaking, exceptionally innovative, original, and/or unconventional research that has the potential to create new scientific paradigms, establish entirely new and improved clinical approaches, or develop transformative technologies related to Down syndrome. Applications are welcome in all topics relevant to Down syndrome-related research or its co-occurring conditions. No preliminary data are required. Projects must clearly demonstrate, based on the strength of the logic, a compelling potential to produce a major impact in research related to Down syndrome.",
+      "opening_date": "2026-09-15",
+      "cfda_list": [
+        {
+          "number": "93.121",
+          "title": "Oral Diseases and Disorders Research"
+        },
+        {
+          "number": "93.173",
+          "title": "Research Related to Deafness and Communication Disorders"
+        },
+        {
+          "number": "93.233",
+          "title": "National Center on Sleep Disorders Research"
+        },
+        {
+          "number": "93.242",
+          "title": "Mental Health Research Grants"
+        },
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        },
+        {
+          "number": "93.350",
+          "title": "National Center for Advancing Translational Sciences"
+        },
+        {
+          "number": "93.351",
+          "title": "Research Infrastructure Programs"
+        },
+        {
+          "number": "93.395",
+          "title": "Cancer Treatment Research"
+        },
+        {
+          "number": "93.837",
+          "title": "Cardiovascular Diseases Research"
+        },
+        {
+          "number": "93.838",
+          "title": "Lung Diseases Research"
+        },
+        {
+          "number": "93.839",
+          "title": "Blood Diseases and Resources Research"
+        },
+        {
+          "number": "93.840",
+          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+        },
+        {
+          "number": "93.846",
+          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
+        },
+        {
+          "number": "93.847",
+          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
+        },
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        },
+        {
+          "number": "93.865",
+          "title": "Child Health and Human Development Extramural Research"
+        },
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        },
+        {
+          "number": "93.867",
+          "title": "Vision Research"
+        },
+        {
+          "number": "93.879",
+          "title": "Medical Library Assistance"
+        }
+      ]
     },
     {
       "opportunity_id": "360653",
@@ -6220,30 +6198,6 @@
       ]
     },
     {
-      "opportunity_id": "359732",
-      "number": "PAR-27-082",
-      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NIAID",
-      "post_date": "2026-05-07",
-      "close_date": "2029-05-25",
-      "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-082",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Chelsea Boyd, Ph.D.",
-      "contact_email": "chelsea.boyd@nih.gov",
-      "abstract": "This notice of funding opportunity (NOFO) invites submission of investigator-initiated Program Project (P01) applications. The proposed Programs should address scientific areas relevant to the NIAID mission including: biology and pathogenesis of infectious microbes, including HIV; host-microbe interactions; mechanisms regulating immune system development and function across the lifespan, and in response to infectious pathogens; immune dysfunction resulting in allergy, asthma, autoimmunity, immunodeficiency, or transplant rejection; and translational research to develop vaccines, therapeutics, and diagnostics to prevent and treat infectious and immune-mediated diseases. Each application submitted to this NOFO must include at least two related, synergistic Research Projects that share a common central theme, focus, and/or overall objective; and an Administrative Core. An application may include Scientific Core(s), if needed for the proposed research.",
-      "opening_date": "2026-08-25",
-      "cfda_list": [
-        {
-          "number": "93.855",
-          "title": "Allergy and Infectious Diseases Research"
-        }
-      ]
-    },
-    {
       "opportunity_id": "359692",
       "number": "PAR-27-083",
       "title": "NIAID Resource-Related Research Projects (R24 Clinical Trial Not Allowed)",
@@ -6259,6 +6213,30 @@
       "contact_name": "Chelsea Boyd, Ph.D.",
       "contact_email": "chelsea.boyd@nih.gov",
       "abstract": "This notice of funding opportunity (NOFO) invites applications for investigator-initiated Resource-Related Research Projects (R24). The proposed resource must provide a significant benefit to currently funded high priority projects in need of further coordination and support in the areas specified. This mechanism may also be used to support development of a new resource to the broader scientific community of the National Institute of Allergy and Infectious Diseases (NIAID). It is anticipated that the request for resource support through the R24 activity code will occur on an infrequent basis and only in circumstances where other mechanisms of support from the NIAID are not appropriate.The proposed resources should be relevant to the scientific areas of the NIAID mission including the biology, pathogenesis, and host response to microbes, including HIV; the mechanisms of normal immune function and immune dysfunction resulting in autoimmunity, immunodeficiency, allergy, asthma, and transplant rejection; and translational research to develop vaccines, therapeutics, and diagnostics to prevent and treat infectious, immune-mediated, and allergic diseases.",
+      "opening_date": "2026-08-25",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "359732",
+      "number": "PAR-27-082",
+      "title": "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NIAID",
+      "post_date": "2026-05-07",
+      "close_date": "2026-12-07",
+      "status": "posted",
+      "url": "https://simpler.grants.gov/search?query=PAR-27-082",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Chelsea Boyd, Ph.D.",
+      "contact_email": "chelsea.boyd@nih.gov",
+      "abstract": "This notice of funding opportunity (NOFO) invites submission of investigator-initiated Program Project (P01) applications. The proposed Programs should address scientific areas relevant to the NIAID mission including: biology and pathogenesis of infectious microbes, including HIV; host-microbe interactions; mechanisms regulating immune system development and function across the lifespan, and in response to infectious pathogens; immune dysfunction resulting in allergy, asthma, autoimmunity, immunodeficiency, or transplant rejection; and translational research to develop vaccines, therapeutics, and diagnostics to prevent and treat infectious and immune-mediated diseases. Each application submitted to this NOFO must include at least two related, synergistic Research Projects that share a common central theme, focus, and/or overall objective; and an Administrative Core. An application may include Scientific Core(s), if needed for the proposed research.",
       "opening_date": "2026-08-25",
       "cfda_list": [
         {
@@ -6354,30 +6332,6 @@
       "close_date": "2027-03-05",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-27-081",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Paul G. Grothaus, Ph.D.",
-      "contact_email": "grothausp@mail.nih.gov",
-      "abstract": "The purpose of this Notice of Funding Opportunity (NOFO) is to support investigators who have the interest and capability to join efforts for the discovery of in vivo chemical probes for novel brain targets. It is expected that applicants will have, in hand, the starting compounds (validated hits) for chemical optimization and bioassays for testing new analog compounds.Through this NOFO, NIH wishes to stimulate research in:Discovery and development of novel, small molecules for their potential use in understanding biological processes relevant to the missions of National Institute of Mental Health (NIMH), National Institute on Drug Abuse (NIDA), National Eye Institute (NEI), and/or National Institute on Aging (NIA) andDiscovery and/or validation of novel, biological targets that will inform studies of brain disease mechanisms.Emphasis will be placed on projects that provide new insight into important disease-related biological targets and biological processes.",
-      "opening_date": "2026-05-05",
-      "cfda_list": [
-        {
-          "number": "93.242",
-          "title": "Mental Health Research Grants"
-        },
-        {
-          "number": "93.279",
-          "title": "Drug Use and Addiction Research Programs"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        }
-      ],
       "participating_icos": [
         "NIA",
         "NEI",
@@ -6646,8 +6600,33 @@
       "close_date": "2028-11-02",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-27-012",
-      "participating_icos": [
-        "NHLBI"
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Yves Rosenberg, MD, MPH",
+      "contact_email": "rosenbey@nhlbi.nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) supports applications to develop and conduct a Clinical Coordinating Center (CCC) for investigator-initiated multi-site clinical trials including efficacy, comparative effectiveness, pragmatic and/or dissemination and implementation science clinical trials. Trials using innovative designs such as platform trials, adaptive, and Bayesian designs are encouraged. These trials may include ones that test different therapeutic, behavioral, dissemination and implementation science clinical trials and/or prevention strategies.Trials for which this NOFO applies must be relevant to the research mission of the NHLBI and meet the NIH definition of a clinical trial (see NOT-OD-15-015). For additional information about the mission, strategic vision, and research priorities of the NHLBI, applicants are encouraged to consult the NHLBI website.This NOFO will utilize a bi-phasic, milestone-driven cooperative agreement mechanism of award and runs in parallel with a companion NOFO for a collaborating Data Coordinating Center (PAR-27-013). The objective of the CCC application is to present the scientific rationale for the clinical trial and a comprehensive scientific and operational plan that describes it. The application should address project management, subject recruitment and retention, performance milestones, scientific conduct of the trial, and dissemination of results. The application should also describe its approaches to increasing community engagement from conceptual design of the intervention through implementation and sustainability and close gaps in health outcomes within the US population and increase health for all.Both a CCC application and a collaborating Data Coordinating Center (DCC) application must be submitted on the same application due date for consideration by NHLBI. Applicants are strongly encouraged to contact the appropriate Scientific/Research contact prior to submitting an application.",
+      "opening_date": "2026-05-02",
+      "cfda_list": [
+        {
+          "number": "93.233",
+          "title": "National Center on Sleep Disorders Research"
+        },
+        {
+          "number": "93.837",
+          "title": "Cardiovascular Diseases Research"
+        },
+        {
+          "number": "93.838",
+          "title": "Lung Diseases Research"
+        },
+        {
+          "number": "93.839",
+          "title": "Blood Diseases and Resources Research"
+        },
+        {
+          "number": "93.840",
+          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+        }
       ]
     },
     {
@@ -6818,30 +6797,6 @@
       ]
     },
     {
-      "opportunity_id": "359656",
-      "number": "PAR-26-138",
-      "title": "National Centers for Cryo-electron Tomography (cryoET) (R24 -Clinical Trial Not Allowed)",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NIGMS",
-      "post_date": "2026-02-05",
-      "close_date": "2027-01-26",
-      "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=PAR-26-138",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Paula Flicker, Ph.D",
-      "contact_email": "flickerp@nigms.nih.gov",
-      "abstract": "This Notice of Funding Opportunity (NOFO) is for support of National Centers for Cryoelectron Tomography (CryoET) to provide nationwide access to advanced cryoET instrumentation and technical support, and to assist investigators in acquiring the skills needed to perform cryoET studies.",
-      "opening_date": "2026-02-10",
-      "cfda_list": [
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        }
-      ]
-    },
-    {
       "opportunity_id": "359725",
       "number": "PAR-26-134",
       "title": "The Metastasis Research Network (MetNet): MetNet Research Projects (U01 Clinical Trial Not Allowed)",
@@ -6852,8 +6807,17 @@
       "close_date": "2028-11-22",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-26-134",
-      "participating_icos": [
-        "NCI"
+      "award_ceiling": 500000,
+      "num_awards": "10",
+      "contact_name": "Joanna M. Watson, Ph.D.",
+      "contact_email": "watsonjo@mail.nih.gov",
+      "abstract": "The National Cancer Institute's (NCI) Metastasis Research Network (MetNet) is a collection of U54 Research Centers that support using systems-level approaches to understand pressing questions in metastasis. The overall goal of the MetNet is to advance our understanding of metastasis as a whole body, systems-level problem to develop a comprehensive and cohesive picture of the processes involved. Through this Notice of Funding Opportunity (NOFO), the NCI invites applications for MetNet Research Projects. These Research Projects should be defined as discrete entities that use systems-level approaches to address gaps and opportunities in metastasis research to integrate into the MetNet and complement ongoing research across the Network.",
+      "opening_date": "2026-05-22",
+      "cfda_list": [
+        {
+          "number": "93.396",
+          "title": "Cancer Biology Research"
+        }
       ]
     },
     {
@@ -7150,23 +7114,11 @@
       "title": "Resource-Related Research Projects for Development of Models and Related Materials for Studying Human Health and Diseases (R24 Clinical Trials Not Allowed)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "ORIP",
+      "institute": "OD",
       "post_date": "2025-12-05",
       "close_date": "2028-09-28",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-OD-25-010",
-      "award_ceiling": null,
-      "num_awards": "6",
-      "contact_name": "Sige Zou, PhD",
-      "contact_email": "sige.zou@nih.gov",
-      "abstract": "The Office of Research Infrastructure Programs (ORIP) encourages grant applications aimed at developing, characterizing, or improving research models of human health and diseases; developing biology based new approach methodologies (NAMs) applicable to human health and diseases; or improving access to information about or generated from the use of models of human disease. The models, including NAMs, and related biological materials developed must be broadly applicable to the scientific interests of two or more NIH Institutes or Centers (ICs) and must evaluate diseases and processes that impact multiple organ systems in order to align with the ORIP\"s NIH-wide mission and programs. Applications must describe the need for and the potential impact of the proposed resources on the research community across a range of scientific disciplines supported by multiple NIH ICs. Applications to develop models that relate strictly to a specific disease or a select area of research or that do not have a broad impact on the NIH-wide research community will not be accepted. Projects that predominantly address the research interests of one NIH IC but are only peripherally related to the research interests of other ICs will also not be accepted, if submitted in response to this notice of funding opportunity (NOFO).",
-      "opening_date": "2025-12-27",
-      "cfda_list": [
-        {
-          "number": "93.351",
-          "title": "Research Infrastructure Programs"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-OD-25-010"
     },
     {
       "opportunity_id": "359145",
@@ -7759,118 +7711,6 @@
       "close_date": "2028-08-25",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-25-322",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Division of Biomedical Research Workforce",
-      "contact_email": "nihtrain@mail.nih.gov",
-      "abstract": "The Stephen I. Katz Early Stage Investigator Research Project Grant supports an innovative project that represents a change in research direction for an early stage investigator (ESI) and for which no preliminary data exist. Applications submitted to this Notice of Funding Opportunity (NOFO) must not include preliminary data. Applications must include a separate attachment describing the change in research direction.",
-      "opening_date": "2025-08-25",
-      "cfda_list": [
-        {
-          "number": "93.113",
-          "title": "Environmental Health"
-        },
-        {
-          "number": "93.121",
-          "title": "Oral Diseases and Disorders Research"
-        },
-        {
-          "number": "93.172",
-          "title": "Human Genome Research"
-        },
-        {
-          "number": "93.173",
-          "title": "Research Related to Deafness and Communication Disorders"
-        },
-        {
-          "number": "93.213",
-          "title": "Research and Training in Complementary and Integrative Health"
-        },
-        {
-          "number": "93.233",
-          "title": "National Center on Sleep Disorders Research"
-        },
-        {
-          "number": "93.242",
-          "title": "Mental Health Research Grants"
-        },
-        {
-          "number": "93.273",
-          "title": "Alcohol Research Programs"
-        },
-        {
-          "number": "93.286",
-          "title": "Discovery and Applied Research for Technological Innovations to Improve Human Health"
-        },
-        {
-          "number": "93.307",
-          "title": "Minority Health and Health Disparities Research"
-        },
-        {
-          "number": "93.313",
-          "title": "NIH Office of Research on Women's Health"
-        },
-        {
-          "number": "93.351",
-          "title": "Research Infrastructure Programs"
-        },
-        {
-          "number": "93.361",
-          "title": "Nursing Research"
-        },
-        {
-          "number": "93.393",
-          "title": "Cancer Cause and Prevention Research"
-        },
-        {
-          "number": "93.398",
-          "title": "Cancer Research Manpower"
-        },
-        {
-          "number": "93.837",
-          "title": "Cardiovascular Diseases Research"
-        },
-        {
-          "number": "93.838",
-          "title": "Lung Diseases Research"
-        },
-        {
-          "number": "93.839",
-          "title": "Blood Diseases and Resources Research"
-        },
-        {
-          "number": "93.840",
-          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
-        },
-        {
-          "number": "93.846",
-          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
-        },
-        {
-          "number": "93.847",
-          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
-        },
-        {
-          "number": "93.855",
-          "title": "Allergy and Infectious Diseases Research"
-        },
-        {
-          "number": "93.865",
-          "title": "Child Health and Human Development Extramural Research"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        },
-        {
-          "number": "93.879",
-          "title": "Medical Library Assistance"
-        }
-      ],
       "participating_icos": [
         "OD",
         "NEI",
@@ -9176,6 +9016,18 @@
       "close_date": "2027-10-25",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-25-353",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIH Grants Information",
+      "contact_email": "grantsinfo@nih.gov",
+      "abstract": "Reissue of PAR-20-119. This FOA encourages applications to advance the discovery, preclinical development, and proof of concept (PoC) testing of new, rationally based candidate agents and neurostimulation approaches to treat mental disorders, substance use disorders (SUDs) or alcohol use disorder (AUD), and to develop novel ligands and circuit-engagement devices as tools to further characterize existing or to validate new drug/device targets. Partnerships between academia and industry are strongly encouraged. This FOA supports a research program of multiple projects directed toward a specific major objective, basic theme or program goal, requiring a broadly based, multidisciplinary and often long-term approach. Projects seeking support for a discrete, specified, circumscribed project to be performed by the named investigator(s) in an area representing his or her specific interest and competencies should consider the companion U01 FOA.",
+      "opening_date": "2025-01-25",
+      "cfda_list": [
+        {
+          "number": "93.242",
+          "title": "Mental Health Research Grants"
+        }
+      ],
       "participating_icos": [
         "NIMH"
       ]
@@ -9245,6 +9097,18 @@
       "close_date": "2028-01-07",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-25-091",
+      "award_ceiling": 75000,
+      "num_awards": "",
+      "contact_name": "NIH Grants Information",
+      "contact_email": "grantsinfo@nih.gov",
+      "abstract": "The National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) announces a program that provides NIDDK-supported K01, K08, K23, and K25 recipients the opportunity to apply for Small Grant (R03) support at some point during the latter years of their award period of their K award. Through the use of this mechanism, the NIDDK is seeking to enhance the capability of its K01, K08, K23, and K25 award recipients to conduct research as they complete their transition to fully independent investigator status. The R03 grant mechanism supports different types of projects, including pilot and feasibility studies; secondary analysis of existing data; small, self-contained research projects; development of research methodology; and development of new research technology. The R03 is, therefore, intended to support research projects that can be carried out in a short period of time with limited resources and that may provide preliminary data to support a subsequent R01, or equivalent, application.",
+      "opening_date": "2025-01-16",
+      "cfda_list": [
+        {
+          "number": "93.847",
+          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
+        }
+      ],
       "participating_icos": [
         "NIDDK"
       ]
@@ -11318,7 +11182,23 @@
       "post_date": "2024-12-05",
       "close_date": "2027-12-03",
       "status": "posted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DA-26-056"
+      "url": "https://simpler.grants.gov/search?query=RFA-DA-26-056",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "NIH Grants Information",
+      "contact_email": "grantsinfo@nih.gov",
+      "abstract": "The purpose of this notice of funding opportunity (NOFO) is to invite applications proposing the innovative analysis of existing social science, behavioral, administrative, and neuroimaging data to study the etiology and epidemiology of drug using behaviors (defined as alcohol, tobacco, prescription and other drug) and related disorders, prevention of drug use and HIV, and health service utilization. This FOA encourages the analyses of public use and other extant community-based or clinical datasets to their full potential in order to increase our knowledge of etiology, trajectories of drug using behaviors and their consequences including morbidity and mortality, risk and resilience in the development of psychopathology, strategies to guide the development, testing, implementation, and delivery of high quality, effective and efficient services for the prevention and treatment of drug abuse and HIV.",
+      "opening_date": "2025-06-17",
+      "cfda_list": [
+        {
+          "number": "93.273",
+          "title": "Alcohol Research Programs"
+        },
+        {
+          "number": "93.279",
+          "title": "Drug Use and Addiction Research Programs"
+        }
+      ]
     },
     {
       "opportunity_id": "357543",
@@ -14384,58 +14264,6 @@
       "close_date": "2027-01-27",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-24-268",
-      "award_ceiling": 500000,
-      "num_awards": "",
-      "contact_name": "NIH Grants Information",
-      "contact_email": "grantsinfo@nih.gov",
-      "abstract": "The Biomedical Research Environment and Sponsored Programs Administration Development (BRE-SPAD) Program aims to promote broad participation in the biomedical research ecosystem by supporting resource limited organizations to conduct research, enhance the research environment, and increase sponsored programs administration capacity.This program intends to support eligible, domestic organizations with limited research resources and few biomedical doctoral students.",
-      "opening_date": "2024-12-27",
-      "cfda_list": [
-        {
-          "number": "93.121",
-          "title": "Oral Diseases and Disorders Research"
-        },
-        {
-          "number": "93.213",
-          "title": "Research and Training in Complementary and Integrative Health"
-        },
-        {
-          "number": "93.242",
-          "title": "Mental Health Research Grants"
-        },
-        {
-          "number": "93.273",
-          "title": "Alcohol Research Programs"
-        },
-        {
-          "number": "93.279",
-          "title": "Drug Abuse and Addiction Research Programs"
-        },
-        {
-          "number": "93.310",
-          "title": "Trans-NIH Research Support"
-        },
-        {
-          "number": "93.846",
-          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
-        },
-        {
-          "number": "93.853",
-          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
-        },
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        },
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        },
-        {
-          "number": "93.867",
-          "title": "Vision Research"
-        }
-      ],
       "participating_icos": [
         "NIGMS",
         "NEI",
@@ -14497,6 +14325,106 @@
       "close_date": "2028-01-07",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-25-144",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIH Grants Information",
+      "contact_email": "grantsinfo@nih.gov",
+      "abstract": "The purpose of this Notice of Funding Opportunity (NOFO) is to support studies that will identify, develop, and/or test strategies for overcoming barriers to the adoption, adaptation, integration, sustainability, scale-up, and spread of evidence-based interventions, practices, programs, tools, treatments, guidelines, and policies (hereafter referred to as evidence-based interventions). Conversely, there is a benefit in understanding circumstances that create a need to stop or reduce (de-implement) the use of practices that are ineffective, unproven, low-value, or harmful. In addition, studies to advance dissemination and implementation research methods and measures are encouraged. Applications that focus on re-implementation of evidence-based health services that may be disrupted amidst disasters (e.g., pandemics) remain relevant. All applications must be within the scope of the mission of one of the Institutes/Centers listed above.",
+      "opening_date": "2025-01-05",
+      "cfda_list": [
+        {
+          "number": "93.113",
+          "title": "Environmental Health"
+        },
+        {
+          "number": "93.121",
+          "title": "Oral Diseases and Disorders Research"
+        },
+        {
+          "number": "93.172",
+          "title": "Human Genome Research"
+        },
+        {
+          "number": "93.213",
+          "title": "Research and Training in Complementary and Integrative Health"
+        },
+        {
+          "number": "93.233",
+          "title": "National Center on Sleep Disorders Research"
+        },
+        {
+          "number": "93.242",
+          "title": "Mental Health Research Grants"
+        },
+        {
+          "number": "93.273",
+          "title": "Alcohol Research Programs"
+        },
+        {
+          "number": "93.279",
+          "title": "Drug Abuse and Addiction Research Programs"
+        },
+        {
+          "number": "93.307",
+          "title": "Minority Health and Health Disparities Research"
+        },
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        },
+        {
+          "number": "93.361",
+          "title": "Nursing Research"
+        },
+        {
+          "number": "93.399",
+          "title": "Cancer Control"
+        },
+        {
+          "number": "93.837",
+          "title": "Cardiovascular Diseases Research"
+        },
+        {
+          "number": "93.838",
+          "title": "Lung Diseases Research"
+        },
+        {
+          "number": "93.839",
+          "title": "Blood Diseases and Resources Research"
+        },
+        {
+          "number": "93.840",
+          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+        },
+        {
+          "number": "93.846",
+          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
+        },
+        {
+          "number": "93.847",
+          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
+        },
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        },
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        },
+        {
+          "number": "93.865",
+          "title": "Child Health and Human Development Extramural Research"
+        },
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        },
+        {
+          "number": "93.867",
+          "title": "Vision Research"
+        }
+      ],
       "participating_icos": [
         "NCI",
         "NEI",
@@ -16052,6 +15980,90 @@
       "close_date": "2027-01-07",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PAR-24-214",
+      "award_ceiling": 375000,
+      "num_awards": "",
+      "contact_name": "NIH Grants Information",
+      "contact_email": "grantsinfo@nih.gov",
+      "abstract": "The purpose of this Academic Research Enhancement Award (AREA) for Undergraduate-Focused Institutions is to support small scale research grants at institutions that do not receive substantial funding from the NIH, with an emphasis on providing biomedical research experiences primarily for undergraduate students and enhancing the research environment at applicant institutions.Eligible institutions must award baccalaureate science degrees and have received no more than $6 million dollars per year of NIH support (in both direct and F and A/indirect costs) in 4 of the last 7 fiscal years. For institutions composed of multiple schools and colleges, the $6 million funding limit is based on the amount of NIH funding received by all the non-health professional schools and colleges within the institution as a whole.This Notice of Funding Opportunity (NOFO) supports investigator-initiated mechanistic and/or minimal risk clinical trials addressing the mission and research interests of the participating NIH institutes. For the purpose of this NOFO, minimal risk clinical trials are defined as those that do not require FDA oversight, do not intend to formally establish efficacy, and have low risks to potentially cause physical or psychological harm.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.173",
+          "title": "Research Related to Deafness and Communication Disorders"
+        },
+        {
+          "number": "93.233",
+          "title": "National Center on Sleep Disorders Research"
+        },
+        {
+          "number": "93.242",
+          "title": "Mental Health Research Grants"
+        },
+        {
+          "number": "93.273",
+          "title": "Alcohol Research Programs"
+        },
+        {
+          "number": "93.279",
+          "title": "Drug Abuse and Addiction Research Programs"
+        },
+        {
+          "number": "93.361",
+          "title": "Nursing Research"
+        },
+        {
+          "number": "93.393",
+          "title": "Cancer Cause and Prevention Research"
+        },
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        },
+        {
+          "number": "93.395",
+          "title": "Cancer Treatment Research"
+        },
+        {
+          "number": "93.396",
+          "title": "Cancer Biology Research"
+        },
+        {
+          "number": "93.399",
+          "title": "Cancer Control"
+        },
+        {
+          "number": "93.837",
+          "title": "Cardiovascular Diseases Research"
+        },
+        {
+          "number": "93.838",
+          "title": "Lung Diseases Research"
+        },
+        {
+          "number": "93.839",
+          "title": "Blood Diseases and Resources Research"
+        },
+        {
+          "number": "93.840",
+          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+        },
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        },
+        {
+          "number": "93.865",
+          "title": "Child Health and Human Development Extramural Research"
+        },
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        },
+        {
+          "number": "93.867",
+          "title": "Vision Research"
+        }
+      ],
       "participating_icos": [
         "NICHD",
         "NEI",
@@ -16364,6 +16376,42 @@
       "close_date": "2027-11-13",
       "status": "posted",
       "url": "https://simpler.grants.gov/search?query=PA-24-179",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIH Grants Information",
+      "contact_email": "grantsinfo@nih.gov",
+      "abstract": "The purpose of the NIH Independent Scientist Award (K02) is to foster the development of outstanding scientists and enable them to expand their potential to make significant contributions to their field of research. The K02 award provides three to five years of salary support and \"protected time\" for newly independent scientists who can demonstrate the need for a period of intensive research focus as a means of enhancing their research careers. Each independent scientist career award program must be tailored to meet the individual needs of the candidate.This Funding Opportunity Announcement (FOA) is designed specifically for applicants proposing research that does not involve leading an independent clinical trial, a clinical trial feasibility study, or a separate ancillary clinical trial. Applicants to this FOA are permitted to propose research experience in a clinical trial led by another investigator. Applicants proposing a clinical trial or an ancillary clinical trial as lead investigator, should apply to the companion FOA",
+      "opening_date": "2024-11-06",
+      "cfda_list": [
+        {
+          "number": "93.121",
+          "title": "Oral Diseases and Disorders Research"
+        },
+        {
+          "number": "93.273",
+          "title": "Alcohol Research Programs"
+        },
+        {
+          "number": "93.279",
+          "title": "Drug Abuse and Addiction Research Programs"
+        },
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        },
+        {
+          "number": "93.313",
+          "title": "NIH Office of Research on Women's Health"
+        },
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        },
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ],
       "participating_icos": [
         "NIA",
         "NIAAA",
