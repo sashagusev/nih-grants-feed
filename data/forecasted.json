@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T20:33:28.639064+00:00",
-  "count": 248,
+  "updated_at": "2026-12-08T19:21:53.334408+00:00",
+  "count": 247,
   "data": [
     {
       "opportunity_id": "364349",
@@ -88,7 +88,23 @@
       "post_date": "2026-12-03",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-009"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-009",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NCI Cancer Proteomics Program",
+      "contact_email": "cancer.proteomics@mail.nih.gov",
+      "abstract": "The National Cancer Institute (NCI) intends to release a Notice of Funding Opportunity (NOFO) to solicit applications for the Translational Centers (TCs), one of the three scientific components of the Clinical Proteomic Tumor Analysis Consortium (CPTAC), to conduct research applying proteogenomic approaches to clinical trial specimens and clinical practice settings, with the goal of developing predictive, prognostic, and pharmacodynamic biomarkers that improve cancer diagnosis, treatment selection, and disease monitoring. The CPTAC-TCs will consist of multi-disciplinary teams and propose one of three models that: conduct direct proteomic analysis of clinical trial specimens with minimal or no preclinical research; integrate proteomic data into molecular tumor board workflows for real-time clinical decision-making; or conduct preclinical studies that advance to clinical trial sample analysis. Across all models, it is anticipated that CPTAC-TCs will identify biomarkers that inform therapeutic target abundance, reveal resistance mechanisms, and refine patient stratification beyond genomics. Each CPTAC-TC will coordinate with the Consortium's Data Analysis Centers (DACs) to ensure standardized proteogenomic data generation and interpretation, and to collaborate across the Consortium, and with clinical trial networks and molecular tumor boards, data, and analytical approaches to accelerate the translation of proteomics into precision oncology.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        },
+        {
+          "number": "93.395",
+          "title": "Cancer Treatment Research"
+        }
+      ]
     },
     {
       "opportunity_id": "364337",
@@ -324,7 +340,19 @@
       "post_date": "2026-10-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-HD-28-001"
+      "url": "https://simpler.grants.gov/search?query=RFA-HD-28-001",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Obstetric and Pediatric Pharmacology and Therapeutics Branch (OPPTB)",
+      "contact_email": "nichd_opptb_nofos@mail.nih.gov",
+      "abstract": "The Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD) seeks to establish a single Discovery Gateway to Reproductive Health Innovation, a comprehensive knowledgebase designed to advance research on male and female indications such as preeclampsia, endometriosis, preterm birth, infertility, and uterine fibroids. This initiative will expand shared resources and essential infrastructure for the biomedical research community. The Gateway will facilitate integration of existing clinical, pharmacogenomic, and multi-omic data in order to address critical knowledge gaps. By providing open-access, this web-based visualization platform will empower scientists to generate new insights that extend far beyond the scope of individual research efforts. Ultimately, the overarching goal is to catalyze the discovery of new treatments and cures. By identifying potential disease mechanisms, effector genes, biomarkers, and drug targets, the Gateway will drive the development of innovative commercial products and accelerate public-private partnerships. The Discovery Gateway supports multiple implementation recommendations made by the Task Force on Research Specific to Pregnant Women and Lactating Women (PRGLAC; https://www.nichd.nih.gov/about/advisory/PRGLAC ). Grant authorities that allow NICHD to forecast this opportunity are as follows: 42 U.S.C. 281 (Sec. 401); 42 U.S.C. 285g (Sec. 448); 42 USC 284h (Sec. 409D).",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.865",
+          "title": "Child Health and Human Development Extramural Research"
+        }
+      ]
     },
     {
       "opportunity_id": "364128",
@@ -384,7 +412,19 @@
       "post_date": "2026-10-13",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-084"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-084",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "Division of Comparative Medicine",
+      "contact_email": "ORIPDCM@mail.nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) invites applicants to support Testing Centers for Evaluation of Somatic Cell Genome Editing Approaches for Translational Applications. Each center will provide resources and testing services to the growing community, developing new genome editing technologies and conducting preclinical testing based on these technologies for therapeutics for human diseases. The testing centers will work with NIH-funded investigators to assess the efficacy and safety of genome editing and delivery technologies, determine genome editing thresholds for specific diseases associated with minimal off-target effects, and ascertain feasibility parameters in model systems. This NOFO is especially interested in the application of new approach methodologies (NAMs) to complement traditional in vivo models for the purposes described in this announcement. Research Initiative Details The Testing Centers will establish in vivo and in vitro research models applicable to human health and disease, including NAMs and human-biology-based models. The Testing Centers will develop assays and Standard Operating Procedures (SOPs) for evaluating new genome editing technologies. Data generated by the Centers will help determine whether a treatment strategy using a specific set of tools is effective, has an acceptable safety profile, or requires significant improvement in editing efficacy and specificity. Although each Testing Center will work on a limited number of focused projects, the program and pipeline(s) developed are expected to support multifaceted research activities, build core model systems that can be adapted to accommodate a broad spectrum of diseases, and provide fee-for-service resources to the wider biomedical community on a local, regional, and national basis. The goal of projects supported by this NOFO is to provide research resources that facilitate optimization and enhance scientific rigor, transparency, and experimental reproducibility in biomedical research.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.351",
+          "title": "Research Infrastructure Programs"
+        }
+      ]
     },
     {
       "opportunity_id": "364027",
@@ -1560,7 +1600,19 @@
       "post_date": "2026-08-13",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-009"
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-009",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIA Scientific Program Contact",
+      "contact_email": "NIA-NOFO-Scientific@nih.gov",
+      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications that propose pre-clinical and early-stage clinical (Phase I) development of novel small-molecule and biologic drug candidates that aim to prevent Alzheimer's disease (AD), slow its progression, or treat its cognitive and behavioral symptoms. Through the NOFO, NIA is continuing the Alzheimer's Drug-Development Program (ADDP) with the aim of catalyzing drug development for AD. The ADDP is designed to provide funding support to academic and biotech researchers for preclinical drug development activities that can be conducted in their own laboratories or conducted in collaboration with contract research organizations that specialize in preclinical drug development activities. By supporting the most challenging and costly steps of drug development and seamlessly connecting preclinical drug development and first-in-human testing for drug candidates, the ADDP program seeks to: Continue to expand the number of investigational new drug candidates for a portfolio of emerging therapeutic targets; Continue to expand the therapeutic pipeline for AD with drug candidates targeting multiple underlying disease mechanisms that can be used as mono-therapy or as part of combination therapy; and Enable a precision medicine approach to AD drug development. The NOFO will utilize the U01 activity code. Applications are not being solicited at this time. This notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363555",
@@ -1716,7 +1768,19 @@
       "post_date": "2026-08-06",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-009"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-009",
+      "award_ceiling": null,
+      "num_awards": "5",
+      "contact_name": "Common Fund Data Ecosystem Program",
+      "contact_email": "cfde@od.nih.gov",
+      "abstract": "The NIH Office of Strategic Coordination (Common Fund) has generated many valuable and widely available datasets. The Common Fund Data Ecosystem is helping to ensure that all Common Fund (CF) data are Findable, Accessible, Interoperable, and Reusable (FAIR). The purpose of this Notice of Funding Opportunity (NOFO) is to announce the availability of funds for projects that involve collaboration between CF programs and a non-CF biomedical data resource or ecosystem to develop resources that will enhance reusability of Common Fund data and help to connect the Common Fund Data Ecosystem with other important biomedical data ecosystems and resources. Examples of other NIH data resources and ecosystems that could be included in this partnership effort include, but are not limited to, the Helping to End Addition Long-term (HEAL) Data Ecosystem, Brain Research Through Advancing Innovation Neurotechnologies (BRAIN) Initiative, Cancer Research Data Commons (CRDC), ImmPort Shared Data, Trans-Omics for Precision Medicine (TOPMed), the National Institute of Child Health and Human Development, the National Library of Medicine research resources, and the Medical Imaging and Data Resource Center (MIDRC). Clinical trials will not be accepted through this NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363474",
@@ -2236,7 +2300,19 @@
       "post_date": "2026-07-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-002"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-002",
+      "award_ceiling": null,
+      "num_awards": "14",
+      "contact_name": "IMAT Program Contact",
+      "contact_email": "NCI-IMAT@nih.gov",
+      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) solicits grant applications proposing exploratory research projects focused on further development and validation of emerging technologies for cancer research or clinical care. This NOFO solicits R33 applications where major feasibility gaps for the technology or methodology have been overcome, as demonstrated with supportive preliminary data, but still requires further development, enhancements, optimizations, and rigorous technical validation to encourage adoption by the research community. Well-suited applications must offer the potential to accelerate and/or enhance research in the areas of cancer biology, early detection and screening, clinical diagnosis, treatment, cancer control, and/or epidemiology. Projects that are in-scope include technologies with new or significantly improved technical capabilities to measure, analyze, model, or interrogate cancer-related systems. These may include, but are not limited to, advanced molecular and cellular analysis platforms, multi-omic and spatial profiling methods, imaging and sensing technologies, immuno-engineering approaches, and innovations in biospecimen processing, modeling, and quality assessment. Technologies proposed for development may have potential for widespread applicability but must be focused in this proposal on cancer applications. Projects proposing application of existing technologies where the novelty resides in the clinical target or biological question being pursued are not appropriate for this solicitation. This funding opportunity is part of a broader NCI-sponsored Innovative Molecular Analysis Technologies (IMAT) Program.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363169",
@@ -3295,30 +3371,6 @@
       ]
     },
     {
-      "opportunity_id": "361831",
-      "number": "RFA-AI-27-017",
-      "title": "Cooperative Program for Modeling Clinical Transplantation",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NIAID",
-      "post_date": "2026-04-09",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-27-017",
-      "award_ceiling": null,
-      "num_awards": "3",
-      "contact_name": "National Institute of Allergy and Infectious Diseases (NIAID)",
-      "contact_email": "CPMCT_U01@mail.nih.gov",
-      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) will support its mission through the Cooperative Program for Modeling Clinical Transplantation. Advancements of new therapeutics and success in human solid organ transplantation will require innovative and clinically translatable in-vitro and in - vivo systems to model local and systemic immune responses. This program seeks applications including new approach methods (NAMs) and/or refined mouse models that together will promote translation of new therapies to clinical practice. Potential NAMs include immune-competent microphysiological systems, organoids, ex-vivo perfused human organs, precision-cut tissue slices, and computational systems biology models. Applicants must propose models designed to overcome known obstacles to clinical translation in existing NAMS and/or mouse models, reduce reliance on nonhuman primates, and demonstrate relevance to clinical outcomes. Emphasis on data sharing will facilitate reproducibility and establishment of standards and best practices to achieve the program goals. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.855",
-          "title": "Allergy and Infectious Diseases Research"
-        }
-      ]
-    },
-    {
       "opportunity_id": "361769",
       "number": "PA-28-011",
       "title": "NIH Specialized Center Grant (Parent P50)",
@@ -3408,19 +3460,7 @@
       "post_date": "2026-03-16",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-26-028",
-      "award_ceiling": null,
-      "num_awards": "4",
-      "contact_name": "NINDS Translational Devices Team",
-      "contact_email": "NINDS-Devices@nih.gov",
-      "abstract": "The National Institute of Neurological Disorders and Stroke (NINDS), with other NIH Institutes and Centers (ICs), intends to publish a Notice of Funding Opportunity (NOFO) to investigate the mechanisms of action of therapeutic medical devices with the overall goal of improving clinical outcomes with device-based approaches. Medical devices are essential in managing health conditions, complementing drugs and behavioral interventions, and often offer unique benefits. Despite the commercial availability of numerous medical devices and ongoing development of new technologies, many have shown inconsistent results in preclinical studies, failed translation to humans, and exhibit varied patient outcomes. To overcome these challenges, it is crucial to understand the mechanisms by which medical devices produce a therapeutic effect, to identify physiological markers of neurological conditions, and to assess how device-based therapies influence these markers. Advancing this knowledge will improve device-based interventions, inspire new device designs, and optimize current clinical approaches. Applications will be invited from interdisciplinary teams pursuing innovative research on how medical devices produce a therapeutic effect. Applicant teams will likely exhibit expertise in areas such as engineering, biology, pathophysiology, surgery, clinical care, healthcare delivery, biostatistics, software development, computational modeling, artificial intelligence, regulatory science, and clinical trials. This program will accept projects on investigational devices and those already FDA-approved and in clinical use. Applications are expected to include strategies for developing or optimizing therapies that could significantly improve patient care. Supported research may include mechanistic clinical trials, animal studies, and computational modeling or simulation. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.853",
-          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-26-028"
     },
     {
       "opportunity_id": "361521",
@@ -4324,7 +4364,19 @@
       "post_date": "2025-09-30",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DK-27-130"
+      "url": "https://simpler.grants.gov/search?query=RFA-DK-27-130",
+      "award_ceiling": null,
+      "num_awards": "5",
+      "contact_name": "Susan Mendley",
+      "contact_email": "susan.mendley@nih.gov",
+      "abstract": "The purpose of this funding opportunity is to advance the NIH mission by supporting the continuation of the Consortium to Study Chronic Kidney Disease of UnceRtain Etiology (CKDu) in Agricultural Communities (CURE). Chronic Kidney Disease of Uncertain Etiology (CKDu) causes kidney failure in rural areas of many Low and Middle Income Countries, resulting in a large death toll among the young working age population. Environmental factors are suspected to be causative, but family and geographic clustering add consideration of unrecognized genetic susceptibility. The risk factors identified in other countries are encountered by U.S. patients, so this research will offer valuable insights into the development and progression of tubulointerstitial renal diseases, with broad implications for understanding kidney health and disease in the U.S. NIDDK, NIEHS, and FIC have jointly funded a consortium that includes Field Epidemiology Sites, a Renal and Environmental Science Core, and a Data Coordinating Center to find causes and potential interventions for CKDu since 2021. This NOFO requests renewal applications for the Field Epidemiology Sites that will continue to identify, recruit, and retain participants in CKDu endemic areas, conduct study visits, and collect biological and environmental samples. Consortium members will continue to collaborate to maximize scientific opportunities and enable discovery science to understand the etiologies of CKDu, the exposures that initiate and affect progression of tubulointerstitial kidney disease, potential therapeutic targets, and future opportunities for public health interventions. The CURE Consortium will serve as a resource for ancillary studies. This is a forecast for a limited competition Notice of Funding Opportunity (NOFO) that will invite application(s) from eligible organizations to apply. Application(s) will be peer-reviewed and only funded if meritorious.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.847",
+          "title": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
+        }
+      ]
     },
     {
       "opportunity_id": "360673",
@@ -4928,37 +4980,37 @@
     },
     {
       "opportunity_id": "360159",
-      "number": "RFA-AG-26-005",
-      "title": "Limited Competition: Social, Behavioral, & Economic (SBE) Coordinating Center",
+      "number": "RFA-AG-27-009",
+      "title": "Limited Competition: Social, Behavioral, & Economic (SBE) Coordinating Center (U24 Clinical Trial Not Allowed)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
       "institute": "NIA",
       "post_date": "2025-07-28",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-26-005",
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-27-009",
       "award_ceiling": null,
       "num_awards": "",
       "contact_name": "Scientific/Research Contact(s)",
       "contact_email": "NIA-NOFO-Scientific@nih.gov",
-      "abstract": "This is a Forecast for a Limited Competition Notice of Funding Opportunity (NOFO) that will invite application(s) from eligible organization(s) to apply. Please see the Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding. It is anticipated that the NOFO will enable the Social, Behavioral, and Economic Coordinating Center (SBE-CC) to build on its previous work of informing a future pandemic response that serves all Americans. To achieve this objective, the CC will focus on the following activities: (1) Developing annual strategic directions, (2) Fostering cross-talk, collaboration, and strategy across the SBE research community, and (3) Providing and disseminating resources for SBE research communities. Applications are not being solicited at this time.",
+      "abstract": "This is a Notice of Funding Opportunity (NOFO) for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Only award recipients funded under RFA-AG-21-035 and NIA recipients funded under PAR-21-213 are eligible to apply. Please see Section III. Eligibility for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding. The purpose of this NOFO is to renew the Social, Behavioral, and Economic Coordinating Center (SBE-CC) by building on its previous work to inform a future of pandemic response that serves all Americans by: (1) developing annual Strategic Directions, (2) fostering cross-talk, collaboration, and strategy across the SBE research community, and (3) providing and disseminating resources for the SBE research communities.",
       "opening_date": "",
       "cfda_list": [
         {
-          "number": "93.307",
-          "title": "Minority Health and Health Disparities Research"
+          "number": "93.10R",
+          "title": "NIMHD Research – Other Research (OR)"
         },
         {
-          "number": "93.361",
-          "title": "Nursing Research"
+          "number": "93.AG3",
+          "title": "National Institute on Aging Other Research"
         },
         {
-          "number": "93.865",
-          "title": "Child Health and Human Development Extramural Research"
+          "number": "93.HDT",
+          "title": "Child Health and Human Development Other Research"
         },
         {
-          "number": "93.866",
-          "title": "Aging Research"
+          "number": "93.NR6",
+          "title": "Nursing Research - Other Research"
         }
       ]
     },
@@ -4968,11 +5020,23 @@
       "title": "Funding Opportunity Announcement for Impact of Environmental Exposures on Gut-Brain Signaling in Neurological Conditions (R01)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIEHS",
       "post_date": "2025-07-18",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=TEMP-31126"
+      "url": "https://simpler.grants.gov/search?query=TEMP-31126",
+      "award_ceiling": null,
+      "num_awards": "8",
+      "contact_name": "Anika L. Dzierlenga, Ph.D.",
+      "contact_email": "anika.dzierlenga@nih.gov",
+      "abstract": "The National Institute of Environmental Health Sciences (NIEHS) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for research that builds on our understanding of the gut microbiome-brain axis for the purpose of identifying improved detection, prevention, and intervention strategies for environmental exposure-induced neurological diseases. Given the overlapping gut-brain signaling pathways and the prevalence of neurological conditions with gut-related comorbidities, the scope of this program would be inclusive of a wide range of neurological outcomes, including mental health disorders and chronic neurodegenerative conditions such as Parkinson’s disease and Alzheimer’s disease. The objective of this program is to develop gut-focused intervention strategies (e.g., probiotics, microbial biomarkers, nutritional supplements and novel therapeutics) to decrease risk, slow progression, or possibly reverse these neurological condition(s). Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the R01 activity code. Investigators with expertise and insights into this area of biological mechanisms underlying the effects of environmental exposures on neurological outcomes and the mediating role of the gut-brain axis are encouraged to begin to consider applying for this new NOFO. In addition, collaborative investigations combining expertise in toxicology, microbiome, and neuroscience will be encouraged and these investigators should also begin considering applying for this application.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.113",
+          "title": "Environmental Health"
+        }
+      ]
     },
     {
       "opportunity_id": "359970",
@@ -5128,7 +5192,19 @@
       "post_date": "2025-07-01",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=NOT-CA-25-105"
+      "url": "https://simpler.grants.gov/search?query=NOT-CA-25-105",
+      "award_ceiling": null,
+      "num_awards": "15",
+      "contact_name": "Mark Damico, Ph.D.",
+      "contact_email": "damicomw@nih.gov",
+      "abstract": "The National Cancer Institute (NCI) intends to publish a Notice of Funding Opportunity (NOFO), the Paul Calabresi Career Development Award for Clinical Oncology (K12). The NOFO will invite applications for institutional research career development programs to support the training of clinical scientists in cancer research. The purpose of the Paul Calabresi Career Development Award for Clinical Oncology, is to increase the number of clinician-scientists trained in clinical and translational cancer research, promote their career development, and prepare them to be effective scientific partners with basic research scientists. NCI Calabresi K12 programs are required to have at least two oncology specialties represented among the included faculty and the pool of K12 appointees (Scholars). The programs are expected to leverage the institution’s unique strengths in these oncology specialties and to incorporate the latest research and technology advancements in designing cutting-edge career development curricula. And the programs must establish individualized career development plans to accommodate Scholars with different levels of prior research training/experience and assign two mentors, a clinician conducting patient-oriented research and a basic science cancer researcher, to each Scholar. The award budgets may include salary support for the PD(s)/PI(s) and Scholars, research and development support, and administrative support costs. The application must clearly indicate the number of Scholar appointments proposed for each year. Candidates must have a full-time appointment at the applicant institution or a partnering institution. Scholar support is provided for a minimum of two years and a maximum of three years of consecutive funding for each scholar, consisting of 12-month appointments, provided their progress towards an independent academic career is on track and satisfactory. The program will allow the appointment of Scholars proposing to serve as the lead investigator of an independent clinical trial; or proposing a separate ancillary study to an existing trial; or proposing to gain research experience in a clinical trial led by another investigator as part of their research and career development.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.398",
+          "title": "Cancer Research Manpower"
+        }
+      ]
     },
     {
       "opportunity_id": "359864",
@@ -5188,7 +5264,19 @@
       "post_date": "2025-06-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-TR-27-002"
+      "url": "https://simpler.grants.gov/search?query=FOR-TR-27-002",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Christine Happel, Ph.D.",
+      "contact_email": "christine.happel@nih.gov",
+      "abstract": "The National Center for Advancing Translational Science (NCATS) seeks to advance its mission by advancing research on extracellular vesicles (EVs) and their use as therapeutics in the field of regenerative medicine. The main objective of this program, Extracellular Vesicle Therapeutics for Regenerative Medicine (ExTReMe) , is to support the translation of EV-based therapeutics in regenerative medicine. EVs, like exosomes and microvesicles, are crucial mediators of intercellular communication, carrying diverse cargo like proteins, nucleic acids, and lipids. In regenerative medicine, EVs play a significant role by influencing cellular behaviors during tissue repair and regeneration. Due to their natural function in intercellular communication, EVs represent a novel, cell-free, therapeutic tool. EVs can be further engineered to deliver therapeutic agents or modulate signaling pathways involved in repair/regeneration. Areas of interest for ExTReMe could include, but are not limited to: direct EV therapy (stem cell-isolated EVs produced under GLP conditions, and stored as off-the-shelf therapies); designer EVs (personalized to the individual patient’s needs). Grant authorities that allow the National Center for Advancing Translational Science (NCATS) to forecast this opportunity are as follows: 42 U.S. Code § 287a - Cures Acceleration Network",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.350",
+          "title": "National Center for Advancing Translational Sciences"
+        }
+      ]
     },
     {
       "opportunity_id": "359868",
