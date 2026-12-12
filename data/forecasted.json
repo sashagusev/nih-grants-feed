@@ -1,31 +1,7 @@
 {
-  "updated_at": "2026-12-10T23:48:22.177115+00:00",
-  "count": 249,
+  "updated_at": "2026-12-12T00:13:19.015307+00:00",
+  "count": 243,
   "data": [
-    {
-      "opportunity_id": "364366",
-      "number": "RFA-AG-28-004",
-      "title": "Consortium for Advancing Healthy Aging Interventions",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NIA",
-      "post_date": "2026-12-10",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-004",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIA Scientific Contact",
-      "contact_email": "NIA-NOFO-Scientific@nih.gov",
-      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to invite applications to create a consortium that will assess the replicability, reproducibility, robustness, and translatability of compound interventions capable of extending healthspan and preventing age-related diseases. Building upon and expanding existing NIA-supported intervention testing efforts, this overarching consortium will encompass multiple programs, including animal models, new approach methodologies (NAMs), and the application of artificial intelligence (AI) to integrate and interpret study results. Together, the consortium will enable the rapid development and translation of novel interventions that may have a profound impact on fundamental aspects of healthy human aging. This NOFO will utilize the U01 activity code. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Investigators with expertise and insights into aging intervention testing are encouraged to begin to consider applying for this new NOFO.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.AGR",
-          "title": "National Institute on Aging Research Projects"
-        }
-      ]
-    },
     {
       "opportunity_id": "364367",
       "number": "RFA-AG-28-005",
@@ -51,26 +27,26 @@
       ]
     },
     {
-      "opportunity_id": "364369",
-      "number": "RFA-CA-28-008",
-      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
+      "opportunity_id": "364366",
+      "number": "RFA-AG-28-004",
+      "title": "Consortium for Advancing Healthy Aging Interventions",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "NCI",
+      "institute": "NIA",
       "post_date": "2026-12-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-008",
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-004",
       "award_ceiling": null,
-      "num_awards": "1",
-      "contact_name": "CAP-IT Director",
-      "contact_email": "CAP-IT@nih.gov",
-      "abstract": "NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement of precision cancer prevention and interception by sustaining an agile and effective research network focused on discovering molecularly or immunologically targeted agents designed to prevent or intercept the oncogenic process in higher-risk populations. As a component of the NCI's Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT), this intended NOFO supports the establishment of CAP-IT Data and Resource Coordination Center (CAP-IT DRCC). The CAP-IT DRCC will function as a critical hub for the CAP-IT network, overseeing network operations, managing expanding shared resources and databases, and facilitating/participating in CAP-IT collaborations by providing bioinformatics support.",
+      "num_awards": "",
+      "contact_name": "NIA Scientific Contact",
+      "contact_email": "NIA-NOFO-Scientific@nih.gov",
+      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to invite applications to create a consortium that will assess the replicability, reproducibility, robustness, and translatability of compound interventions capable of extending healthspan and preventing age-related diseases. Building upon and expanding existing NIA-supported intervention testing efforts, this overarching consortium will encompass multiple programs, including animal models, new approach methodologies (NAMs), and the application of artificial intelligence (AI) to integrate and interpret study results. Together, the consortium will enable the rapid development and translation of novel interventions that may have a profound impact on fundamental aspects of healthy human aging. This NOFO will utilize the U01 activity code. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Investigators with expertise and insights into aging intervention testing are encouraged to begin to consider applying for this new NOFO.",
       "opening_date": "",
       "cfda_list": [
         {
-          "number": "93.CA1",
-          "title": "National Cancer Institute Research - Research Projects"
+          "number": "93.AGR",
+          "title": "National Institute on Aging Research Projects"
         }
       ]
     },
@@ -95,6 +71,30 @@
         {
           "number": "93.CA2",
           "title": "National Cancer Institute Research - Research Centers"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "364369",
+      "number": "RFA-CA-28-008",
+      "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
+      "agency_name": "National Institutes of Health",
+      "agency_code": "HHS-NIH11",
+      "institute": "NCI",
+      "post_date": "2026-12-10",
+      "close_date": "",
+      "status": "forecasted",
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-008",
+      "award_ceiling": null,
+      "num_awards": "1",
+      "contact_name": "CAP-IT Director",
+      "contact_email": "CAP-IT@nih.gov",
+      "abstract": "NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement of precision cancer prevention and interception by sustaining an agile and effective research network focused on discovering molecularly or immunologically targeted agents designed to prevent or intercept the oncogenic process in higher-risk populations. As a component of the NCI's Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT), this intended NOFO supports the establishment of CAP-IT Data and Resource Coordination Center (CAP-IT DRCC). The CAP-IT DRCC will function as a critical hub for the CAP-IT network, overseeing network operations, managing expanding shared resources and databases, and facilitating/participating in CAP-IT collaborations by providing bioinformatics support.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.CA1",
+          "title": "National Cancer Institute Research - Research Projects"
         }
       ]
     },
@@ -984,23 +984,11 @@
       "title": "Limited Competition: Tribal Undergraduate and Graduate Research Training and Leadership Experiences (TURTLE) Program",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "NIGMS",
+      "institute": "",
       "post_date": "2026-09-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-050",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIGMS TURTLE Program",
-      "contact_email": "NIGMSTurtle@nigms.nih.gov",
-      "abstract": "The Tribal Undergraduate and Graduate Research Training and Leadership Experiences (TURTLE) Program supports eligible Tribal Entities to develop a pool of students who: Have the skills required to conduct Tribal health research Complete their degrees in a biomedical field, and Transition into careers in the biomedical research workforce. NIGMS will provide support for a phased award to eligible Tribal Entities to develop and implement effective training and mentoring activities for research-oriented individuals earning baccalaureate or doctoral degrees in biomedical research fields at institutions across the United States and its territories. This is a Forecast for a Limited Competition that will invite applications from eligible organizations to apply. Please see the Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the applications will be peer-reviewed, and only meritorious applications will be considered.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PAR-28-050"
     },
     {
       "opportunity_id": "363862",
@@ -1008,23 +996,11 @@
       "title": "Limited Competition: Tribal Institutional Review Board Establishment and Enhancement (TIRBEE)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "NIGMS",
+      "institute": "",
       "post_date": "2026-09-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-038",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIGMS TIRBEE Program",
-      "contact_email": "NIGMS_TIRBEE_Program@nigms.nih.gov",
-      "abstract": "The Tribal Institutional Review Board Establishment and Enhancement (TIRBEE) Notice of Funding Opportunity will enable federally-recognized Tribes or Tribal Entities to establish or enhance Institutional Review Boards. TIRBEE builds the capacity and infrastructure for biomedical research involving human participants in federally-recognized Tribal communities by expanding their Institutional Review Board review and oversight capabilities. This is a Forecast for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Please see Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PAR-28-038"
     },
     {
       "opportunity_id": "363857",
@@ -2363,30 +2339,6 @@
       ]
     },
     {
-      "opportunity_id": "363217",
-      "number": "RFA-MD-27-001",
-      "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NIMHD",
-      "post_date": "2026-07-16",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-MD-27-001",
-      "award_ceiling": null,
-      "num_awards": "1",
-      "contact_name": "NIMHD DCHPS Scientific Team",
-      "contact_email": "NIMHDDCHPSScientificTeam@mail.nih.gov",
-      "abstract": "The purpose of this Notice of Funding Opportunity (NOFO) is to support research that addresses the prevention, diagnosis, and treatment of cancers among American Indians and Alaska Natives (AI/AN), particularly those living in rural communities. The research objectives target overall cancer incidence and mortality, with the goal of making findings applicable and impactful in improving cancer outcomes in AI/AN patients and their families. This is a Forecast for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Please see Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.307",
-          "title": "Minority Health and Health Disparities Research"
-        }
-      ]
-    },
-    {
       "opportunity_id": "363168",
       "number": "RFA-CA-28-002",
       "title": "Advanced Development and Validation of Emerging Technologies for Basic and Clinical Cancer Research (R33 Clinical Trial Not Allowed)",
@@ -2700,19 +2652,7 @@
       "post_date": "2026-06-26",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-ES-28-002",
-      "award_ceiling": null,
-      "num_awards": "6",
-      "contact_name": "NIEHS Division of Extramural Research and Training",
-      "contact_email": "NOFO.Information@niehs.nih.gov",
-      "abstract": "The National Institute of Environmental Health Sciences (NIEHS) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications that propose translational research hubs with multiple highly integrated components focused on research, capacity building, and community/public health translation for regionally relevant topics related to the health impacts of extreme weather and cumulative exposures, including but not limited to wildfire smoke, extreme heat, flooding, hurricanes, drought, and other climate-related hazards affecting populations at heightened risk across the lifespan. Responsive applications will be led by a multidisciplinary team of investigators with non-academic partners, such as state and local public health departments, community-based organizations, Tribal entities, health care systems, and emergency preparedness agencies. Consortia of multiple institutions are encouraged, particularly those that demonstrate meaningful community engagement and balanced, mutually beneficial partnership structures. Research can be situated at different nodes on the translational research continuum, spanning from fundamental to implementation research with a focus on being problem-based and solutions oriented, and should clearly inform pathways to support implementation, scalability, and measurable public health impact. Award recipients will be expected to collaborate with the HEW Research Coordination and Data Center(s) and other members of the HEW Community of Practice, including participation in data harmonization efforts, shared metrics development, and cross-site dissemination activities. This NOFO will utilize the U54 activity code, that supports specialized centers that function as regional resources for targeted research initiatives, including support for infrastructure development, pilot projects, and partnerships with affected communities throughout the research lifecycle. The U54 is a cooperative agreement that anticipates substantial federal programmatic staff involvement to assist investigators in the achievement of project objectives , including coordination across funded hubs, strategic alignment with NIH priorities, and facilitation of cross-institute collaboration . Grant authorities that allow NIEHS to forecast this opportunity are as follows: 42 USC 285l (NIEHS specific); 42 USC sections 241 (NIH grant authorities).",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.113",
-          "title": "Environmental Health"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-ES-28-002"
     },
     {
       "opportunity_id": "362979",
@@ -2859,30 +2799,6 @@
       ]
     },
     {
-      "opportunity_id": "362950",
-      "number": "RFA-AI-28-007",
-      "title": "Childhood Asthma in Urban Settings Clinical Research Network",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NIAID",
-      "post_date": "2026-06-24",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-007",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Division of Allergy, Immunology, and Transplantation CAUSE Program Group",
-      "contact_email": "CAUSE_NOFO@MAIL.NIH.GOV",
-      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Childhood Asthma in Urban Settings Clinical Research Network (CAUSE) network. The CAUSE network will support multi-site clinical studies and trials on the prevention and treatment of asthma in economically disadvantaged pediatric populations where disease burden is high. The objectives of the CAUSE network are to develop and test innovative hypotheses and strategies for asthma prevention; identify/test new treatment targets (including targets for intervention based on mechanisms of type 2 low asthma); and continue to explore the risk relationship between upper and lower airway. Using systems biology approaches, CAUSE will continue to identify disease endotypes that may be suitable targets for existing and novel therapeutic modalities. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.855",
-          "title": "Allergy and Infectious Diseases Research"
-        }
-      ]
-    },
-    {
       "opportunity_id": "362955",
       "number": "RFA-AI-28-008",
       "title": "Clinical Trials in Organ Transplantation in Children and Adults",
@@ -2916,7 +2832,19 @@
       "post_date": "2026-06-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-010"
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-010",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of Allergy, Immunology, and Transplantation",
+      "contact_email": "TTTCSGU19@mail.nih.gov",
+      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the support of the Translational Transplantation Tolerance Cooperative Study Group (TTTCSG) program. The overarching goal of this program is to facilitate clinical translation of safe and effective transplant tolerance regimens that achieve long-term graft survival without the need for life-long administration of immunosuppressive drugs. This program will enable establishment of a multi-center, cooperative program dedicated to developing, optimizing, and evaluating approaches to induce and maintain immune tolerance to allogeneic transplants, which will be tested in translationally relevant models. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362947",
@@ -2952,19 +2880,7 @@
       "post_date": "2026-06-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-109",
-      "award_ceiling": null,
-      "num_awards": "4",
-      "contact_name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
-      "contact_email": "NIAMS_NOFOs@mail.nih.gov",
-      "abstract": "The National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for Exploratory Clinical Trials Grants Program in the mission areas of NIAMS. The goal of the NIAMS clinical trial program is to support research leading to the prevention or reduction of symptoms and improve outcomes and function in patients with rheumatic, musculoskeletal, or skin conditions or diseases. The purpose of the Exploratory Clinical Trials Grants Program is to foster clinical trials that will lead to clinically meaningful improvements in prevention, diagnosis, or treatment of these conditions or diseases. This Exploratory Clinical Trials Grants Program is designed to facilitate the execution of short-term, interventional studies. The Program is intended to support a range of exploratory studies, from proof-of-concept/first in human to Phase I and Phase II clinical trials. Such studies must meet the NIH definition of a clinical trial and be feasible within the time and budget constraints of this NOFO. A high priority is the use of such studies to stimulate the translation of promising research developments from laboratory, preclinical, and early human testing into clinical practice. Examples of research areas of interest include, but are not limited to: Conducting early-stage clinical trials, such as but not limited to; first in human, dose-finding or escalation/tolerability/safety/efficacy studies with drugs, biologics, devices, behavioral interventions, and/or physical therapy for treatment of arthritis, musculoskeletal, or skin conditions or diseases. Clinical trials to provide data required to support a future, more robust clinical trial whose aim is to help establish the safety and efficacy or effectiveness of an intervention. Clinical trials in rare diseases where the number of potential study participants is limited. Clinical trials to determine the predictive value of a potential biomarker.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.846",
-          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PAR-27-109"
     },
     {
       "opportunity_id": "362753",
@@ -2996,11 +2912,23 @@
       "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIBIB",
       "post_date": "2026-06-09",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-105"
+      "url": "https://simpler.grants.gov/search?query=PAR-27-105",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIBIB P41 Director",
+      "contact_email": "NIBIB_P41@nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) encourages grant applications for National Centers for Biomedical Imaging and Bioengineering (NCBIB). NCBIB are national resource centers for conducting research and development on new technologies that are driven by the needs of basic, translational, and/or clinical researchers. NCBIB also make their technologies available to other investigators, train members of the research community in the use of the technologies and disseminate the technologies broadly.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.286",
+          "title": "Discovery and Applied Research for Technological Innovations to Improve Human Health"
+        }
+      ]
     },
     {
       "opportunity_id": "362723",
@@ -3180,11 +3108,23 @@
       "title": "Limited Competition: Biomedical Research Environment & Sponsored Programs Administration Development (BRE-SPAD) Program",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIGMS",
       "post_date": "2026-05-26",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-29-004"
+      "url": "https://simpler.grants.gov/search?query=PAR-29-004",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIGMS BRE-SPAD Program Contacts",
+      "contact_email": "NIGMSBRE-SPAD@nigms.nih.gov",
+      "abstract": "The Biomedical Research Environment & Sponsored Programs Administration Development (BRE-SPAD) Program supports resource-limited institutions to develop and strengthen their capacity to conduct rigorous and reproducible biomedical research. Eligible organizations are expected to propose plans based on identified needs in one or more of the following areas: biomedical research environment, sponsored programs administration and a post-award pilot research project program. By supporting research capacity building at resource-limited institutions, the BRE-SPAD program will expand and strengthen the pool of faculty and trainees conducting rigorous biomedical research, and the organizational settings where NIH-funded research is performed. This is a Forecast for a Limited Competition that will invite applications from eligible organizations to apply. Please see the Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the applications will be peer-reviewed, and only meritorious applications will be considered for funding.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.859",
+          "title": "Biomedical Research and Research Training"
+        }
+      ]
     },
     {
       "opportunity_id": "362488",
@@ -3871,78 +3811,6 @@
       ]
     },
     {
-      "opportunity_id": "361282",
-      "number": "RFA-LM-26-001",
-      "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NLM",
-      "post_date": "2026-02-11",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-LM-26-001",
-      "award_ceiling": null,
-      "num_awards": "1",
-      "contact_name": "NLM Extramural Programs",
-      "contact_email": "NLMProgram@nih.gov",
-      "abstract": "The National Library of Medicine (NLM) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for a Coordinating Center of the Network of the National Library of Medicine (NNLM). Established in 1965 and organized geographically across the United States and its territories, the NNLM promotes and supports the initiatives, products, and services of the NLM and the National Institutes of Health (NIH). Over the years, the network has expanded its impact through strategic partnerships with a broad array of member organizations, including health sciences, hospital, academic, and public libraries; health professionals; data organizations; and community-based groups. The NNLM’s core mission is to enable the effective use of—and contribution to—health information and data made available by the NLM and NIH. The network achieves this by providing professional development for librarians and information specialists, and by supporting access to health information and outreach through libraries and community organizations. A central emphasis of the NNLM is increasing awareness of and engagement with NIH programs and resources. While the NNLM has traditionally focused on promoting NLM-specific products, it is now poised to expand its reach across the broader NIH community. The network will play a vital role in disseminating research findings, fostering community engagement and partnerships, and supporting participation in local clinical research. In doing so, the NNLM will enhance public understanding of NIH’s contributions and increase the use of NIH-supported information and data resources. The NNLM consists of three major components: 1) the Network Coordinating Center (NCC), 2) Regional Medical Libraries (RMLs), and 3) the Network Training Center (NTC). This announcement specifically pertains to the NCC, with companion NOFOs forthcoming for RMLs and the NTC. The NCC will be responsible for the administration, evaluation, communication, and coordination of the Network, working closely with the NTC and the RMLs. The NCC will design and implement efficient, transparent systems for coordination and oversight. It will manage network-wide evaluation activities, including the development of tools and systems for data collection and analysis, and will lead the common metrics initiative and related reporting. In addition, the NCC will oversee internal communication tools that support coordination and knowledge management, as well as public-facing platforms such as the NNLM website. The NCC should have strong competencies in network management and evaluation, as well as evidence of creating strong partnerships with NIH and other organizations. Grant authority that allows NLM to forecast this opportunity is as follows: Medical Library Assistance Act of 1965 (MLAA, P.L. 89-291).",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.879",
-          "title": "Medical Library Assistance"
-        }
-      ]
-    },
-    {
-      "opportunity_id": "361281",
-      "number": "RFA-LM-26-002",
-      "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NLM",
-      "post_date": "2026-02-11",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-LM-26-002",
-      "award_ceiling": null,
-      "num_awards": "1",
-      "contact_name": "NLM Extramural Programs",
-      "contact_email": "NLMProgram@nih.gov",
-      "abstract": "The National Library of Medicine (NLM) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for a Training Center of the Network of the National Library of Medicine (NNLM). Established in 1965 and organized geographically across the United States and its territories, the NNLM promotes and supports the initiatives, products, and services of the NLM and the National Institutes of Health (NIH). Over the years, the network has expanded its impact through strategic partnerships with a broad array of member organizations, including health sciences, hospital, academic, and public libraries; health professionals; data organizations; and community-based groups. The NNLM’s core mission is to enable the effective use of—and contribution to—health information and data made available by the NLM and NIH. The network achieves this by providing professional development for librarians and information specialists, and by supporting access to health information and outreach through libraries and community organizations. A central emphasis of the NNLM is increasing awareness of and engagement with NIH programs and resources. While the NNLM has traditionally focused on promoting NLM-specific products, it is now poised to expand its reach across the broader NIH community. The network will play a vital role in disseminating research findings, fostering community engagement and partnerships, and supporting participation in local clinical research. In doing so, the NNLM will enhance public understanding of NIH’s contributions and increase the use of NIH-supported information and data resources. The NNLM consists of three major components: 1) the Network Coordinating Center (NCC), 2) Regional Medical Libraries (RMLs), and 3) the Network Training Center (NTC). This announcement specifically pertains to the NTC, with companion NOFOs forthcoming for the NCC and RMLs. The NTC will focus on supporting training across the NNLM, including developing curricula, materials, and executing synchronous and asynchronous training sessions. The NTC will work with the RMLs and NCC to continually identify training needs for a variety of audiences and design innovative and engaging learning methods. The NTC will work closely with the NCC to develop and deliver evaluation measures to ensure learner satisfaction and that learning objectives are being met. The NTC should have strong competencies in instructional design and technology management, as well as subject-matter expertise in biomedical information and data. Grant authority that allows NLM to forecast this opportunity is as follows: Medical Library Assistance Act of 1965 (MLAA, P.L. 89-291).",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.879",
-          "title": "Medical Library Assistance"
-        }
-      ]
-    },
-    {
-      "opportunity_id": "361284",
-      "number": "RFA-LM-26-003",
-      "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NLM",
-      "post_date": "2026-02-11",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-LM-26-003",
-      "award_ceiling": null,
-      "num_awards": "7",
-      "contact_name": "NLM Extramural Programs",
-      "contact_email": "NLMProgram@nih.gov",
-      "abstract": "The National Library of Medicine (NLM) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for Regional Medical Libraries of the Network of the National Library of Medicine (NNLM). Established in 1965 and organized geographically across the United States and its territories, the NNLM promotes and supports the initiatives, products, and services of the NLM and the National Institutes of Health (NIH). Over the years, the network has expanded its impact through strategic partnerships with a broad array of member organizations, including health sciences, hospital, academic, and public libraries; health professionals; data organizations; and community-based groups. The NNLM’s core mission is to enable the effective use of—and contribution to—health information and data made available by the NLM and NIH. The network achieves this by providing professional development for librarians and information specialists, and by supporting access to health information and outreach through libraries and community organizations. A central emphasis of the NNLM is increasing awareness of and engagement with NIH programs and resources. While the NNLM has traditionally focused on promoting NLM-specific products, it is now poised to expand its reach across the broader NIH community. The network will play a vital role in disseminating research findings, fostering community engagement and partnerships, and supporting participation in local clinical research. In doing so, the NNLM will enhance public understanding of NIH’s contributions and increase the use of NIH-supported information and data resources. The NNLM consists of three major components: 1) the Network Coordinating Center (NCC), 2) Regional Medical Libraries (RMLs), and 3) the Network Training Center (NTC). This announcement specifically pertains to RMLs, with companion NOFOs forthcoming for the NCC and NTC. The RMLs will be responsible for generating and maintaining an active, engaged membership of organizations focused on biomedical health information and data dissemination, training, and literacy. The RMLs will work with the NCC and NTC to promote the activities, products, and services of the NLM as well as the NIH. The RMLs will work with the NCC to evaluate progress, performance, and impact of the Network, including the use of common metrics (standardized measures collected and reported), as well as proposed site-specific goals. The RMLs will collaborate with the NTC to identify training needs and execute professional development or information access programming. The RMLs should have strong competencies in building and managing long-term partnerships with groups and organizations, deep understanding of biomedical information and data sciences, and institutional connections with a health science library. Grant authority that allows NLM to forecast this opportunity is as follows: Medical Library Assistance Act of 1965 (MLAA, P.L. 89-291).",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.879",
-          "title": "Medical Library Assistance"
-        }
-      ]
-    },
-    {
       "opportunity_id": "361271",
       "number": "PAR-27-002",
       "title": "Medical Scientist Training Program (MSTP)",
@@ -4412,7 +4280,19 @@
       "post_date": "2025-11-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-007"
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-007",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Matt Sutterer, Ph.D.",
+      "contact_email": "matt.sutterer@nih.gov",
+      "abstract": "The purpose of this Notice of Funding Opportunity (NOFO) is to support research on the cerebellum's contributions to cognitive and affective functions in healthy aging as well as in the context of Alzheimer's disease (AD) and AD-related dementias (ADRD). This NOFO seeks studies to address the need for improved understanding of the physiology and neuroanatomy of the cerebellum in these processes in the context of healthy aging and AD/ADRD. This NOFO welcomes a mix of approaches including human, animal model, and/or novel alternative methods (NAMs) studies; secondary data analyses of existing aging and AD/ADRD datasets; as well as mechanistic studies examining the cerebellum as a potential target for interventions to promote cognitive reserve and/or prevent and delay the onset of AD/ADRD.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "360876",
@@ -4424,7 +4304,19 @@
       "post_date": "2025-11-18",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-26-026"
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-26-026",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Amelia Karraker",
+      "contact_email": "amelia.karraker@nih.gov",
+      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to support the Research Centers Collaborative Network (RCCN), a network to enhance collaborations across NIA's seven research centers programs. These collaborations are intended to leverage NIA's substantial investments by fostering and sustaining the development of novel interdisciplinary efforts in aging research. This renewal NOFO will call for continuation of the current high-value RCCN activities and encourage new activities such as special pilot funding programs; faculty exchange programs, particularly among new and early stage investigators; expanded networking and collaboration tools; and development of enhanced mentoring infrastructure. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the U24 activity code. Investigators with expertise and insights into aging research and research networks are encouraged to begin to consider applying for this new NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "360680",
@@ -4802,30 +4694,6 @@
       "contact_name": "Zhaoxia Ren, M.D., Ph.D.",
       "contact_email": "zren@mail.nih.gov",
       "abstract": "The Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish a Maternal Medication and Human Milk Research Center (M2HMRC) as part of the NICHD’s Maternal and Pediatric Precision in Therapeutics (MPRINT) Hub. The M2HMRC will advance research on how maternal medications affect human milk composition and neonatal/infant health outcomes by: (1) Identifying critical knowledge gaps in medication use during pregnancy and lactation; (2) Integrating real-world evidence with chemical and bioanalytic data; (3) Developing innovative tools to improve medication safety and efficacy; and (4) Disseminating knowledge around medication use during lactation to a broad audience. The Center will collaborate with MPRINT’s Knowledge and Research Coordinating Center (KRCC) to conduct cutting-edge clinical, translational, and data science research. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will support cooperative agreements involving large-scale research activities with complex structures. Grant authorities that allow the Eunice Kennedy Shriver National Institute of Child Health and Human Development to forecast this opportunity are as follows: Public Health Service Act, Section 301, 448 and 487, as amended, Public Laws 78-410 and 99-158, as amended, 42 U.S.C. 241; 42 U.S.C. 285g; 42 U.S.C. 288; Small Business Research and Development Enhancement Act of 1992, Public Law 102-564, Public Law 118-47.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.865",
-          "title": "Child Health and Human Development Extramural Research"
-        }
-      ]
-    },
-    {
-      "opportunity_id": "360582",
-      "number": "RFA-HD-27-005",
-      "title": "Data Sharing for Demographic Research Infrastructure Program",
-      "agency_name": "National Institutes of Health",
-      "agency_code": "HHS-NIH11",
-      "institute": "NICHD",
-      "post_date": "2025-09-15",
-      "close_date": "",
-      "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-HD-27-005",
-      "award_ceiling": null,
-      "num_awards": "1",
-      "contact_name": "Randolph Capps",
-      "contact_email": "Randy.Capps@NIH.gov",
-      "abstract": "This initiative will continue supporting a repository for datasets produced through support from the Population Dynamics Branch (PDB) and other components of NICHD’s Division of Extramural Research. DSDR is widely used by NICHD grantees; complies with NIH data sharing requirements; is listed in the NLM Open Domain-Specific Data Sharing Repositories; and holds more than 3,000 datasets containing over 1.5 million variables. It provides archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and offers data archiving and dissemination services beyond the those required by NIH data sharing policy. This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics. The grantee will be expected to provide resources to researchers on best practices for archiving data, including information about sharing qualitative and other sensitive data. Annually, DSDR will be required to process 20-40 new and updated datasets; disseminate 135 datasets and their documentation; review and oversee 30 data use agreements; facilitate 700,000 or more downloads of data, documentation, and other resources; maintain a guide to NICHD PDB archived data including data archived elsewhere; and provide technical assistance to 1,500-2,000 users.",
       "opening_date": "",
       "cfda_list": [
         {
@@ -5348,19 +5216,7 @@
       "post_date": "2025-06-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-TR-27-003",
-      "award_ceiling": null,
-      "num_awards": "5",
-      "contact_name": "Passley Hargrove-Grimes, Ph.D.",
-      "contact_email": "passley.hargrove@nih.gov",
-      "abstract": "The National Center for Advancing Translational Science (NCATS) seeks to advance its mission by establishing a new initiative called Selective Precision Targeting (SPoT) to determine a mechanism for precise and on-target therapeutic drug delivery to specific hard-to-reach locations within the human body using microphysiological systems (MPS). Targeted drug-delivery systems, including engineered nanoparticles, extracellular vesicles or focused ultrasound, are methods for delivering medications to a specific area of the body (organ, tissue, or cell) to increase the concentration of the drug in that area. Hard-to-reach locations in the body include the blood–brain barrier, central nervous system, placenta, retina, or a tumor. More specifically, the initiative goals are to: Optimize specific targeting of nanoparticle therapeutics to the target organ/cell of interest Assess biodistribution and off-target effects using a multi-organ microphysiological system Provide evidence of functional cargo activity Determine optimal route of administration Grant authorities that allow the National Center for Advancing Translational Science (NCATS) to forecast this opportunity are as follows: 42 U.S. Code § 287a - Cures Acceleration Network.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.350",
-          "title": "National Center for Advancing Translational Sciences"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=FOR-TR-27-003"
     },
     {
       "opportunity_id": "359851",
