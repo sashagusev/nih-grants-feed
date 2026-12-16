@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T03:14:23.829268+00:00",
-  "count": 127,
+  "updated_at": "2026-12-16T02:49:05.388626+00:00",
+  "count": 130,
   "data": [
     {
       "id": 185,
@@ -9,6 +9,7 @@
       "participating_icos": [
         "NCCIH",
         "NCI",
+        "NHLBI",
         "NICHD",
         "ODP",
         "THRO"
@@ -113,6 +114,23 @@
       "abstract_is_html": true
     },
     {
+      "id": 171,
+      "title": "Advancing Sjogren’s Disease Research",
+      "lead_ico": "NIDCR",
+      "participating_icos": [
+        "NIAID",
+        "NIAMS",
+        "ORWH"
+      ],
+      "posted_date": "2026-09-22",
+      "expiration_date": "2028-12-15",
+      "status": "published",
+      "url": "https://grants.nih.gov/funding/find-a-fit-for-your-research/highlighted-topics/171",
+      "contacts": [],
+      "abstract": "<p>This topic aims to accelerate research into diagnosis, prevention, treatment and cure of Sjogren’s Disease (SjD), a chronic systemic autoimmune disease. </p><p><strong>BACKGROUND</strong></p><p>SjD affects up to 4 million people in the United States, with a female-to-male ratio 10-15:1. Although men are less commonly affected by SjD, they experience a more severe disease course and higher mortality. SjD begins as an autoimmune epithelitis in which a break in tolerance causes the immune system to target exocrine glands and other tissues throughout the body. From there, it progresses into a systemic disease with lifelong complications affecting multiple organs, including the exocrine glands, nervous system, liver, skin and lungs. Additionally, people living with SjD have an increased risk of lymphoma. SjD may occur as an isolated disease or in association with other autoimmune diseases, and this co-occurrence remains poorly understood. </p><p>Advances in understanding the immunologic mechanisms underlying SjD, have expanded the diagnostic toolkit beyond established markers such as anti-SSA/Ro and anti-SSB/La autoantibodies and minor salivary gland biopsy. Recognition that interferon pathway activation drives autoimmunity in SjD process has generated interest in type I interferon gene signatures as markers of disease activity. Similarly, elucidation of B-cell activating factor (BAFF) signaling and germinal center-like organization within affected glands has highlighted BAFF and CXCL13 as candidate markers of the ectopic lymphoid architecture associated with disease chronicity, as well as potential therapeutic targets. Salivary gland ultrasound offers a noninvasive means of capturing the structural glandular changes that parallel this immune infiltration, while emerging early autoantibodies may help identify patients earlier in the autoimmune cascade, before fulminant glandular damage occurs. Together with multi-omics profiling of blood, saliva, and glandular tissue, these markers reflect a shift toward mechanism-based diagnostics capable of identifying disease subtypes, predicting lymphoma risk, and tracking treatment response. </p><p><strong>Areas of interest may include, but are not limited to: </strong></p><ul><li>Advance understanding of drivers of SjD development, organ involvement, progression and flare</li><li>Develop and utilize research models for studying SjD such as human-relevant new approach methodologies (NAMs)</li><li>Improve understanding of predictors and risk factors for SjD</li><li>Investigate novel biomarkers and other measures of disease activity and stratification</li><li>Study how different populations are affected by SjD</li><li>Develop tools for earlier diagnosis, before end organ damage</li><li>Facilitate clinical trials and development of novel treatments for SjD including immunomodulatory approaches and harnessing the microbiome for therapeutics</li><li>Investigate the relationship of SjD with co-occurring autoimmune diseases and comorbid conditions</li></ul></p>",
+      "abstract_is_html": true
+    },
+    {
       "id": 169,
       "title": "Title: Immunostrategies for Inner Ear Hair Cell Regeneration Using New Approach Methodologies (NAMs)",
       "lead_ico": "NIDCD",
@@ -147,6 +165,57 @@
       "url": "https://grants.nih.gov/funding/find-a-fit-for-your-research/highlighted-topics/164",
       "contacts": [],
       "abstract": "<p>This topic encourages a broad range of studies that identify and elucidate biological mechanisms whereby chronological aging of the reproductive system affects overall systemic aging, with the ultimate goal of improving healthspan and promoting healthy longevity in older adults.</p><p>A growing body of evidence suggests that aging of the reproductive system is not merely the end of reproductive capacity, but is also closely intertwined with—and impacts—overall aging, healthspan, and longevity.While reproduction itself ends relatively early in life (particularly in women), reproductive aging appears to both reflect and influence the aging trajectory of multiple organ systems—extending well beyond hormonal regulation alone.</p><p>Very little is known about the systemic effects of reproductive aging in men and women; however, in women, the transition to menopause is accompanied by changes that extend far beyond fertility. Declining ovarian function and changes in sex hormone production are associated with increased cardiovascular disease risk, bone and muscle loss, osteoporosis, metabolic dysfunction and insulin resistance, cognitive changes and increased risk of dementia, altered immune function and increased inflammation, and urogenital and skin aging. Notably, several of these age-related changes are also observed in men, but generally develop more gradually as age-related declines in testicular function and androgen production progress, in contrast with the abrupt endocrine transition that characterizes menopause.</p><p>Women who experience later natural menopause generally exhibit lower all-cause mortality and reduced cardiovascular mortality in observational studies, suggesting an association with longer health span and lifespan. However, later menopause is also associated with increased risks of certain hormone-sensitive cancers, and it remains unclear whether menopause timing is a causal determinant of longevity or a marker of slower biological aging. These observations suggest that the reproductive system functions as a regulator of whole-body physiology rather than solely as an organ for reproduction.</p><p>Given recent advances in reproductive aging research, this topic encourages applications seeking to understand the molecular mechanisms of reproductive system aging responsible for the aging of other organs, and the physiological implications on overall systemic aging in both sexes.</p>",
+      "abstract_is_html": true
+    },
+    {
+      "id": 152,
+      "title": "Advancing Genomics through Ethical, Legal, and Social Implications (ELSI) Research",
+      "lead_ico": "NHGRI",
+      "participating_icos": [
+        "NCI",
+        "NEI",
+        "NHLBI",
+        "NIA",
+        "NIAID",
+        "NICHD",
+        "NIDA",
+        "NIDCD",
+        "NIDCR",
+        "NIEHS",
+        "NIMHD",
+        "NINDS",
+        "NLM",
+        "OBSSR",
+        "ODSS",
+        "ORWH",
+        "OSP",
+        "THRO"
+      ],
+      "posted_date": "2026-08-26",
+      "expiration_date": "2028-12-15",
+      "status": "published",
+      "url": "https://grants.nih.gov/funding/find-a-fit-for-your-research/highlighted-topics/152",
+      "contacts": [],
+      "abstract": "<p><h2>Background</h2><p>Genetic and genomic science are deeply woven into biomedical research, medical practice, and society. These interconnections bring with them a broad range of ethical, legal, and social implications (ELSI), including questions about how genomic knowledge, data, and technology affect individuals, families, communities, institutions, and society at large.<br></br><br></br> </p><p>Ongoing advances in genomic science and technology generate new ELSI questions and reframe longstanding ones. While gene editing, gene therapy, polygenic risk scores, and genomic testing across the lifespan open new possibilities, their responsible application requires ongoing attention to analytic validity, clinical utility, and the balance of risks and benefits. How and by whom genomic information is used and communicated remains an important and evolving area of inquiry.<br></br><br></br> </p><p>An individual’s genomic data is seen by the public as deeply personal. The integration of genomic data with electronic health records, digital health data, and environmental measures has expanded the scope of genomic research and raised questions about privacy, security, and responsible data stewardship. The application of super intelligence (SI) and machine learning (ML) to genomics raises new important ELSI questions about the potential impact of variable data quality and low algorithmic validity. Finally, as genomics expands across society, it may change how health, disability, agency, and connections with others are understood. Examining related ELSI research questions is critical for improving overall human health and well-being.</p><p>This highlighted topic aims to advance ELSI research that anticipates the implications of genomic advances and supports the responsible integration of genomic science into research, healthcare, and society. Key tenets of ELSI research include: 1) anticipating the implications of advances in genomics; 2) developing and assessing options for addressing those implications; and 3) evaluating the impact or effects of options chosen. The multidisciplinary nature of ELSI questions means they are best addressed by research using a range of objective, rigorous, and replicable approaches. Disciplines involved in ELSI research include, but are not limited to, behavioral and social sciences (e.g., anthropology, communication science, economics, political science, psychology, sociology), bioethics, biology, data science, engineering, genetic and genomic science, genetic counseling, health services and implementation science, health communication, humanities (e.g., history, literature, philosophy, religion), law, medicine, and public health. Empirical, conceptual, legal, and normative approaches all contribute to advancing the field, as do mixed-methods approaches.</p>",
+      "abstract_is_html": true
+    },
+    {
+      "id": 162,
+      "title": "Neuroimmune Interactions in Health and Disease",
+      "lead_ico": "NIAID",
+      "participating_icos": [
+        "NCCIH",
+        "NCI",
+        "NIAMS",
+        "NIMH",
+        "ORWH"
+      ],
+      "posted_date": "2026-08-26",
+      "expiration_date": "2028-12-15",
+      "status": "published",
+      "url": "https://grants.nih.gov/funding/find-a-fit-for-your-research/highlighted-topics/162",
+      "contacts": [],
+      "abstract": "<p><strong>Purpose</strong>: The purpose of this topic is to advance foundational understanding and application of neuroimmune interactions toward novel interventions that promote health and/or diagnose, prevent, or treat disease. This topic encourages mechanistic and clinical investigation of neuroimmune interactions in health and disease, including development and validation of novel approach methodologies (NAMs) and tools.</p><p><strong>Background</strong>: The nervous and immune system closely interact in a bidirectional manner, regulating body physiology and disease across the lifespan, making neuroimmune interactions a promising area of study. These interactions involve integration of external (e.g., microbes or nutrients) and internal (e.g., genetics and biological sex) signals and regulate the biology of most organs and systems. For instance, microbiota and infections in the gastrointestinal tract influence the number of enteric neurons and modulate gut motility. Neural activation has been shown to influence type 2 inflammation and tissue remodeling in allergic diseases. Immunomodulatory drugs or tissue denervation during transplant are likely modulatory factors. Characterizing neuroimmune interactions and modulation of these responses will provide novel strategies for risk assessment, prevention, and intervention across a broad range of diseases and/or conditions. Although our understanding of neuroimmune interactions remains limited, we have had success using neuroimmune interaction knowledge to treat patients with repurposed drugs and bioelectronic treatments. For instance, vagal nerve stimulation via implantable devices has been shown to decrease serum pro-inflammatory cytokines and disease activity scores in patients with active rheumatoid arthritis. In another breakthrough, Janus Kinase (JAK) inhibitors developed for immunomodulation have provided benefit for the treatment of refractory chronic neurologic itch. These examples demonstrate that the field of neuroimmune interactions is poised for transformative human health impact.</p><p>A National Institute of Allergy and Infectious Diseases (NIAID)-sponsored workshop on neuroimmune interactions, in which multiple National Institutes of Health (NIH) Institutes and Centers (ICs) participated, was convened on May 28th, 2025 and revealed major areas of opportunity, including developing models, tools and technologies used across the neuroimmune community, furthering foundational and translational knowledge, and fostering interdisciplinary interactions across fields (Sherman et al. Neuroimmune interactions in Health and Disease. Nature Immunology. December 2025). In summary, novel tools and knowledge that provide mechanistic understanding of neuroimmune interactions have the potential to change how we prevent, treat, and diagnose a wide range of diseases. This topic intends to encourage interdisciplinary mechanistic neuroimmune interactions research with the long-term goal of promoting health and improving disease treatment and prevention.</p>",
       "abstract_is_html": true
     },
     {
