@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:50:53.734651+00:00",
+  "updated_at": "2026-12-17T14:00:46.165763+00:00",
   "count": 233,
   "data": [
     {
@@ -264,7 +264,19 @@
       "post_date": "2026-11-16",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-HG-28-008"
+      "url": "https://simpler.grants.gov/search?query=RFA-HG-28-008",
+      "award_ceiling": null,
+      "num_awards": "1",
+      "contact_name": "NHGRI Office of the Director / Office of Genomic Data Science",
+      "contact_email": "nhgri-research-funding@nih.gov",
+      "abstract": "The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) in 2027 to support the Computational Genomics and Data Science Educational Hub (Hub) (U24 activity code). The Hub leverages cloud platforms like NHGRI's Genomic Data Science Analysis, Visualization, and Informatics Lab-space (AnVIL) and the All of Us Researcher Workbench to enable students and faculty at emerging research institutions (defined as institutions with less than $50M in Federal research expenditures per 42 USC 18901), to access large-scale genomic datasets without needing local high-performance computing infrastructure. It creates computational genomics and data science (CGDS) learning opportunities at the undergraduate and master's degree levels and provides opportunities for student research experiences in genomics. The Hub will allow us to advance CGDS educational and workforce development goals and broaden institutional participation. Key priorities include: expanding the network of emerging research institutions engaged with the Hub; developing a new thematic learning area for artificial intelligence in genomics; and funding faculty-led student research at emerging research institutions to foster early-career engagement in genomics research.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.HG3",
+          "title": "Human Genome Research - Other Research"
+        }
+      ]
     },
     {
       "opportunity_id": "364268",
@@ -1024,7 +1036,19 @@
       "post_date": "2026-09-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-014"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-014",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "SMaHT Program",
+      "contact_email": "smaht@od.nih.gov",
+      "abstract": "The purpose of the Somatic Mosaicism across Human Tissues (SMaHT) Network is to advance the discovery of biological processes and disease mechanisms mediated by somatic mutations in human tissues. Since 2023, the program has generated multi-omic somatic mutation datasets from a standardized set of human tissues spanning all three germ layers. Building on the Stage 1 foundation, the NIH intends to issue a Notice of Funding Opportunity (NOFO) seeking support for the SMaHT Tissue Procurement Center (TPC) initiative. The TPC will enable functional analyses of these healthy and clinically relevant tissue samples, providing critical resources to support characterization of somatic mosaicism and its role in human biology and disease. The Tissue Procurement Center will support the Network by collecting, processing, storing, and rapidly distributing high-quality, well-characterized human tissue specimens. Building on the 150 healthy donors enrolled during Stage 1, the TPC will procure tissues from at least 50 additional healthy donors, bringing the total to 200. The TPC will also collect up to 10 special tissue cohorts. The special tissue cohorts may include: tissues that can be grown in culture, tissues that are of high interest for somatic mosaicism studies, clinically relevant samples, organs that require special handling procedures, and other relevant samples. Awardee will collaborate with other SMaHT Stage 2 initiatives to ensure that the samples are sufficient and useful for running production level assays within the program.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363859",
@@ -1036,7 +1060,19 @@
       "post_date": "2026-09-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-016"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-016",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "SMaHT Program",
+      "contact_email": "smaht@od.nih.gov",
+      "abstract": "The purpose of the Somatic Mosaicism across Human Tissues (SMaHT) Network is to advance the discovery of biological processes and disease mechanisms mediated by somatic mutations in human tissues. Since 2023, the program has generated multi-omic somatic mutation datasets from a standardized set of human tissues spanning all three germ layers. Building on the Stage 1 foundation, the NIH intends to issue a Notice of Funding Opportunity (NOFO) seeking support for Stage 2 through the National Somatic Mosaicism Commons Data Analysis & Organizational Center. The National Somatic Mosaicism Commons Data Analysis & Organizational Center combines data management and analysis with network governance, coordination, outreach, and training. The Center will develop tools and platforms that allow SMaHT Network members and the wider clinical and research communities to investigate and use these complex datasets. The center will be responsible for managing network data and providing access to data analysis tools developed in the program. This will include building the SMaHT data portal, Variant Catalog, variant browser, visualization tools, and analysis-ready releases. The center will also conduct outreach to clinical and research communities and provide training in SMaHT resources.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363858",
@@ -1072,7 +1108,19 @@
       "post_date": "2026-09-11",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-011"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-011",
+      "award_ceiling": null,
+      "num_awards": "16",
+      "contact_name": "R3PEATS Program",
+      "contact_email": "R3PEATS@mail.nih.gov",
+      "abstract": "R3PEATS Grassroots Rigor Projects supports two project types that generate practical tools and shared knowledge to strengthen research practices. Metascience projects develop and evaluate tools, metrics, guidelines, or infrastructure to promote high-quality research practices. Laboratory Capacity-Building projects support labs in adopting new rigor- and replicability-related techniques or processes while tracking and sharing factors that influence research outcomes. This effort is a part of the NIH Common Fund's Rigor, Replicability, & Reproducibility to Promote Excellence, Accuracy, & Translation in Science (R3PEATS) program.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363850",
@@ -1108,7 +1156,19 @@
       "post_date": "2026-09-11",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-013"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-013",
+      "award_ceiling": null,
+      "num_awards": "4",
+      "contact_name": "R3PEATS Program",
+      "contact_email": "R3PEATS@mail.nih.gov",
+      "abstract": "Rigor Scholar Cohort Awards support early-career researchers to advance expertise in rigorous scientific practices, such as preregistration, blinding, randomization, and transparent dissemination, through multi-institutional collaboration. Working within local and national cohorts, scholars will co-develop procedures and share lessons, building the vital skills needed to champion good scientific practice. This effort is a part of the NIH Common Fund's Rigor, Replicability, & Reproducibility to Promote Excellence, Accuracy, & Translation in Science (R3PEATS) program.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363834",
@@ -1264,7 +1324,19 @@
       "post_date": "2026-09-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-008"
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-008",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Institute of Neurological Disorders & Stroke (NINDS) StrokeNet",
+      "contact_email": "strokenetinquiry@mail.nih.gov",
+      "abstract": "The National Institute of Neurological Disorders and Stroke (NINDS) at the National Institutes of Health (NIH) seek to continue to support the Infrastructure for the NIH Stroke Clinical Trials Network (NIH StrokeNet). The program will encourage applications for network regional clinical enrollment coordinating centers (RCC's) to support the NIH StrokeNet clinical trial network. The NIH StrokeNet conducts clinical trials focused on advancing acute stroke treatment, stroke prevention, and stroke recovery and rehabilitation across the lifespan. Its mission is to improve outcomes for individuals who experience stroke by evaluating promising new therapies for patients with stroke and those at risk for stroke. Applications are not being solicited at this time. This notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive applications for centers.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "363840",
@@ -1452,7 +1524,19 @@
       "post_date": "2026-09-03",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-003"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-003",
+      "award_ceiling": null,
+      "num_awards": "6",
+      "contact_name": "NIH Director's Transformative Research Award Program",
+      "contact_email": "Transformative_Awards@mail.nih.gov",
+      "abstract": "The NIH Director's Transformative Research Award supports individual scientists and research teams pursuing bold, groundbreaking, and unconventional research with the potential to transform science, create new scientific paradigms, establish new clinical approaches, or develop transformative technologies. The Transformative Research Award is part of the NIH Common Fund's High-Risk, High-Reward Research Program .",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363713",
@@ -1516,7 +1600,19 @@
       "post_date": "2026-08-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DA-28-001"
+      "url": "https://simpler.grants.gov/search?query=RFA-DA-28-001",
+      "award_ceiling": null,
+      "num_awards": "8",
+      "contact_name": "National Institute on Drug Abuse (NIDA)",
+      "contact_email": "NIDA_GED_Program@nida.nih.gov",
+      "abstract": "NIDA seeks to further advance its mission in the area of single cell biology. Since 2020, the NIDA-funded Single Cell Opioid Responses in the Context of HIV (SCORCH) consortium has generated single-nucleus datasets from human and animal postmortem brain tissue under conditions of HIV infection, antiretroviral therapy (ART), and/or substance exposure (e.g. opioids, cocaine, methamphetamine, and cannabinoids). Building on this Phase 1 foundation, NIDA will encourage research addressing critical questions on Substance Use Disorder (SUD) and interactions with HIV disease progression at the subcellular, cellular, or circuit levels in the Central Nervous System (CNS). Many new cutting-edge single cell approaches (e.g. interrogation of RNA splicing, non-coding RNAs, epigenomic or proteomic features, subcellular or synaptic localization and function, spatial interactions, cell-cell communication, or cellular connectivity) now enable novel hypothesis-generating studies. Along with data mining studies to identify candidate mechanisms or targets contributing to HIV/SUD interactions and hypothesis-driven studies to assess functional significance, we expect SCORCH Phase 2 to significantly advance our mechanistic understanding of SUDs and HIV in the CNS and identify targets for novel therapies. Grant authorities that allow NIDA to forecast this opportunity are 42 U.S.C. §§ 241 and 284",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.279",
+          "title": "Drug Use and Addiction Research Programs"
+        }
+      ]
     },
     {
       "opportunity_id": "363679",
@@ -1672,7 +1768,19 @@
       "post_date": "2026-08-13",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PA-28-048"
+      "url": "https://simpler.grants.gov/search?query=PA-28-048",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of Biomedical Research Workforce",
+      "contact_email": "NIHTrain@mail.nih.gov",
+      "abstract": "The biphasic award will provide up to 5 years of support in two phases. The initial, mentored career development phase will provide 1-2 years of support for needed career development to facilitate a timely transition of promising postdoctoral researchers from their mentored postdoctoral research positions to independent, tenure-track or equivalent research-intensive faculty positions. The second phase will provide up to 3 years of independent research support, contingent on satisfactory progress during the first phase and an approved, independent, tenure-track (or equivalent) faculty position.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.113",
+          "title": "Environmental Health"
+        }
+      ]
     },
     {
       "opportunity_id": "363571",
@@ -1756,7 +1864,19 @@
       "post_date": "2026-08-06",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-009"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-009",
+      "award_ceiling": null,
+      "num_awards": "5",
+      "contact_name": "Common Fund Data Ecosystem Program",
+      "contact_email": "cfde@od.nih.gov",
+      "abstract": "The NIH Office of Strategic Coordination (Common Fund) has generated many valuable and widely available datasets. The Common Fund Data Ecosystem is helping to ensure that all Common Fund (CF) data are Findable, Accessible, Interoperable, and Reusable (FAIR). The purpose of this Notice of Funding Opportunity (NOFO) is to announce the availability of funds for projects that involve collaboration between CF programs and a non-CF biomedical data resource or ecosystem to develop resources that will enhance reusability of Common Fund data and help to connect the Common Fund Data Ecosystem with other important biomedical data ecosystems and resources. Examples of other NIH data resources and ecosystems that could be included in this partnership effort include, but are not limited to, the Helping to End Addition Long-term (HEAL) Data Ecosystem, Brain Research Through Advancing Innovation Neurotechnologies (BRAIN) Initiative, Cancer Research Data Commons (CRDC), ImmPort Shared Data, Trans-Omics for Precision Medicine (TOPMed), the National Institute of Child Health and Human Development, the National Library of Medicine research resources, and the Medical Imaging and Data Resource Center (MIDRC). Clinical trials will not be accepted through this NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363474",
@@ -2796,7 +2916,19 @@
       "post_date": "2026-06-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-109"
+      "url": "https://simpler.grants.gov/search?query=PAR-27-109",
+      "award_ceiling": null,
+      "num_awards": "4",
+      "contact_name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "contact_email": "NIAMS_NOFOs@mail.nih.gov",
+      "abstract": "The National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for Exploratory Clinical Trials Grants Program in the mission areas of NIAMS. The goal of the NIAMS clinical trial program is to support research leading to the prevention or reduction of symptoms and improve outcomes and function in patients with rheumatic, musculoskeletal, or skin conditions or diseases. The purpose of the Exploratory Clinical Trials Grants Program is to foster clinical trials that will lead to clinically meaningful improvements in prevention, diagnosis, or treatment of these conditions or diseases. This Exploratory Clinical Trials Grants Program is designed to facilitate the execution of short-term, interventional studies. The Program is intended to support a range of exploratory studies, from proof-of-concept/first in human to Phase I and Phase II clinical trials. Such studies must meet the NIH definition of a clinical trial and be feasible within the time and budget constraints of this NOFO. A high priority is the use of such studies to stimulate the translation of promising research developments from laboratory, preclinical, and early human testing into clinical practice. Examples of research areas of interest include, but are not limited to: Conducting early-stage clinical trials, such as but not limited to; first in human, dose-finding or escalation/tolerability/safety/efficacy studies with drugs, biologics, devices, behavioral interventions, and/or physical therapy for treatment of arthritis, musculoskeletal, or skin conditions or diseases. Clinical trials to provide data required to support a future, more robust clinical trial whose aim is to help establish the safety and efficacy or effectiveness of an intervention. Clinical trials in rare diseases where the number of potential study participants is limited. Clinical trials to determine the predictive value of a potential biomarker.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.846",
+          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362753",
@@ -2808,7 +2940,19 @@
       "post_date": "2026-06-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-031"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-031",
+      "award_ceiling": null,
+      "num_awards": "4",
+      "contact_name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "contact_email": "NIAMS_NOFOs@mail.nih.gov",
+      "abstract": "The National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the Clinical Trial Cooperative Agreement Program within the mission areas of the institute. This Notice of Funding Opportunity (NOFO) solicits cooperative agreement applications for implementation of investigator-initiated, single or multi-site, interventional clinical trials (all trial phases). Investigators who have completed all necessary preparation (e.g., the trial design, protocol synopsis, data analysis plan, etc.) through other means may apply for a NIAMS Cooperative Agreement Clinical Trial. The first phase is designed to allow the investigators to prepare the final aspects needed to start the trial, (e.g., establishing the single IRB (sIRB), contracts and reliance agreements with sites, hiring of staff, etc.). Transition to the second phase to begin the trial is dependent upon completion of the phase 1 milestones proposed by the investigator and approved by NIAMS. Phase 1 projects that meet their milestones will be administratively considered by NIAMS and prioritized for transition to the second phase. NIAMS expects trials to be hypothesis-driven and have the potential for high clinical impact within the research mission of NIAMS.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.846",
+          "title": "Arthritis, Musculoskeletal and Skin Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362723",
@@ -2940,11 +3084,23 @@
       "title": "NIDCD Research Fellowship for Audiologists",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIDCD",
       "post_date": "2026-05-28",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-013"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-013",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIDCD Training",
+      "contact_email": "nidcd.training@mail.nih.gov",
+      "abstract": "The National Institute on Deafness and Other Communication Disorders (NIDCD) intends to publish a Notice of Funding Opportunity (NOFO) for clinical audiologists currently enrolled in Ph.D. programs. NIDCD encourages audiologists with strong research potential to integrate clinical and translational research into their career paths. A strong research foundation is essential for advancing hearing health care and the field of audiology. The NIDCD Research Fellowship for Audiologists program aims to support this effort by providing clinical audiologists with the opportunity to engage in comprehensive and rigorous research training leading to a research doctorate (i.e., Ph.D.) in the biomedical, behavioral, or clinical sciences. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.173",
+          "title": "Research Related to Deafness and Communication Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "362574",
@@ -3052,7 +3208,19 @@
       "post_date": "2026-05-12",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DC-28-007"
+      "url": "https://simpler.grants.gov/search?query=RFA-DC-28-007",
+      "award_ceiling": null,
+      "num_awards": "2",
+      "contact_name": "TALK@nih.gov",
+      "contact_email": "TALK@nih.gov",
+      "abstract": "The National Institutes of Health (NIH) Tackling Acquisition of Language in Kids (TALK) initiative intends to publish a Notice of Funding Opportunity (NOFO) to solicit research grant applications to improve the earliest steps in clinical practice for late talking children. The overarching purpose of this funding opportunity is to inform, develop, and evaluate evidence-based practices and implementation strategies to (1) effectively and efficiently identify early signs of late talking and (2) successfully guide parents, caregivers, and professionals in supporting the needs of late talking children at the first point of concern. For this NOFO late talking is defined as a child, usually over the age of 18 months, not meeting expressive language milestones, for any reason. Populations of interest include, but are not limited to, children at higher risk for late talking due to premature birth, exposure to maltreatment or trauma, neurological conditions, motor and sensory disorders, emotional and behavioral disorders, and intellectual and developmental disorders. Children who present as late talkers for no other known reason and with no other symptoms also are of interest for this NOFO. For this NOFO, the early steps for services for children age birth to three years that are of interest include screening and developmental surveillance of late talking, referral and follow through for specialized services, and in-depth evaluation and diagnosis of language and other contributing delays/disorders. These services typically occur in primary care, specialty care, educational settings, and early childhood community settings. The research will need to be conducted in a relevant setting. Research focusing on children as well as their parents, caregivers, and supporting community professionals is of interest, including how to support successfully navigating from initial concern to effective care. Community partnerships and community engaged research approaches will be a key requirement for this opportunity. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Investigators with expertise and insights into early language learning, late talking, early childhood education, early intervention, and primary care are encouraged to begin to consider applying for this new NOFO. In addition, collaborative investigations combining expertise in clinical practice research, dissemination and implementation science, or community engaged research will be encouraged and these investigators should also begin considering applying for this application.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.173",
+          "title": "Research Related to Deafness and Communication Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "362353",
@@ -3188,7 +3356,19 @@
       "post_date": "2026-04-28",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-001"
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-001",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Institute on Aging",
+      "contact_email": "NIA-NOFO-Scientific@nih.gov",
+      "abstract": "The National Institute on Aging intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the Claude D. Pepper Older Americans Independence Centers (OAICs) award. The goal of the OAIC program is to establish centers of excellence in geriatrics research and research education to increase scientific knowledge leading to better ways to maintain or restore independence in older persons. OAIC awards are designed to develop or strengthen programs that focus on, and sustain progress in, a key area of aging research related to the mission of the OAIC program. Applicants should identify an area of focus in which progress could contribute to greater independence for substantial populations of older persons and offer opportunities for education in aging research. This area of focus should be a common theme around which all proposed OAIC activities are organized. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the P30 activity code. Investigators with expertise and insights into this area of aging research are encouraged to begin to consider applying for this new NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "361769",
@@ -3304,7 +3484,19 @@
       "post_date": "2026-03-16",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-008"
+      "url": "https://simpler.grants.gov/search?query=PAR-27-008",
+      "award_ceiling": null,
+      "num_awards": "2",
+      "contact_name": "Division of Services and Intervention Research",
+      "contact_email": "NIMH.DSIR.inquiries@nih.gov",
+      "abstract": "The National Institute of Mental Health (NIMH) intends to publish a notice of funding opportunity (NOFO) to solicit research applications for practice-based research centers to support interdisciplinary teams of mental health researchers to engage in high-impact studies that will significantly advance clinical practice and generate knowledge to fuel the transformation of mental health care in the United States. Advanced Laboratories for Accelerating the Reach and Impact of Treatments for Youth and Adults with Mental Illness (ALACRITY) Research Centers support research projects aimed at the rapid development, testing, and refinement of novel and integrative approaches for (1) optimizing the effectiveness of therapeutic or preventive interventions for mental disorders; (2) developing and testing empirically informed patient-, provider- and system-level interventions to improve mental health care access, engagement, continuity, efficiency, and quality; and (3) continuously improving the quality, impact, and durability of optimized interventions and health for individuals with or at risk for mental health problems, including those with serious mental illness. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive research projects. This NOFO will utilize the P50 activity code. Applications must propose research that maximizes synergies across various components of the mental health research ecosystem, including new discoveries in clinical research, transformative health care technologies, advances in information science, and new federal and state mechanisms for organizing mental health care. Applicants with interdisciplinary expertise, such as behavioral science, health information and data science, health systems engineering, decision science, implementation science, and related fields, whose practice-based research needs cannot be met through standard research project grant mechanisms, should consider applying to this NOFO. Applications are also expected to include research activities that facilitate the widespread sharing of data, methods, and resources to accelerate clinical research and to provide opportunities for graduate students, postdoctoral researchers, and early-career investigators to participate in interdisciplinary research-to-practice translational mental health research.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.242",
+          "title": "Mental Health Research Grants"
+        }
+      ]
     },
     {
       "opportunity_id": "361519",
@@ -3560,7 +3752,19 @@
       "post_date": "2026-02-13",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-26-108"
+      "url": "https://simpler.grants.gov/search?query=PAR-26-108",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of International Training and Research (DITR) NCD Program",
+      "contact_email": "FIC-NCD@nih.gov",
+      "abstract": "This initiative supports rigorous institutional research training programs for low- and middle-income country (LMIC) scientists that enhance collaborative NIH research with U.S. scientists on specific noncommunicable diseases (NCDs), disorders, and health conditions. Each program should provide research training and mentorship with complementary skills development in data management, scientific presentation and publication, responsible conduct of research and others critical to the NCD focus area. Mentored trainee research projects will leverage collaborative NIH-funded studies in LMICs to better understand the etiology and epidemiology of NCDs in low resource settings. The NCD focus of each training program must have potential benefit to LMIC health priorities as well as health needs of U.S. populations, and be relevant to the mission of at least one of the participating NIH Institutes, Centers, or Offices. Applications must specify the special opportunities through the use of unusual talents, resources, populations, or environmental conditions in the proposed LMIC that are not readily available in the U.S., or which augment existing U.S. research resources.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.989",
+          "title": "International Research and Research Training"
+        }
+      ]
     },
     {
       "opportunity_id": "361271",
@@ -4196,7 +4400,19 @@
       "post_date": "2025-09-23",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-26-002"
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-26-002",
+      "award_ceiling": null,
+      "num_awards": "1",
+      "contact_name": "Brian Klein, PhD",
+      "contact_email": "brian.klein@nih.gov",
+      "abstract": "The National Institute of Neurological Disorders and Stroke (NINDS) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to investigate novel therapeutic interventions and testing strategies for neurological disorders including to treat, modify, and prevent epilepsy. This research should include various intervention modalities and testing strategies. Investigators should consider testing strategies for the development and validation of human-focused testing approaches. Investigators with expertise and insights into preclinical therapy testing and model development are encouraged to consider applying for this new NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "360634",
@@ -4760,7 +4976,19 @@
       "post_date": "2025-06-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-008"
+      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-008",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Larissa Avilés-Santa, MD, MPH",
+      "contact_email": "avilessantal@nih.gov",
+      "abstract": "The National Institute on Minority Health and Health Disparities (NIMHD) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the EmbraceHealth Clinical Research Network. The overarching goals of the EmbraceHealth Clinical Research Network are to establish and maintain an efficient and nimble infrastructure to conduct research to address emerging, urgent, or chronic health needs among populations that experience health disparities. Each site or consortium within the Network will conduct research to develop, test, and implement clinical and behavioral interventions and services that address key public health needs and diseases with evidence of health disparities. Interventions will be designed and evaluated using robust scientific methods and must demonstrate feasibility, scalability, and reproducibility. The EmbraceHealth Network will serve the purpose of improving routine healthcare services as well as linking clinical practice and science within lower resourced healthcare settings. Each research site in the EmbraceHealth Clinical Research Network must establish a robust infrastructure to support research by: Recruiting and enrolling clinicians efficiently for health services and clinical research. Harmonizing electronic health record (EHR) data across systems using approved common data elements for analyses within and across Network sites. Developing, testing, and deploying interventions, workflows, and decision support systems. Creating and testing strategies to address health care disparities in primary and/or subspecialty care Facilitating research on emergent health conditions and factors relevant to health disparities, encompassing their timely prevention, screening, diagnosis, and effective treatment and management. Collaborating with other Network sites and the Coordinating Center to transfer deidentified data to a central repository for further research. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. In addition, collaborative investigations combining expertise in multiple scientific and clinical disciplines will be encouraged. Activity Code : This NOFO will utilize the U01 (Research Program Grant Cooperative Agreements) or the UG3/UH3 activity codes.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.307",
+          "title": "Minority Health and Health Disparities Research"
+        }
+      ]
     },
     {
       "opportunity_id": "359866",
