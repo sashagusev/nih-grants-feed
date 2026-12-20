@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:59:54.806477+00:00",
+  "updated_at": "2026-12-20T13:06:16.430607+00:00",
   "count": 232,
   "data": [
     {
@@ -1348,7 +1348,23 @@
       "post_date": "2026-09-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-006"
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-006",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "BRAIN Initiative Devices",
+      "contact_email": "NINDS-Devices@nih.gov",
+      "abstract": "The Brain Research through Advancing Innovative Neurotechnologies® (BRAIN) Initiative along with other NIH Institutes and Centers (ICs) intends to publish a Notice of Funding Opportunity (NOFO) to encourage investigators to pursue first-in-human or early-stage clinical studies for recording and/or stimulating devices to treat central nervous system disorders and better understand the human brain. This NOFO will be a part of a milestone-driven program, involving collaborative activities with the program officer(s)/director(s) assigned to the funded projects and joint responsibility for the successful management of the program post-award. This NOFO will allow participation in the NIH BRAIN Initiative Public Private Partnership Program which aims to facilitate partnerships between clinical investigators and manufacturers of latest-generation stimulating and/or recording devices to conduct clinical research in the CNS. Through the PPP, the BRAIN Initiative is interested in reducing barriers to negotiating such partnerships and ensuring that new clinical studies leverage manufacturers' existing data. Data demonstrating safety and utility of these devices are very costly to obtain and pose a substantial barrier to research progress. Applications may be Non-Significant Risk (NSR), such as non-invasive devices, or Significant Risk (SR) requiring an Investigational Device Exemption (IDE) from the FDA, such as chronic implants. The clinical study is expected to provide data to answer key questions about the function or final design of a device and is expected to provide information about the device function or final design that cannot be practically obtained through additional non-clinical assessments (e.g., bench top or animal studies) due to the novelty of the device or its intended use. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.372",
+          "title": "21st Century Cures Act -\tBrain Research through Advancing Innovative Neurotechnologies"
+        },
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "363841",
@@ -1608,7 +1624,19 @@
       "post_date": "2026-08-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-HD-28-004"
+      "url": "https://simpler.grants.gov/search?query=RFA-HD-28-004",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "NICHD Intellectual and Developmental Disabilities Branch (IDDB)",
+      "contact_email": "NICHD_IDDB_NOFOs@mail.nih.gov",
+      "abstract": "This renewal of the Senator Paul D. Wellstone Muscular Dystrophy Specialized Research Centers (MDSRCs) continues a legislatively-mandated Centers of Excellence program, which aims to expand and intensify research on muscular dystrophy. The Centers advance basic, translational, and clinical muscular dystrophy research through interdisciplinary collaboration and shared resources for the research community. They support innovative, center-based projects that would be less effective as stand-alone grants, and provide strong training environments for emerging scientists. The Centers also engage patient and advocacy communities to raise research awareness, encourage participation, and ensure patient-centered perspectives inform study design and conduct. Grant authorities that allow NICHD to forecast this opportunity are as follows: 42 U.S.C. 281 (Sec. 401); 42 USC 283g (Sec. 404E); 42 U.S.C. 285g (Sec. 448); 42 USC 284h (Sec. 409D)",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.865",
+          "title": "Child Health and Human Development Extramural Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363678",
@@ -1788,7 +1816,19 @@
       "post_date": "2026-08-13",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PA-28-049"
+      "url": "https://simpler.grants.gov/search?query=PA-28-049",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of Biomedical Research Workforce",
+      "contact_email": "NIHTrain@mail.nih.gov",
+      "abstract": "The Established Clinician Investigator Award to Support Mentoring provides support to established clinician investigators for a sustained period of protected time to provide high-quality mentoring to early-career clinician research scientists.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.113",
+          "title": "Environmental Health"
+        }
+      ]
     },
     {
       "opportunity_id": "363488",
@@ -2660,19 +2700,7 @@
       "post_date": "2026-06-26",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-ES-28-001",
-      "award_ceiling": null,
-      "num_awards": "2",
-      "contact_name": "National Institute of Environmental Health Sciences",
-      "contact_email": "NOFO.Information@niehs.nih.gov",
-      "abstract": "The goal of the Supporting Programs to Advance Research Knowledge in Environmental Health Sciences (SPARK-EHS) initiative is to extend the institutional, geographical, and research reach of NIEHS training. This initiative proposes to launch new and innovative environmental health training programs for research-focused predoctoral trainees at institutions that have not had a funded NIEHS T32 during the preceding five years. Training programs must be responsive to the mission of NIEHS, which is to support research on how the environment affects biological systems across the lifespan, and to translate this knowledge to reduce disease and promote human health. NIEHS will provide support for a two-phased award to eligible institutions to develop (UE5) and implement (T32) training programs specifically oriented to the research interests of NIEHS. This is a Forecast for a Limited Competition that will invite application(s) from eligible organization(s) to apply. Please see Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.113",
-          "title": "Environmental Health"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-ES-28-001"
     },
     {
       "opportunity_id": "362948",
@@ -2924,7 +2952,19 @@
       "post_date": "2026-06-03",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-028"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-028",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of Genomics and Society",
+      "contact_email": "NHGRI_DGSoc@nih.gov",
+      "abstract": "The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications related to the ethical, legal, and social implications (ELSI) of genomics. Genomics has the potential to improve human health and well-being. Driven by advances in technology and analysis, genomics is being integrated into large swaths of biomedical research and medical practice and is impacting society more broadly than ever. The wide reach of genomics highlights the need to anticipate and address the ethical, legal, and social implications created by new knowledge, data, and technical advances. The NHGRI and partner Institutes, Centers, and Offices support research to identify, examine, and address the impact of genomics on individuals, institutions, and society. This forecast is not a solicitation for applications. This forecast is being provided to allow potential applicants time to develop collaborations and responsive projects. Applications from a wide array of academic disciplines are encouraged to foster replicable approaches that yield comprehensive and robust findings.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.172",
+          "title": "Human Genome Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362638",
@@ -3032,11 +3072,23 @@
       "title": "Single Source: Institutional Development Award (IDeA) Clinical Research Resource Center (I-CRRC)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIGMS",
       "post_date": "2026-05-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-024"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-024",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIGMS IDeA Clinical Research Resource Center",
+      "contact_email": "NIGMS_ICRRC@mail.nih.gov",
+      "abstract": "The Institutional Development Award (IDeA) program supports biomedical research capacity building in states that have historically received low levels of NIH funding. One such program, the IDeA Clinical & Translational Research (CTR) award, supports clinical and translational (C&T) research capacity building to enable research on diseases and health challenges prevalent in IDeA states. Significantly increasing the number of clinical trials and complex observational studies in IDeA states is a pressing need that requires continued efforts to strengthen clinical research capacity and employ innovative approaches that maximize the use of existing resources. The IDeA Clinical Research Resource Center (I-CRRC) was funded in 2023 to increase the capacity in IDeA states to conduct clinical trials and complex observational studies by: strengthening communication and developing collaborations between health research institutions in IDeA states and clinical trial sponsors; and developing clinical research coordinators with the knowledge and skills to manage clinical trials and complex observational studies. The goals of the continuance of the I-CCRC program are to: Address research design and compliance barriers associated with conducting clinical trials and complex observational studies. Strengthen communication and develop collaborations between health research institutions in IDeA-eligible states and clinical trial sponsors. Train clinical trial and observational study coordinators with the knowledge and skills to manage clinical studies. Provide professional development and research methodology-training services to professional staff and research investigators. Build real world data research infrastructure to engage practice-based research networks/community clinics and multi-site clinical trials to increase participation, efficiency, and impact. This is a Forecast for a Single Source that will invite an application from an eligible organization to apply. Please see Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application will be peer-reviewed, and only a meritorious application will be considered for funding.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.859",
+          "title": "Biomedical Research and Research Training"
+        }
+      ]
     },
     {
       "opportunity_id": "362562",
@@ -3316,7 +3368,27 @@
       "post_date": "2026-03-18",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-26-010"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-26-010",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NCI K9CIN",
+      "contact_email": "K9CIN_Grants@mail.nih.gov",
+      "abstract": "The goal of this RFA is to continue to support canine cancer immunotherapy clinical trials as indicators of safe and effective cancer treatments in humans. Pet dog patients develop cancer spontaneously and the courses of disease and treatment responses are similar to those in humans. Canine clinical trial results are translatable to humans. The assessment of responses to immunotherapy in immune-intact animals with existing cancers, such as pet dog patients, is the only way to preclinically take into account all facets of the immune response to cancer and to therapies. Ethically, pet dogs can benefit from the clinical trials by receiving cutting-edge therapies supported by the NIH, while providing important data informative to human disease. The network supported by this U01 RFA will consist of five U01 awards. One U01 will serve as a multifunctional Network Coordinating Center that will not only facilitate coordination across the Canine Cancer Immunotherapy Network (K9CIN) but will also perform limited research to support the network. Four U01 recipients will conduct canine clinical trials using immunotherapeutic agents alone or in combination with other treatment modalities. Through this reissue Notice of Funding Opportunity, the National Cancer Institute intends to continue to support canine immunotherapeutic development as the field continues to grow, in part because of NIH funding. In the last five years, canine immunotherapeutics such as immune checkpoint inhibitors have become available as have canine analytics, development of which were partially supported by NCI. The goal is to maintain the momentum for further development of canine analytics and therapeutics and the ability to evaluate novel and repurposed drugs, treatment combinations, and treatment dosing and sequencing in pet dogs in a timely fashion. This NOFO consolidates the prior U01 (RFA-CA-21-050) and U24 (RFA-CA-21-051) funding opportunities to streamline the application process for continued support to K9CIN. Applicants have the option of submitting either for the Network Coordinating Center with limited research focus or for conducting canine cancer immunotherapy clinical trials and correlative studies. These important canine cancer-related activities will provide a valuable opportunity for NIH support to benefit humans and dogs, at both ends of the leash.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.393",
+          "title": "Cancer Cause and Prevention Research"
+        },
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        },
+        {
+          "number": "93.395",
+          "title": "Cancer Treatment Research"
+        }
+      ]
     },
     {
       "opportunity_id": "361534",
@@ -3572,19 +3644,7 @@
       "post_date": "2026-02-23",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-27-003",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIA Scientific Contact",
-      "contact_email": "NIA-NOFO-Scientific@nih.gov",
-      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to invite applications to create a national consortium of researchers, clinicians, and electronic health record (EHR) vendors. The consortium will conduct research to evaluate clinical effectiveness impacts of different care approaches on whole-person outcomes and quality metrics. This NOFO is intended to support collaborative research efforts for scaling EHR interventions. The consortium will identify proven primary care interventions for older adults with complex medical issues including multiple chronic conditions—ranging from preventive services and chronic care coordination to deprescribing and goal-setting—then integrate these into interoperable, AI- and machine learning-enhanced platforms to support both individual patient care and population health management. Applicants and their partners will build and deploy user-centered dashboards, validate their effectiveness in real-world settings, and address implementation barriers (people, processes, technology). Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO intends to utilize the U24 activity code. Investigators with expertise and insights into this area of aging research are encouraged to begin to consider applying for this new NOFO.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-27-003"
     },
     {
       "opportunity_id": "361334",
