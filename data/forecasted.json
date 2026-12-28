@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:17:32.983379+00:00",
+  "updated_at": "2026-12-28T17:33:18.607539+00:00",
   "count": 230,
   "data": [
     {
@@ -796,7 +796,19 @@
       "post_date": "2026-09-23",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-009"
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-009",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "ALS Program",
+      "contact_email": "NINDSALSMailbox@mail.nih.gov",
+      "abstract": "The National Institute of Neurological Disorders and Stroke (NINDS) is interested in supporting the conduct of scientific research utilizing data from intermediate-size patient population expanded access protocols for ALS (\"intermediate expanded access protocol for ALS\", see Expanded Access Categories for Drugs (Including Biologics) ). Eligible intermediate expanded access protocols for ALS should: 1) provide access to an investigational drug or biological product for people with ALS, and 2) generate data to support research on the prevention, diagnosis, mitigation, treatment, or cure of ALS. The scientific research goal(s) informed by these data could include the investigational drug's or biological product's effect on biomarkers related to the pathophysiology of ALS or target engagement, the collection of safety or outcome information, such as survival or other significant medical events (e.g., hospitalization or need for ventilatory support), or patient experience data that are not specifically tied to assessing efficacy. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop responsive projects.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "363915",
@@ -1416,7 +1428,19 @@
       "post_date": "2026-09-03",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-004"
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-004",
+      "award_ceiling": null,
+      "num_awards": "10",
+      "contact_name": "NIH Director's Early Independence Award Program",
+      "contact_email": "EarlyIndependence@od.nih.gov",
+      "abstract": "The NIH Director's Early Independence Award supports outstanding early-career investigators who are ready to pursue independent research soon after completing their doctoral degree or post-graduate clinical training, without following the traditional postdoctoral path. The award is designed to accelerate the transition to an independent research career. Applications are welcome across all fields relevant to the NIH mission. The Early Independence Award is part of the NIH Common Fund's High-Risk, High-Reward Research Program .",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "363801",
@@ -1524,11 +1548,23 @@
       "title": "Small Instruments and Modern Equipment for Shared-use Biomedical Research Facilities and Resources (S15 Clinical Trial Not Allowed)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "ORIP",
       "post_date": "2026-08-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-060"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-060",
+      "award_ceiling": null,
+      "num_awards": "16",
+      "contact_name": "Office of Research Infrastructure Programs (ORIP)",
+      "contact_email": "oripequipment@mail.nih.gov",
+      "abstract": "This Notice of Funding Opportunity (NOFO) invites eligible shared biomedical research facilities to buy new small instruments or scientific equipment. These facilities may include core facilities, biorepositories, model resource facilities, and other research spaces or resources that are shared by multiple researchers. The goal is to help these facilities improve, update, and operate more efficiently. Organizations are especially encouraged to request funding for small instruments that use new or emerging technologies or that produce physical, chemical, or biomaterial outputs other than conventional digital data. This funding cannot be used to buy highly specialized research instruments or building-level infrastructure equipment that only indirectly supports research.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.351",
+          "title": "Research Infrastructure Programs"
+        }
+      ]
     },
     {
       "opportunity_id": "363680",
@@ -1828,19 +1864,7 @@
       "post_date": "2026-08-05",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-006",
-      "award_ceiling": null,
-      "num_awards": "10",
-      "contact_name": "Common Fund RNomics Program",
-      "contact_email": "cfrnomics@od.nih.gov",
-      "abstract": "The NIH Common Fund, in partnership with other NIH Institutes and Centers, plans to issue Notices of Funding Opportunity (NOFOs) for the RNomics program, which seeks to develop tools for studying the full set of RNA molecules (the RNome) in cells and tissues. The program will support technologies and resources that enable integrated analysis of RNA sequences, modifications, structures, locations, interactions, and functions to advance understanding of health and disease. RNomics includes four initiatives: technology enhancement centers, transformative technologies, molecular standards, and a coordinating center. Applications are not being solicited at this time. This notice is being provided to give potential applicants time to develop meaningful collaborations and strong projects. This NOFO will support the transformative technologies initiative. These phased projects will develop new experimental and computational RNA technologies that address major limitations of current methods. Projects will focus on early-stage, high-risk ideas not yet demonstrated at scale or in biologically relevant systems. Priority areas include tools to sequence RNA, detect modifications, study RNA function, and analyze RNA across molecules, cells, and tissues. Projects that successfully complete Phase 1 milestones will be evaluated for transition to Phase 2. Phase 2 projects are expected to deliver validated tools for community use.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.310",
-          "title": "Trans-NIH Research Support"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-RM-28-006"
     },
     {
       "opportunity_id": "363475",
@@ -2032,7 +2056,35 @@
       "post_date": "2026-07-28",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-003"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-003",
+      "award_ceiling": null,
+      "num_awards": "5",
+      "contact_name": "ITCR Mailbox",
+      "contact_email": "nciitcr@mail.nih.gov",
+      "abstract": "NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement and sustainment of informatics tools, software, and research resources that enable the acquisition, management, analysis, visualization, and interpretation of data across the cancer research continuum, including cancer biology, diagnosis and treatment, early detection, risk assessment and prevention, cancer control, and epidemiology. As a component of the NCI's Informatics Technology for Cancer Research (ITCR) Program, this intended NOFO supports technologies that have progressed beyond initial prototyping and pilot development, demonstrate the potential for broad and significant impact in cancer research, and provide compelling reasons for further enhancement, optimization, dissemination, or sustainment.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.393",
+          "title": "Cancer Cause and Prevention Research"
+        },
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        },
+        {
+          "number": "93.395",
+          "title": "Cancer Treatment Research"
+        },
+        {
+          "number": "93.396",
+          "title": "Cancer Biology Research"
+        },
+        {
+          "number": "93.399",
+          "title": "Cancer Control"
+        }
+      ]
     },
     {
       "opportunity_id": "363349",
@@ -2068,7 +2120,19 @@
       "post_date": "2026-07-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-002"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-002",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of Clinical Innovation, NCATS",
+      "contact_email": "CTSANOFOQuestions@mail.nih.gov&#8239;",
+      "abstract": "The purpose of the Congressionally mandated Clinical and Translational Science Award (CTSA) Program is to accelerate the translation of scientific discoveries into treatments, diagnostics, and health interventions that improve patient and public health by funding and coordinating a national network of academic medical centers that provide the infrastructure, expertise, training, and collaboration needed to move discoveries from the laboratory into clinical practice and community health. The purpose of the reissuance of the CTSA Notice of Funding Opportunity (NOFO) is to support a CTSA Hub that provides an integrated research and training environment for clinical and translational science and catalyzes the development, demonstration, and dissemination of methods and technologies that dramatically improve efficiency and quality across the translational research spectrum. Awards are made under the authorization of Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200. This is a Forecast that will invite application(s) from eligible organization(s) to apply. Please see Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.350",
+          "title": "National Center for Advancing Translational Sciences"
+        }
+      ]
     },
     {
       "opportunity_id": "363248",
@@ -2272,7 +2336,19 @@
       "post_date": "2026-07-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-002"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-002",
+      "award_ceiling": null,
+      "num_awards": "14",
+      "contact_name": "IMAT Program Contact",
+      "contact_email": "NCI-IMAT@nih.gov",
+      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) solicits grant applications proposing exploratory research projects focused on further development and validation of emerging technologies for cancer research or clinical care. This NOFO solicits R33 applications where major feasibility gaps for the technology or methodology have been overcome, as demonstrated with supportive preliminary data, but still requires further development, enhancements, optimizations, and rigorous technical validation to encourage adoption by the research community. Well-suited applications must offer the potential to accelerate and/or enhance research in the areas of cancer biology, early detection and screening, clinical diagnosis, treatment, cancer control, and/or epidemiology. Projects that are in-scope include technologies with new or significantly improved technical capabilities to measure, analyze, model, or interrogate cancer-related systems. These may include, but are not limited to, advanced molecular and cellular analysis platforms, multi-omic and spatial profiling methods, imaging and sensing technologies, immuno-engineering approaches, and innovations in biospecimen processing, modeling, and quality assessment. Technologies proposed for development may have potential for widespread applicability but must be focused in this proposal on cancer applications. Projects proposing application of existing technologies where the novelty resides in the clinical target or biological question being pursued are not appropriate for this solicitation. This funding opportunity is part of a broader NCI-sponsored Innovative Molecular Analysis Technologies (IMAT) Program.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363169",
@@ -2284,7 +2360,19 @@
       "post_date": "2026-07-14",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-001"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-001",
+      "award_ceiling": null,
+      "num_awards": "23",
+      "contact_name": "IMAT Program Contact",
+      "contact_email": "NCI-IMAT@nih.gov",
+      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) solicits grant applications proposing to develop innovative technologies for cancer research or clinical care. The emphasis of this NOFO is on early-stage projects proposing proof-of-concept/pilot studies to test the technical feasibility of the proposed method, tool, assay, platform, or instrument. Well-suited applications must offer a high degree of technical innovation and the potential to accelerate and/or enhance research in the areas of cancer biology, early detection and screening, clinical diagnosis, treatment, cancer control, and/or epidemiology. Projects that are in-scope include technologies with new or significantly improved technical capabilities to measure, analyze, model, or interrogate cancer-related systems. These may include, but are not limited to, advanced molecular and cellular analysis platforms, multi-omic and spatial profiling methods, imaging and sensing technologies, immuno-engineering approaches, and innovations in biospecimen processing, modeling, and quality assessment. Technologies proposed for development may have potential for widespread applicability but must be focused in this proposal on cancer applications. This funding opportunity is part of a broader NCI-sponsored Innovative Molecular Analysis Technologies (IMAT) Program.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.394",
+          "title": "Cancer Detection and Diagnosis Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363126",
@@ -2460,11 +2548,39 @@
       "title": "Multi-Site Investigator-Initiated Clinical Trials (Collaborative UG3/UH3 Clinical Trial Required)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NHLBI",
       "post_date": "2026-07-01",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-125"
+      "url": "https://simpler.grants.gov/search?query=PAR-27-125",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "contact_email": "NHLBIDCVSClinical@mail.nih.gov",
+      "abstract": "The NIH intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to develop and implement investigator-initiated multi-site clinical trials, including efficacy, effectiveness, pragmatic, and/or implementation research clinical trials. Applications that propose a large and/or complex clinical trial conducted at either a single site or at multiple locations but without physical clinical sites (e.g., decentralized or virtual trials) may also be eligible. Proposed trials must be relevant to the research mission of the participating ICs and meet the NIH definition of a clinical trial (see NOT-OD-15-015 and NOT-OD-26-032). The objective of the application is to present 1) the scientific rationale as well as a comprehensive scientific and operational plan for the trial, and 2) a comprehensive plan to provide overall project coordination, administration, data management, and biostatistical support for the clinical trial. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize a bi-phasic (UG3/UH3), milestone-driven mechanism consisting of a start-up phase up to 2 years (UG3) and a full enrollment and clinical trial implementation phase up to 5 years (UH3), for a total award duration of up to 7 years. A UG3 project that meets its milestones will be administratively considered for transition to the UH3 award. Investigators with expertise and insights into this area are encouraged to begin to consider applying for this NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.233",
+          "title": "National Center on Sleep Disorders Research"
+        },
+        {
+          "number": "93.837",
+          "title": "Cardiovascular Diseases Research"
+        },
+        {
+          "number": "93.838",
+          "title": "Lung Diseases Research"
+        },
+        {
+          "number": "93.839",
+          "title": "Blood Diseases and Resources Research"
+        },
+        {
+          "number": "93.840",
+          "title": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "363037",
@@ -3104,7 +3220,19 @@
       "post_date": "2026-05-12",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-27-103"
+      "url": "https://simpler.grants.gov/search?query=PAR-27-103",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Office of Data Science Strategy (ODSS)",
+      "contact_email": "drkb-foa@nih.gov",
+      "abstract": "The Office of Data Science Strategy (ODSS) along with other participating institutes and Centers intends to renew the Notice of Funding Opportunity (NOFO) PAR-23-237. This funding opportunity is intended to provide continuation to support established biomedical data repositories and knowledge bases as distinct and separate resources that have demonstrated impact and have potential for continued benefit to the community served. Applications funded under this NOFO for established data resources must already exist, address the needs of the targeted biomedical research community, document scientific impact they have had thus far, and have potential for continued benefit to the community served. No applications are being solicited at this time. Given the expiration of PAR-23-237, this notice will allow for potential applicants the opportunity to continue developing high-impact applications to renew funding support for existing high-performing data repositories and knowledge bases.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.310",
+          "title": "Trans-NIH Research Support"
+        }
+      ]
     },
     {
       "opportunity_id": "362315",
@@ -3896,23 +4024,11 @@
       "title": "Research Project Cooperative Agreements in Aging and/or Alzheimer's disease (AD) and Alzheimer's disease-related dementias (ADRD) Research",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "NIA",
+      "institute": "",
       "post_date": "2026-01-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-26-094",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIA Scientific Contact",
-      "contact_email": "NIA-NOFO-Scientific@nih.gov",
-      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to solicit new, renewal, and competing revision applications, and their resubmissions, for research project cooperative agreements. The proposed research must be relevant to the mission of NIA. Areas of research that fall within NIA’s mission include: genetic, biological, neuroscientific, preclinical, clinical, behavioral, social, psychological, and economic research on aging and the health and well-being of older people. This includes research to understand the nature of aging and the aging process, research on diseases and conditions associated with aging, and other special problems and needs associated with growing older, in order to extend the healthy, active years of life. NIA places major emphasis on, and has substantial resources for, research on Alzheimer's disease (AD) and Alzheimer's disease-related dementias (ADRD). ADRDs include Frontotemporal dementia, vascular contributions to cognitive impairment and dementia, Lewy body dementias, and multiple etiology dementias based on similarities in clinical symptoms and brain pathologies between these and pathologic AD and/or clinical AD. The NOFO intends to utilize the U01 activity code. The U01 activity code requires substantial programmatic involvement in order to execute the research. This includes, but is not limited to, the following: establishing milestone plans, access to various NIH resources, collaborative activities of a consortium, the development of working groups and/or coordinating committees, and the formation of an External Scientific Panel. Applications are not being solicited at this time. This notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Prospective applicants are strongly encouraged to contact NIA program staff prior to submitting an application to discuss the responsiveness of their proposed research to the NOFO and its relevance to NIA’s programmatic priorities.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PAR-26-094"
     },
     {
       "opportunity_id": "361170",
@@ -3920,23 +4036,11 @@
       "title": "Specialized Center Cooperative Agreements in Aging and/or Alzheimer's Disease (AD) and AD-Related Dementias (ADRD) Research",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "NIA",
+      "institute": "",
       "post_date": "2026-01-20",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-25-461",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIA Scientific Contact",
-      "contact_email": "NIA-NOFO-Scientific@nih.gov",
-      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to solicit new, renewal, and competing revision applications, and their resubmissions, for U54 Specialized Center cooperative agreements that support large-scale, complex research projects with multiple highly integrated components focused on a common research question relevant to aging and/or Alzheimer's Disease (AD) and AD-related dementias (ADRD) research. It is anticipated that such projects will likely involve an integrated multidisciplinary team of investigators within a single institution or a consortium of institutions. If submitting renewal or revision applications the research objectives and scope of applications submitted through this NOFO must adhere to the requirements outlined in the parent NOFO under which the original application was funded. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Prospective applicants are strongly encouraged to contact NIA program staff prior to applying to discuss the responsiveness of their proposed research to this NOFO and its relevance to NIA’s programmatic priorities. Applicants should be aware that NIA anticipates funding only a limited number of meritorious applications under this announcement. Given this high level of competition, consultation with program staff will help applicants determine whether their proposed project is a good fit for the goals and priorities of this NOFO.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PAR-25-461"
     },
     {
       "opportunity_id": "360926",
@@ -4404,19 +4508,7 @@
       "post_date": "2025-09-15",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-EB-26-003",
-      "award_ceiling": null,
-      "num_awards": "4",
-      "contact_name": "David Gutekunst, PhD",
-      "contact_email": "dave.gutekunst@nih.gov",
-      "abstract": "The National Institute of Biomedical Imaging and Bioengineering intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to enhance bioengineering and imaging research capacity, technology innovation, education and research training, and opportunities for scientific growth at Historically Black College and Universities (HBCUs). The planned NOFO aligns with the HBCU PARTNERS Act (Public Law 116-270) and Executive Order 14283, which seek to strengthen capacity and competitiveness of HBCUs; align HBCUs with educational and economic competitiveness priorities of the United States; encourage HBCU participation and competitiveness for Federal research and development funding through grants, contracts, and cooperative agreements; and foster public-private partnerships to promote centers of academic research and program excellence at HBCUs. Applications are not being solicited at this time. This Notice is being provided to allow potential applicants time to develop meaningful collaborations and responsive projects. This NOFO will utilize the UG3/UH3 activity code. HBCUs, defined as institutions listed in 34 C.F.R. § 608.2 , will be eligible to apply. Investigators with expertise in bioengineering, biomedical imaging, and technology development are encouraged to consider applying for this NOFO. Collaborative investigations combining expertise in bioengineering, imaging, and technology development with disease- or discipline-specific expertise in other areas of biomedical investigation will also be encouraged.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.286",
-          "title": "Discovery and Applied Research for Technological Innovations to Improve Human Health"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-EB-26-003"
     },
     {
       "opportunity_id": "360576",
@@ -4764,19 +4856,7 @@
       "post_date": "2025-07-01",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=NOT-CA-25-105",
-      "award_ceiling": null,
-      "num_awards": "15",
-      "contact_name": "Mark Damico, Ph.D.",
-      "contact_email": "damicomw@nih.gov",
-      "abstract": "The National Cancer Institute (NCI) intends to publish a Notice of Funding Opportunity (NOFO), the Paul Calabresi Career Development Award for Clinical Oncology (K12). The NOFO will invite applications for institutional research career development programs to support the training of clinical scientists in cancer research. The purpose of the Paul Calabresi Career Development Award for Clinical Oncology, is to increase the number of clinician-scientists trained in clinical and translational cancer research, promote their career development, and prepare them to be effective scientific partners with basic research scientists. NCI Calabresi K12 programs are required to have at least two oncology specialties represented among the included faculty and the pool of K12 appointees (Scholars). The programs are expected to leverage the institution’s unique strengths in these oncology specialties and to incorporate the latest research and technology advancements in designing cutting-edge career development curricula. And the programs must establish individualized career development plans to accommodate Scholars with different levels of prior research training/experience and assign two mentors, a clinician conducting patient-oriented research and a basic science cancer researcher, to each Scholar. The award budgets may include salary support for the PD(s)/PI(s) and Scholars, research and development support, and administrative support costs. The application must clearly indicate the number of Scholar appointments proposed for each year. Candidates must have a full-time appointment at the applicant institution or a partnering institution. Scholar support is provided for a minimum of two years and a maximum of three years of consecutive funding for each scholar, consisting of 12-month appointments, provided their progress towards an independent academic career is on track and satisfactory. The program will allow the appointment of Scholars proposing to serve as the lead investigator of an independent clinical trial; or proposing a separate ancillary study to an existing trial; or proposing to gain research experience in a clinical trial led by another investigator as part of their research and career development.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.398",
-          "title": "Cancer Research Manpower"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=NOT-CA-25-105"
     },
     {
       "opportunity_id": "359864",
@@ -4788,7 +4868,19 @@
       "post_date": "2025-06-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-009"
+      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-009",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Larissa Avilés-Santa, MD, MPH",
+      "contact_email": "avilessantal@nih.gov",
+      "abstract": "The National Institute on Minority Health and Health Disparities (NIMHD) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the Coordinating Center for the EmbraceHealth Clinical Research Network. The overarching goals of the EmbraceHealth Network are to establish and maintain an efficient and nimble infrastructure to conduct research to address emerging, urgent, or chronic health needs among populations that experience health disparities. Each site within the Network will conduct research to develop, test, and implement clinical and behavioral interventions and services that address key public health needs and diseases with evidence of health disparities. Interventions will be designed and evaluated using robust scientific methods and must demonstrate feasibility, scalability, and reproducibility. The EmbraceHealth Network will serve the purpose of improving routine healthcare services as well as linking clinical practice and science within lower resourced healthcare settings. The Coordinating Center will support the Clinical Research Network sites by: Coordinating research activities, including the Steering Committee and workgroups. Identifying network personnel and clinicians for study teams. Developing operational manuals and standardized protocols for multi-site studies, including consent and IRB processes. Assisting CRN sites in implementing projects with technical and quality control support. Maintaining a data management system for study data, including guidance from NIMHD. Standardizing protocols for common data elements, including biospecimen and electronic health record (EHR) data collection. Providing biostatistical support for study design, implementation, and analyses. Advising on infrastructure development, including electronic data harmonization and data science expertise. Coordinating data-sharing plans among CRN sites. Ensuring secure storage and access to study-related materials. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. In addition, collaborative investigations combining expertise in multiple scientific and clinical disciplines will be encouraged. Activity Code : This NOFO will utilize the U24 (Research Program Grant Cooperative Agreements) activity code.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.307",
+          "title": "Minority Health and Health Disparities Research"
+        }
+      ]
     },
     {
       "opportunity_id": "359865",
@@ -4848,7 +4940,19 @@
       "post_date": "2025-06-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-TR-27-003"
+      "url": "https://simpler.grants.gov/search?query=FOR-TR-27-003",
+      "award_ceiling": null,
+      "num_awards": "5",
+      "contact_name": "Passley Hargrove-Grimes, Ph.D.",
+      "contact_email": "passley.hargrove@nih.gov",
+      "abstract": "The National Center for Advancing Translational Science (NCATS) seeks to advance its mission by establishing a new initiative called Selective Precision Targeting (SPoT) to determine a mechanism for precise and on-target therapeutic drug delivery to specific hard-to-reach locations within the human body using microphysiological systems (MPS). Targeted drug-delivery systems, including engineered nanoparticles, extracellular vesicles or focused ultrasound, are methods for delivering medications to a specific area of the body (organ, tissue, or cell) to increase the concentration of the drug in that area. Hard-to-reach locations in the body include the blood–brain barrier, central nervous system, placenta, retina, or a tumor. More specifically, the initiative goals are to: Optimize specific targeting of nanoparticle therapeutics to the target organ/cell of interest Assess biodistribution and off-target effects using a multi-organ microphysiological system Provide evidence of functional cargo activity Determine optimal route of administration Grant authorities that allow the National Center for Advancing Translational Science (NCATS) to forecast this opportunity are as follows: 42 U.S. Code § 287a - Cures Acceleration Network.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.350",
+          "title": "National Center for Advancing Translational Sciences"
+        }
+      ]
     },
     {
       "opportunity_id": "359851",
