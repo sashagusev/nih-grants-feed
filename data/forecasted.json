@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:40:42.374462+00:00",
+  "updated_at": "2026-12-30T15:01:47.780107+00:00",
   "count": 230,
   "data": [
     {
@@ -600,11 +600,23 @@
       "title": "Early to Definitive Clinical Trials (R61/R33 Clinical Trial Required)",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIA",
       "post_date": "2026-09-29",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-074"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-074",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIA Scientific Program Contact",
+      "contact_email": "NIA-NOFO-Scientific@nih.gov",
+      "abstract": "The National Institutes of Health (NIH) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications that propose early to definitive clinical trials. Trials testing drugs, devices, biologics, procedures, behavioral, social, economic, health services, or other biomedical or non-pharmacological interventions are of interest to this initiative. The trials should align with the research mission of the participating Institutes, Centers, and Offices (ICOs) of the NIH. The NOFO will utilize the R61/R33 activity code, a bi-phasic, milestone-driven award. The R61 phase provides support for planning activities, and the R33 phase provides support for a clinical trial, with a maximum project period of 7 years. Applications are not being solicited at this time. This notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and relevant projects. Investigators with expertise in clinical trial planning, design, implementation, intervention development, and/or stakeholder engagement are encouraged to consider applying for the NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363942",
@@ -712,7 +724,19 @@
       "post_date": "2026-09-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-017"
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-017",
+      "award_ceiling": null,
+      "num_awards": "10",
+      "contact_name": "Division of Microbiology and Infectious Diseases (DMID) Diagnostics Partnerships",
+      "contact_email": "DMIDDiagnosticsPartnerships@mail.nih.gov",
+      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission by supporting partnerships between academic (or small business) investigators and one or more industrial partner(s) for translational development of a diagnostic test that has demonstrated proof-of-concept. Novel diagnostics are needed to implement treatment strategies, evaluate vaccines and identify infectious disease outbreaks, but too often, early diagnostic breakthroughs are not being translated into successful commercial products. Investigators often develop promising diagnostics but then face barriers when navigating the process towards commercialization. The goal is to align investigators with experienced industry partners early in the development process, to enable early de-risking and ensure that the end-product will be fit for purpose. A science advisory board together with NIAID oversight will help maintain the focus of projects. Annual meetings and workshops will foster collaborations and knowledge exchange with biotech/industry developers, and other investigators in the early diagnostic space. This partnership concept aligns with NIH’s mission to support the translation of the most promising diagnostic technologies to better treat and prevent infectious diseases. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363943",
@@ -748,7 +772,19 @@
       "post_date": "2026-09-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-015"
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-015",
+      "award_ceiling": null,
+      "num_awards": "10",
+      "contact_name": "Division of AIDS Epidemiology Branch, Basic Sciences Program",
+      "contact_email": "EB@niaid.nih.gov",
+      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the LeverAging StraTegies to Maximize ImpLementation and Effectiveness for HIV (LAST MILE) program. This program will encourage collaborations to perform effectiveness trials that incorporate implementation in real-world settings. Examples include combined efficacy-effectiveness trials, pragmatic trials, and hybrid effectiveness-implementation studies. The intent is to bridge findings from traditional clinical trials to real-world implementation. The work will focus on populations across various points of care for prevention or treatment of HIV and its associated coinfections and comorbidities occurring in any age group. The goal of this program is to advance cross-cutting areas of HIV research, including clinical, behavioral and social sciences, epidemiology, and implementation science. This program aligns with the NIH mission to implement advances in HIV/AIDS research. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.855",
+          "title": "Allergy and Infectious Diseases Research"
+        }
+      ]
     },
     {
       "opportunity_id": "363926",
@@ -1708,19 +1744,7 @@
       "post_date": "2026-08-13",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PA-28-048",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "Division of Biomedical Research Workforce",
-      "contact_email": "NIHTrain@mail.nih.gov",
-      "abstract": "The biphasic award will provide up to 5 years of support in two phases. The initial, mentored career development phase will provide 1-2 years of support for needed career development to facilitate a timely transition of promising postdoctoral researchers from their mentored postdoctoral research positions to independent, tenure-track or equivalent research-intensive faculty positions. The second phase will provide up to 3 years of independent research support, contingent on satisfactory progress during the first phase and an approved, independent, tenure-track (or equivalent) faculty position.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.113",
-          "title": "Environmental Health"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PA-28-048"
     },
     {
       "opportunity_id": "363571",
@@ -2928,7 +2952,19 @@
       "post_date": "2026-06-03",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-028"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-028",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Division of Genomics and Society",
+      "contact_email": "NHGRI_DGSoc@nih.gov",
+      "abstract": "The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications related to the ethical, legal, and social implications (ELSI) of genomics. Genomics has the potential to improve human health and well-being. Driven by advances in technology and analysis, genomics is being integrated into large swaths of biomedical research and medical practice and is impacting society more broadly than ever. The wide reach of genomics highlights the need to anticipate and address the ethical, legal, and social implications created by new knowledge, data, and technical advances. The NHGRI and partner Institutes, Centers, and Offices support research to identify, examine, and address the impact of genomics on individuals, institutions, and society. This forecast is not a solicitation for applications. This forecast is being provided to allow potential applicants time to develop collaborations and responsive projects. Applications from a wide array of academic disciplines are encouraged to foster replicable approaches that yield comprehensive and robust findings.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.172",
+          "title": "Human Genome Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362638",
@@ -2964,7 +3000,19 @@
       "post_date": "2026-06-02",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-HG-28-003"
+      "url": "https://simpler.grants.gov/search?query=RFA-HG-28-003",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NHGRI Research Funding",
+      "contact_email": "nhgri-research-funding@mail.nih.gov",
+      "abstract": "The National Human Genome Research Institute (NHGRI) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to establish an ancient DNA for Modern Genomics (aDMG) program. The goal of aDMG is to establish an ethical resource of ancient and historical human DNA (aDNA) data to advance studies about contemporary human traits and biology. This NOFO aims to solicit applications that will leverage existing and newly generated aDNA data from this consortium to advance the biological and epidemiological understanding of modern human diseases and health-related traits by integrating aDNA with modern human and other species’ data. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the U01 activity code. Investigators with expertise and insights into this area of ancient DNA and population genomics are encouraged to begin to consider applying for this new NOFO. In addition, collaborative investigations combining expertise in DNA sequencing methods and technology, computational genomics and data science, human evolution, and ancient human populations will be encouraged and these investigators should also begin considering applying for this application.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.172",
+          "title": "Human Genome Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362647",
@@ -3124,7 +3172,19 @@
       "post_date": "2026-05-12",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-DC-28-007"
+      "url": "https://simpler.grants.gov/search?query=RFA-DC-28-007",
+      "award_ceiling": null,
+      "num_awards": "2",
+      "contact_name": "TALK@nih.gov",
+      "contact_email": "TALK@nih.gov",
+      "abstract": "The National Institutes of Health (NIH) Tackling Acquisition of Language in Kids (TALK) initiative intends to publish a Notice of Funding Opportunity (NOFO) to solicit research grant applications to improve the earliest steps in clinical practice for late talking children. The overarching purpose of this funding opportunity is to inform, develop, and evaluate evidence-based practices and implementation strategies to (1) effectively and efficiently identify early signs of late talking and (2) successfully guide parents, caregivers, and professionals in supporting the needs of late talking children at the first point of concern. For this NOFO late talking is defined as a child, usually over the age of 18 months, not meeting expressive language milestones, for any reason. Populations of interest include, but are not limited to, children at higher risk for late talking due to premature birth, exposure to maltreatment or trauma, neurological conditions, motor and sensory disorders, emotional and behavioral disorders, and intellectual and developmental disorders. Children who present as late talkers for no other known reason and with no other symptoms also are of interest for this NOFO. For this NOFO, the early steps for services for children age birth to three years that are of interest include screening and developmental surveillance of late talking, referral and follow through for specialized services, and in-depth evaluation and diagnosis of language and other contributing delays/disorders. These services typically occur in primary care, specialty care, educational settings, and early childhood community settings. The research will need to be conducted in a relevant setting. Research focusing on children as well as their parents, caregivers, and supporting community professionals is of interest, including how to support successfully navigating from initial concern to effective care. Community partnerships and community engaged research approaches will be a key requirement for this opportunity. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. Investigators with expertise and insights into early language learning, late talking, early childhood education, early intervention, and primary care are encouraged to begin to consider applying for this new NOFO. In addition, collaborative investigations combining expertise in clinical practice research, dissemination and implementation science, or community engaged research will be encouraged and these investigators should also begin considering applying for this application.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.173",
+          "title": "Research Related to Deafness and Communication Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "362353",
@@ -3460,23 +3520,7 @@
       "post_date": "2026-03-11",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-26-129",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "STRIPE-Program NCI",
-      "contact_email": "Email: STRIPE-ProgramContact@mail.nih.gov",
-      "abstract": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) intends to support research projects that employ state-of-the-art cancer biology approaches and preclinical model systems to investigate the biological effects of radiation emitted by radionuclides used in radiopharmaceutical therapy (RPT). The focus of this initiative is to advance mechanistic understanding of how different forms of radionuclide-emitted radiation affect normal tissues, tumor cells, and the tumor microenvironment, and how these effects can be leveraged to improve therapeutic outcomes. This NOFO will support the Systematic Testing of Radionuclides in Preclinical Experiments (STRIPE) program. The overarching goal of STRIPE is to stimulate multidisciplinary research that integrates cancer biology, radiation biology, radiochemistry, imaging, dosimetry, and preclinical modeling. Funded projects are expected to generate fundamental biological insights that can serve as the foundation for the development of new targeting strategies, optimized treatment regimens, and innovative combination approaches for RPT, ultimately leading to more effective and precise anticancer therapies. This NOFO consolidates prior exploratory/developmental and research project funding mechanisms to streamline the application process and sustain momentum in this critical research area. The applicants have the option of submitting either for exploratory/developmental research projects with a project period of up to 2 years or for research projects with a project period of 4 to 5 years. Collectively, the STRIPE program is intended to broaden the scientific base of RPT research, lower barriers to entry for cancer biology investigators, and accelerate the generation of reproducible, mechanistically informed data that will enable more effective and personalized use of radiopharmaceutical therapies in cancer care.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.394",
-          "title": "Cancer Detection and Diagnosis Research"
-        },
-        {
-          "number": "93.395",
-          "title": "Cancer Treatment Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PAR-26-129"
     },
     {
       "opportunity_id": "361449",
@@ -3916,11 +3960,23 @@
       "title": "Resource-Related Research Projects Cooperative Agreements in Aging and/or Alzheimer's Disease (AD) and Alzheimer's Disease-Related Dementias (ADRD) Research",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "",
+      "institute": "NIA",
       "post_date": "2026-01-22",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-25-462"
+      "url": "https://simpler.grants.gov/search?query=PAR-25-462",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIA Scientific Contact",
+      "contact_email": "NIA-NOFO-Scientific@nih.gov",
+      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to invite new, renewal, and revision applications, and their resubmissions, for U24 Research Resource/Infrastructure cooperative agreements that support large-scale, complex research programs focused on aging and/or Alzheimer's disease (AD) and Alzheimer's disease-related dementias (ADRD) research. It is anticipated that such programs will likely involve a team of investigators from a single institution, or a consortium of institutions, and align with the mission and research priorities of NIA. If submitting renewal or revision applications, the research objectives and scope of applications submitted through this NOFO must adhere to the requirements outlined in the parent NOFO under which the original application was funded. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO intends to utilize the U24 activity code. Applicants should be aware that NIA anticipates funding only a limited number of meritorious applications under this announcement. Consultation with IC staff is strongly encouraged prior to the submission of an application to discuss the responsiveness of their proposed research to this NOFO and its relevance to NIA’s programmatic priorities.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "361186",
