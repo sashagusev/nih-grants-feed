@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:06:52.167884+00:00",
+  "updated_at": "2027-01-01T15:39:59.259285+00:00",
   "count": 230,
   "data": [
     {
@@ -60,7 +60,19 @@
       "post_date": "2026-12-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-007"
+      "url": "https://simpler.grants.gov/search?query=RFA-CA-28-007",
+      "award_ceiling": null,
+      "num_awards": "4",
+      "contact_name": "CAP-IT Director",
+      "contact_email": "CAP-IT@nih.gov",
+      "abstract": "NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement of precision cancer prevention and interception by sustaining an agile and effective research network focused on discovering molecularly or immunologically targeted agents designed to prevent or intercept the oncogenic process in higher-risk populations. As components of the NCI's Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT), this intended NOFO supports the establishment of up to four CAP-IT Specialized Centers. To achieve the CAP-IT Program's overarching goal, the CAP-IT Specialized Centers will employ multidisciplinary research strategies to discover innovative cancer preventive or interceptive agents that are tailored for different high-risk cohorts and evaluate the safety, efficacy, and on-target effects towards further preclinical development.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.CA2",
+          "title": "National Cancer Institute Research - Research Centers"
+        }
+      ]
     },
     {
       "opportunity_id": "364369",
@@ -1192,7 +1204,19 @@
       "post_date": "2026-09-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-007"
+      "url": "https://simpler.grants.gov/search?query=RFA-NS-28-007",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "National Institute of Neurological Disorders & Stroke (NINDS)",
+      "contact_email": "NEXT1@ninds.nih.gov",
+      "abstract": "The National Institute of Neurological Disorders and Stroke (NINDS), at the National Institutes of Health (NIH) seek to continue support for the Infrastructure for the Network for Excellence in Neuroscience Clinical Trials (NeuroNEXT). NeuroNEXT conducts clinical trials and biomarker validation studies for neurological disorders in adult and pediatric populations. By offering infrastructure, expertise, and collaborative opportunities, NeuroNEXT accelerates innovation and impact, advancing the development of safe, effective neurotherapeutics for patients through high-quality evidence pathways. The program will encourage applications for network clinical research sites to support NeuroNEXT. Applications are not being solicited at this time. This notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive applications for clinical research sites.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "363836",
@@ -2724,7 +2748,19 @@
       "post_date": "2026-06-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-28-033"
+      "url": "https://simpler.grants.gov/search?query=PAR-28-033",
+      "award_ceiling": null,
+      "num_awards": "3",
+      "contact_name": "Division of AIDS Research (DAR)",
+      "contact_email": "Email: NIMH.DAR.inquiries@nih.gov",
+      "abstract": "The National Institute of Mental Health (NIMH) seeks research applications to support the NIMH HIV/AIDS Research Centers (ARC) program, including Developmental Centers (D-ARCs) and full AIDS Research Centers (ARCs). These Research Centers aim to capitalize on the coordinated infrastructure to advance high-impact, interdisciplinary HIV/AIDS research. The ARC program supports innovative research across basic, neuro-HIV, behavioral and social, clinical, translational, implementation science, and data science domains. Centers are expected to foster scientific collaboration, accelerate innovation, and strengthen dissemination of research advances to implementing agencies, affected communities, and other stakeholders. Applications should align with the National HIV/AIDS Strategy, the NIH Office of AIDS Research (OAR) Strategic Plan, and the NIMH Strategic Plan for HIV research. Applications are not being solicited at this time. This notice is being issued to provide potential applicants with ample time to develop strong, collaborative, and responsive project plans. Research teams that have expertise in establishing and sustaining collaborations with academic institutions, community partners, government agencies, industry, and other scientific networks to enhance the impact of Center-supported activities are encouraged to apply to this NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.242",
+          "title": "Mental Health Research Grants"
+        }
+      ]
     },
     {
       "opportunity_id": "362953",
@@ -2784,19 +2820,7 @@
       "post_date": "2026-06-24",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-008",
-      "award_ceiling": null,
-      "num_awards": "4",
-      "contact_name": "DAIT Transplantation Branch Clinical Trial Leadership",
-      "contact_email": "CTOT_CA_U01@mail.nih.gov",
-      "abstract": "The National Institute of Allergy and Infectious Diseases (NIAID) seeks to advance its mission through the continued support of the Clinical Trials in Organ Transplantation in Children and Adults (CTOT-CA) program. The goal of the CTOT-CA is to improve the outcome of organ transplantation through clinical trials with mechanistic studies. The CTOT-CA will support multicenter clinical trials, with associated studies of immune mechanisms, in heart, lung, kidney, liver, and intestinal transplantation. The program will also support clinical trials of non-hematopoietic cellular transplantation as replacement therapies; vascularized composite tissue transplantation; and transplantation of bone marrow or mesenchymal stem cells, or of immunologically active cells, as adjuncts to organ transplantation. Grant authorities that allow NIAID to forecast this opportunity are as follows: Sections 301 and 405 of the Public Health Service Act as amended (42 USC 241 and 284) and under Federal Regulations 42 CFR Part 52 and 2 CFR Part 200.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.855",
-          "title": "Allergy and Infectious Diseases Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-AI-28-008"
     },
     {
       "opportunity_id": "362958",
@@ -3072,23 +3096,11 @@
       "title": "Limited Competition: Biomedical Research Environment & Sponsored Programs Administration Development (BRE-SPAD) Program",
       "agency_name": "National Institutes of Health",
       "agency_code": "HHS-NIH11",
-      "institute": "NIGMS",
+      "institute": "",
       "post_date": "2026-05-26",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=PAR-29-004",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "NIGMS BRE-SPAD Program Contacts",
-      "contact_email": "NIGMSBRE-SPAD@nigms.nih.gov",
-      "abstract": "The Biomedical Research Environment & Sponsored Programs Administration Development (BRE-SPAD) Program supports resource-limited institutions to develop and strengthen their capacity to conduct rigorous and reproducible biomedical research. Eligible organizations are expected to propose plans based on identified needs in one or more of the following areas: biomedical research environment, sponsored programs administration and a post-award pilot research project program. By supporting research capacity building at resource-limited institutions, the BRE-SPAD program will expand and strengthen the pool of faculty and trainees conducting rigorous biomedical research, and the organizational settings where NIH-funded research is performed. This is a Forecast for a Limited Competition that will invite applications from eligible organizations to apply. Please see the Eligibility Section for additional information. In accordance with NIH standard peer-review processes, the applications will be peer-reviewed, and only meritorious applications will be considered for funding.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.859",
-          "title": "Biomedical Research and Research Training"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=PAR-29-004"
     },
     {
       "opportunity_id": "362488",
@@ -3124,7 +3136,19 @@
       "post_date": "2026-05-18",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-27-005"
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-27-005",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "NIA Scientific Contact",
+      "contact_email": "NIA-NOFO-Scientific@nih.gov",
+      "abstract": "The National Institute on Aging (NIA) intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to develop, operate, and sustain a cloud-based data storage and computing platform that democratizes access to large-scale Alzheimer’s disease (AD) and AD-related dementias (ADRD) genetic and genomic data. The platform must be secure, scalable, and interoperable. The platform will support the NIA Genetics of Alzheimer's Disease Data Storage Site (NIAGADS), the primary NIA-supported repository for the archiving and distribution of human genetic data related to AD/ADRD. The purpose of the platform will be to: Enable efficient ingestion, curation, harmonization, and analysis of multi-ancestry, large population-scale datasets; Provide robust analysis, visualization, and artificial intelligence -ready resources within secure cloud workspaces; Ensure compliance with federal security and data-sharing policies; Promote interoperability with other NIH- and NIA-supported repositories; and Provide user support, training, and community engagement. The NOFO aims to foster collaboration, accelerate discovery, and maximize the scientific value and impact of AD/ADRD genetics research for the broader research community. By improving data accessibility, interoperability, reporting, reproducibility, and scalable computational systems that enable rigorous, reproducible, and transparent research, the NOFO seeks to align with the NIH’s plan for Gold Standard Science and the AD/ADRD Research Implementation Milestones . Additionally, the NOFO seeks to address the Academies of Sciences, Engineering, and Medicine's recommendation of ensuring broad, secure access to high-value datasets and enhancing data usability to maximize the return on research investments and support future discoveries in AD/ADRD. Moreover, the NOFO intends to directly advance NIA’s Strategic Directions , particularly Goal G to support the infrastructure and resources necessary for high-quality research, by strengthening data sharing, computational infrastructure, and research rigor across the AD/ADRD community. The NOFO intends to utilize the U24 activity code. Applications are not being solicited at this time. This notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.866",
+          "title": "Aging Research"
+        }
+      ]
     },
     {
       "opportunity_id": "362352",
@@ -3284,19 +3308,7 @@
       "post_date": "2026-04-28",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-001",
-      "award_ceiling": null,
-      "num_awards": "",
-      "contact_name": "National Institute on Aging",
-      "contact_email": "NIA-NOFO-Scientific@nih.gov",
-      "abstract": "The National Institute on Aging intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the Claude D. Pepper Older Americans Independence Centers (OAICs) award. The goal of the OAIC program is to establish centers of excellence in geriatrics research and research education to increase scientific knowledge leading to better ways to maintain or restore independence in older persons. OAIC awards are designed to develop or strengthen programs that focus on, and sustain progress in, a key area of aging research related to the mission of the OAIC program. Applicants should identify an area of focus in which progress could contribute to greater independence for substantial populations of older persons and offer opportunities for education in aging research. This area of focus should be a common theme around which all proposed OAIC activities are organized. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the P30 activity code. Investigators with expertise and insights into this area of aging research are encouraged to begin to consider applying for this new NOFO.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.866",
-          "title": "Aging Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=RFA-AG-28-001"
     },
     {
       "opportunity_id": "361769",
@@ -5252,7 +5264,19 @@
       "post_date": "2025-06-10",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-004"
+      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-004",
+      "award_ceiling": null,
+      "num_awards": "5",
+      "contact_name": "Nathan Stinson, Jr., PhD, MD, MPH",
+      "contact_email": "stinsonn@mail.nih.gov",
+      "abstract": "The National Institute on Minority Health and Health Disparities intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to expand the national capacity for research in the health sciences. NIH established the Research Centers in Minority Institutions (RCMI) program in 1985 in response to Congressional interest to provide support to less research-intensive institutions that offer doctorate degrees in the health professions or in a health-related science. The primary goals of RCMI Specialized Center awards are to: (1) enhance institutional research capacity to conduct world-class basic biomedical, behavioral, population and/or clinical patient-centered or health services research; (2) enable all levels of investigators at the recipient institution to compete successfully for extramural support, especially from NIH, for research on diseases and conditions that disproportionately impact populations that experience health disparities; (3) facilitate research career development and enhancement for post-doctoral fellows, junior faculty members, and other early-stage investigators; (4) enhance the tools for, and conduct of, biomedical research; and (5) establish sustainable partnerships with community-based organizations to promote research efforts and the dissemination of research findings. The RCMI program allows flexibility at the applicant institution with respect to the types of research resources required to accomplish research and investigator development goals. The most important criterion for any component in the proposed Center is the extent to which the activity or resource will enable the institution to achieve the stated goals and objectives. The following components are required for each RCMI Center: Overall Administrative Core Research Capacity Core Investigator Development Core` Community Engagement Core Research Project(s): Maximum three projects Centers are expected to support up to three research projects with an explicit focus on one or more of the following scientific areas: 1) basic biomedical research, and/or 2) behavioral or social science research or population science, and/or 3) clinical or health services research. Successful projects will emphasize research that directly interacts with participants. To receive the maximum Center budget, applicants must propose one research project in each of the three scientific focus areas. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. In addition, collaborative investigations combining expertise in multiple scientific disciplines ranging from basic, behavioral, as well as clinical research will be encouraged.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.307",
+          "title": "Minority Health and Health Disparities Research"
+        }
+      ]
     },
     {
       "opportunity_id": "359156",
@@ -5376,19 +5400,7 @@
       "post_date": "2025-05-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-005",
-      "award_ceiling": null,
-      "num_awards": "1",
-      "contact_name": "Anuradha Patel, MD",
-      "contact_email": "Anuradha.patel@nih.gov",
-      "abstract": "This forecast is to renew the Notice of Funding Opportunity (NOFO) for the Multiple Chronic Diseases Research Coordinating Center (MCD-RCC; RFA-MD-21-008). This research coordinating center supports regional P50 comprehensive research centers studying the timely prevention, diagnosis, treatment, and management of co-existing chronic diseases to reduce health disparities as authorized by Public Law 116-260, the Consolidated Appropriations Act of 2021. The MDC-RCC will coordinate activities, including data collection and management, promoting collaboration and communication, promoting skills development among early-stage investigators, building a community of practice, and facilitating community and healthcare setting/system engagement. The MCD-RCC will serve as a national resource to help the centers achieve their primary goals to develop, test, and evaluate novel models or strategies, and/or implement effective interventions in various settings such as community or healthcare settings/systems. The MCD-RCC will lead a community of practice and activities to facilitate in four core domains: (1) consortium organization, management, and communication, (2) research coordination and data standardization, sharing, harmonization, analysis, (3) research skills development, and (4) community and healthcare setting/system engagement. The overarching goal is to support the objectives of the multiple chronic disease research initiative. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the P50 activity code. Investigators with expertise and insights into the proposed scientific areas are encouraged to begin to consider applying for this new NOFO. In addition, collaborative investigations combining expertise in clinical care, health services, data science, and community engaged research, will be encouraged and such interdisciplinary research teams should also consider applying for this NOFO.",
-      "opening_date": "",
-      "cfda_list": [
-        {
-          "number": "93.307",
-          "title": "Minority Health and Health Disparities Research"
-        }
-      ]
+      "url": "https://simpler.grants.gov/search?query=FOR-MD-25-005"
     },
     {
       "opportunity_id": "359138",
@@ -5448,7 +5460,19 @@
       "post_date": "2025-05-27",
       "close_date": "",
       "status": "forecasted",
-      "url": "https://simpler.grants.gov/search?query=FOR-NS-25-004"
+      "url": "https://simpler.grants.gov/search?query=FOR-NS-25-004",
+      "award_ceiling": null,
+      "num_awards": "",
+      "contact_name": "Lauren Ullrich, PhD",
+      "contact_email": "nindsotwd@ninds.nih.gov",
+      "abstract": "The National Institute of Neurological Disorders and Stroke, on behalf of the NIH Blueprint for Neuroscience Research (NIH Blueprint) and BRAIN Intitiative, intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for the ACTION (Academic Career Transition Initiative for Opportunities in Neuroscience) Potential F99/K00 award to support a defined pathway across career stages for skilled neuroscience graduate students performing neuroscience research within the missions of the NIH Blueprint and/or BRAIN Initiative. This two-phase award will facilitate completion of the doctoral dissertation and transition of talented graduate students to strong neuroscience research postdoctoral positions, and will provide career development opportunities relevant to their long-term career goal of becoming independent neuroscience researchers. Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the F99/K00 activity code. Graduate students with expertise and insights into these areas of neuroscience are encouraged to begin to consider applying for this new NOFO.",
+      "opening_date": "",
+      "cfda_list": [
+        {
+          "number": "93.853",
+          "title": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        }
+      ]
     },
     {
       "opportunity_id": "359142",
